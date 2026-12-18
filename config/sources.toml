@@ -281,19 +281,19 @@ queries = [
 enabled = true
 
 [[rss.feeds]]
-name = "radiancefields"
-url = "https://radiancefields.com/rss/"
-require_recall_filter = false
-
-[[rss.feeds]]
 name = "playcanvas-blog"
-url = "https://blog.playcanvas.com/feed/"
+url = "https://blog.playcanvas.com/rss.xml"
 require_recall_filter = true
 
 [[rss.feeds]]
-name = "reddit-gaussiansplatting"
-url = "https://www.reddit.com/r/GaussianSplatting/new/.rss"
-require_recall_filter = false
+name = "chrome-developers"
+url = "https://developer.chrome.com/static/blog/feed.xml"
+require_recall_filter = true
+
+[[rss.feeds]]
+name = "web-dev"
+url = "https://web.dev/feed.xml"
+require_recall_filter = true
 
 [milestones]
 enabled = true
