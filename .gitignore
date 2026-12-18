@@ -1,0 +1,22 @@
+# Secrets & local-only configuration (NEVER commit)
+.env
+.env.*
+config/local.toml
+
+# Transient runtime artifacts & caches
+runs/
+cache/
+state/run.lock
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

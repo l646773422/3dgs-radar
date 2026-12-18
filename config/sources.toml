@@ -1,0 +1,302 @@
+# Source configuration for 3dgs-radar.
+# Every source runs in isolation; a transient failure marks only that source as degraded
+# and preserves its watermark so missed items are caught on recovery.
+
+[general]
+timezone = "Asia/Shanghai"
+cold_start_days = 7
+max_catchup_days = 14
+http_timeout_sec = 25
+user_agent = "3dgs-radar/0.1 (+https://github.com/3dgs-radar)"
+
+[recall]
+# Phrase-level positive recall groups. Items matching any group enter the candidate pool.
+# Never use bare "gaussian" alone to avoid Gaussian processes / mixture models noise.
+positive_phrases = [
+  "gaussian splatting",
+  "3dgs",
+  "4dgs",
+  "3d gaussian",
+  "4d gaussian",
+  "2d gaussian splatting",
+  "2dgs",
+  "3dgut",
+  "gsplat",
+  "splat-transform",
+  "supersplat",
+  "khr_gaussian_splatting",
+  "radiance field",
+  "dynamic gaussian",
+  "deformable gaussian",
+  "splat compression",
+  "gaussian compression",
+  "splat pruning",
+  "gaussian pruning",
+  "splat distillation",
+  "gaussian distillation",
+  "vggt",
+  "mast3r",
+  "dust3r",
+  "pose-free 3d",
+  "feed-forward 3d",
+  "feed-forward reconstruction",
+  "structure-from-motion",
+  "camera calibration",
+  "bundle adjustment",
+  "neural radiance",
+  "webxr",
+  "webgpu splat",
+]
+
+negative_phrases = [
+  "gaussian process",
+  "gaussian mixture model",
+  "gaussian noise",
+  "gaussian distribution",
+  "gaussian kernel",
+  "gaussian filter",
+  "endoscopy",
+  "colonoscopy",
+  "histopathology",
+  "remote sensing",
+  "hyperspectral",
+]
+
+[arxiv]
+enabled = true
+rss_url = "https://rss.arxiv.org/rss/cs.CV+cs.GR+cs.RO"
+api_url = "https://export.arxiv.org/api/query"
+categories = ["cs.CV", "cs.GR", "cs.RO"]
+api_min_interval_sec = 3.1
+api_max_results_per_query = 120
+
+[huggingface_daily]
+enabled = true
+api_url = "https://huggingface.co/api/daily_papers"
+lookback_days = 3
+
+[github]
+enabled = true
+api_base = "https://api.github.com"
+search_min_interval_sec = 2.2
+non_trivial_pr_min_lines = 40
+bot_authors = [
+  "dependabot[bot]",
+  "renovate[bot]",
+  "github-actions[bot]",
+  "pre-commit-ci[bot]",
+  "allcontributors[bot]",
+]
+ignored_pr_paths = [
+  "docs/",
+  ".github/",
+  "CHANGELOG",
+  "README",
+  "LICENSE",
+]
+
+[github.radar]
+enabled = true
+lookback_days = 7
+min_stars = 15
+max_results_per_query = 30
+queries = [
+  "\"gaussian splatting\" in:name,description,readme",
+  "3dgs OR 4dgs in:name,description,topics",
+  "gsplat OR supersplat OR \"splat\" webgpu OR webxr in:name,description,readme",
+]
+
+# Vertical 3DGS / 4DGS / calibration repos: track Releases/Tags + non-trivial merged PRs.
+[[github.repos]]
+repo = "nerfstudio-project/gsplat"
+tier = "vertical"
+track_releases = true
+track_tags = true
+track_prs = true
+projects = ["3d-pipeline", "4dgs-spatial-platform"]
+
+[[github.repos]]
+repo = "facebookresearch/vggt"
+tier = "vertical"
+track_releases = true
+track_tags = true
+track_prs = true
+projects = ["3d-pipeline"]
+
+[[github.repos]]
+repo = "naver/mast3r"
+tier = "vertical"
+track_releases = true
+track_tags = true
+track_prs = true
+projects = ["3d-pipeline"]
+
+[[github.repos]]
+repo = "nv-tlabs/3dgrut"
+tier = "vertical"
+track_releases = true
+track_tags = true
+track_prs = true
+projects = ["3d-pipeline", "4dgs-spatial-platform"]
+
+[[github.repos]]
+repo = "ArthurBrussee/brush"
+tier = "vertical"
+track_releases = true
+track_tags = true
+track_prs = true
+projects = ["4dgs-spatial-platform", "3d-pipeline"]
+
+[[github.repos]]
+repo = "playcanvas/supersplat"
+tier = "vertical"
+track_releases = true
+track_tags = true
+track_prs = true
+projects = ["4dgs-spatial-platform", "3d-pipeline"]
+
+[[github.repos]]
+repo = "playcanvas/splat-transform"
+tier = "vertical"
+track_releases = true
+track_tags = true
+track_prs = true
+projects = ["3d-pipeline", "4dgs-spatial-platform"]
+
+[[github.repos]]
+repo = "playcanvas/engine"
+tier = "broad"
+track_releases = true
+track_tags = false
+track_prs = true
+pr_keywords = ["gsplat", "splat", "sog", "webxr", "webgpu", "sort"]
+projects = ["4dgs-spatial-platform"]
+
+[[github.repos]]
+repo = "nianticlabs/spz"
+tier = "vertical"
+track_releases = true
+track_tags = true
+track_prs = true
+projects = ["3d-pipeline", "4dgs-spatial-platform"]
+
+[[github.repos]]
+repo = "sparkjsdev/spark"
+tier = "vertical"
+track_releases = true
+track_tags = true
+track_prs = true
+projects = ["4dgs-spatial-platform"]
+
+[[github.repos]]
+repo = "mkkellogg/GaussianSplats3D"
+tier = "vertical"
+track_releases = true
+track_tags = true
+track_prs = true
+projects = ["4dgs-spatial-platform"]
+
+[[github.repos]]
+repo = "hustvl/4DGaussians"
+tier = "vertical"
+track_releases = true
+track_tags = true
+track_prs = true
+projects = ["4dgs-spatial-platform"]
+
+[[github.repos]]
+repo = "graphdeco-inria/gaussian-splatting"
+tier = "vertical"
+track_releases = true
+track_tags = true
+track_prs = true
+projects = ["3d-pipeline"]
+
+[[github.repos]]
+repo = "w-m/3dgs-compression-survey"
+tier = "vertical"
+track_releases = true
+track_tags = true
+track_prs = true
+projects = ["3d-pipeline", "4dgs-spatial-platform"]
+
+# Broad ecosystem & standards repos: track Releases + keyword-matched PRs/Issues only.
+[[github.repos]]
+repo = "mrdoob/three.js"
+tier = "broad"
+track_releases = true
+track_tags = false
+track_prs = true
+pr_keywords = ["splat", "gaussian", "webxr", "webgpu", "batchedmesh"]
+projects = ["4dgs-spatial-platform"]
+
+[[github.repos]]
+repo = "KhronosGroup/glTF"
+tier = "broad"
+track_releases = true
+track_tags = false
+track_prs = true
+pr_keywords = ["gaussian", "splat", "khr_gaussian_splatting"]
+projects = ["4dgs-spatial-platform", "3d-pipeline"]
+
+[[github.repos]]
+repo = "colmap/colmap"
+tier = "broad"
+track_releases = true
+track_tags = false
+track_prs = true
+pr_keywords = ["global", "glomap", "pose", "calibration", "bundle"]
+projects = ["3d-pipeline"]
+
+[[github.repos]]
+repo = "immersive-web/webxr"
+tier = "broad"
+track_releases = true
+track_tags = false
+track_prs = true
+pr_keywords = ["layer", "foveation", "depth", "hand", "passthrough", "stereo"]
+projects = ["4dgs-spatial-platform"]
+
+[npm]
+enabled = true
+packages = [
+  "@playcanvas/splat-transform",
+  "@playcanvas/supersplat",
+  "playcanvas",
+  "three",
+]
+
+[hn]
+enabled = true
+api_url = "https://hn.algolia.com/api/v1/search_by_date"
+min_points = 10
+queries = [
+  "\"gaussian splatting\"",
+  "3dgs",
+  "4dgs",
+  "webxr splat",
+]
+
+[rss]
+enabled = true
+
+[[rss.feeds]]
+name = "radiancefields"
+url = "https://radiancefields.com/rss/"
+require_recall_filter = false
+
+[[rss.feeds]]
+name = "playcanvas-blog"
+url = "https://blog.playcanvas.com/feed/"
+require_recall_filter = true
+
+[[rss.feeds]]
+name = "reddit-gaussiansplatting"
+url = "https://www.reddit.com/r/GaussianSplatting/new/.rss"
+require_recall_filter = false
+
+[milestones]
+enabled = true
+check_intervals_days = [3, 7, 14, 30, 60, 90]
+max_checks_per_run = 15
+placeholder_max_code_files = 2

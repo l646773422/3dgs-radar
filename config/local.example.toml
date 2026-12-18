@@ -1,0 +1,22 @@
+# Copy this file to config/local.toml (which is gitignored) and customize for your machine.
+# NEVER commit config/local.toml or .env.
+
+[network]
+# Optional explicit proxy for Orca-spawned processes on Windows when env vars are not inherited.
+# Example: http_proxy = "http://127.0.0.1:7897"
+http_proxy = ""
+https_proxy = ""
+
+[privacy]
+# Case-insensitive terms blocked by `radar guard` from ever being committed or pushed.
+# Put internal codenames, private repo names, emails, or client names here.
+deny_terms = [
+  # "my-private-codename",
+]
+
+[local_profile_hint]
+# Used ONLY by the manual, local-only command `python -m radar sync-profile-hint`.
+# NEVER accessed by the public Orca Bot or automated pipeline.
+# Example:
+# 4dgs-spatial-platform = "/path/to/local/4dgs-repo"
+# 3d-pipeline = "/path/to/local/3d-pipeline-repo"

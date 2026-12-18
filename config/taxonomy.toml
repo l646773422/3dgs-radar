@@ -1,0 +1,49 @@
+# Controlled vocabulary enforced by `radar apply` schema validation.
+# Add new tags deliberately here rather than letting LLMs invent ad-hoc synonyms.
+
+[taxonomy]
+allowed_tags = [
+  "calibration",
+  "sfm-pose-free",
+  "reconstruction",
+  "4dgs-dynamic",
+  "rendering-optimization",
+  "web-xr-webgpu",
+  "compression-formats",
+  "pruning-distillation",
+  "filtering-denoising",
+  "segmentation-editing",
+  "relighting-appearance",
+  "physics-interaction",
+  "benchmarks-datasets",
+  "ecosystem-tooling",
+]
+
+allowed_statuses = [
+  "must-read",
+  "watchlist",
+  "skipped",
+]
+
+allowed_status_reasons = [
+  "high_impact_direct_fit",
+  "promising_reference",
+  "milestone_update",
+  "ecosystem_release",
+  "out_of_scope",
+  "duplicate_merged",
+  "insufficient_technical_detail",
+]
+
+allowed_read_depths = [
+  "deep",
+  "abstract",
+  "metadata",
+]
+
+allowed_code_statuses = [
+  "none",
+  "placeholder",
+  "released",
+  "not_applicable",
+]

@@ -1,0 +1,37 @@
+# Sanitized public project profiles used to score technical relevance.
+# NEVER put private repository paths, credentials, internal codenames, or unpublished results here.
+
+[scoring]
+must_read_threshold = 4.0
+watchlist_threshold = 2.5
+max_must_read_per_day = 5
+
+[projects.4dgs-spatial-platform]
+display_name = "4DGS-Spatial-Platform"
+summary = "Pure-web WebGL2/WebXR real-time 3DGS/4DGS rendering, spatial interaction, and stage presentation platform for standalone headsets, mobile, and desktop browsers."
+focus_areas = [
+  "WebGL2 / WebGPU Gaussian splat rendering and depth sorting",
+  "WebXR stereo rendering, headset frame pacing (72/90Hz), and mobile GPU budgets (30k-150k visible splats)",
+  "Compact 3DGS/4DGS streaming and container formats (SOG, SPZ, chunk quantization, KHR_gaussian_splatting, dynamic 4DGS)",
+  "Relighting, shadows, depth compositing, occlusion, and spatial interaction with 3DGS assets",
+  "Three.js / PlayCanvas / Spark / WebXR ecosystem interoperability",
+]
+deprioritize = [
+  "Purely offline multi-GPU training tricks with no inference/rendering/format benefit",
+  "Domain-specific medical/satellite/autonomous-driving datasets without transferable rendering techniques",
+]
+
+[projects.3d-pipeline]
+display_name = "3d-pipeline"
+summary = "End-to-end 3DGS reconstruction and edge-compression pipeline targeting casual mobile video and uncalibrated multi-view inputs."
+focus_areas = [
+  "Pose-free reconstruction, feed-forward 3D, camera calibration, SfM, VGGT/MASt3R, and bundle adjustment",
+  "3DGS training algorithms and quality/speed improvements (gsplat, 2DGS, 3DGUT, MCMC, densification)",
+  "Practical post-processing and asset refinement: floater filtering, denoising, segmentation, distillation, pruning",
+  "Exposure, white balance, and appearance consistency (e.g., bilateral grids) on casual smartphone captures",
+  "Model compression, quantization, and edge export formats (.compressed.ply, .sog, .spz)",
+]
+deprioritize = [
+  "Text-to-3D / generative diffusion avatars with no reconstruction, calibration, or compression applicability",
+  "Closed-source commercial-only SaaS announcements with no technical paper, benchmark, or reproducible method",
+]
