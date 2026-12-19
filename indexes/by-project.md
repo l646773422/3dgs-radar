@@ -40,6 +40,9 @@
 
 ## 4DGS-Spatial-Platform (`4dgs-spatial-platform`)
 
+- **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36041: Renderers: Improve backgroundBlurriness with BackgroundBlurGenerator.](../items/2026/12/19/r-20261219-0007--mrdoob-three-js-pr-36041-renderers-improve-backgroundblurrin.md)
+- **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36059: Examples: Add `webgpu_baking_lightprobes`.](../items/2026/12/19/r-20261219-0004--mrdoob-three-js-pr-36059-examples-add-webgpu-baking-lightpro.md)
+- **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36061: Addons: Remove `ProgressiveLightMap`.](../items/2026/12/19/r-20261219-0005--mrdoob-three-js-pr-36061-addons-remove-progressivelightmap.md)
 - **2026-12-18** `[must-read]` [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0017--gs-learned-directional-culling-for-3d-gaussian-splatting.md)
 - **2026-12-18** `[must-read]` [sparkjsdev/spark PR #524: Decode SPZ v4 streams as their bytes arrive](../items/2026/12/18/r-20261218-0082--sparkjsdev-spark-pr-524-decode-spz-v4-streams-as-their-bytes.md)
 - **2026-12-18** `[must-read]` [playcanvas/engine v2.25.0: v2.25.0](../items/2026/12/18/r-20261218-0068--playcanvas-engine-v2-25-0-v2-25-0.md)

@@ -68,8 +68,9 @@
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 - **2026-12-18** `[watchlist]` [Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression](../items/2026/12/18/r-20261218-0002--coordinate-reshaped-triplane-video-representation-for-dynami.md)
 
-## `rendering-optimization` (15)
+## `rendering-optimization` (16)
 
+- **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36041: Renderers: Improve backgroundBlurriness with BackgroundBlurGenerator.](../items/2026/12/19/r-20261219-0007--mrdoob-three-js-pr-36041-renderers-improve-backgroundblurrin.md)
 - **2026-12-18** `[watchlist]` [jordan-gibbs/QuasiRay: Ray tracing approximation in your browser. QuasiRay is a real-time WebGPU renderer for Three.js that uses Gaussian splatting to cache lighting on mesh surfaces.](../items/2026/12/18/r-20261218-0102--jordan-gibbs-quasiray-ray-tracing-approximation-in-your-brow.md)
 - **2026-12-18** `[watchlist]` [mrdoob/three.js PR #36011: WebGLUniforms: Avoid boxed numbers in float uniform caches.](../items/2026/12/18/r-20261218-0091--mrdoob-three-js-pr-36011-webgluniforms-avoid-boxed-numbers-i.md)
 - **2026-12-18** `[watchlist]` [sparkjsdev/spark PR #505: Add `trimAccumulators` for reclaiming VRAM of oversized `SplatAccumulators`](../items/2026/12/18/r-20261218-0086--sparkjsdev-spark-pr-505-add-trimaccumulators-for-reclaiming.md)
@@ -86,8 +87,10 @@
 - **2026-12-18** `[must-read]` [DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting](../items/2026/12/18/r-20261218-0041--damn-gs-decoupled-appearance-and-motion-for-non-rigid-gaussi.md)
 - **2026-12-18** `[must-read]` [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0017--gs-learned-directional-culling-for-3d-gaussian-splatting.md)
 
-## `web-xr-webgpu` (12)
+## `web-xr-webgpu` (14)
 
+- **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36041: Renderers: Improve backgroundBlurriness with BackgroundBlurGenerator.](../items/2026/12/19/r-20261219-0007--mrdoob-three-js-pr-36041-renderers-improve-backgroundblurrin.md)
+- **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36059: Examples: Add `webgpu_baking_lightprobes`.](../items/2026/12/19/r-20261219-0004--mrdoob-three-js-pr-36059-examples-add-webgpu-baking-lightpro.md)
 - **2026-12-18** `[watchlist]` [jordan-gibbs/QuasiRay: Ray tracing approximation in your browser. QuasiRay is a real-time WebGPU renderer for Three.js that uses Gaussian splatting to cache lighting on mesh surfaces.](../items/2026/12/18/r-20261218-0102--jordan-gibbs-quasiray-ray-tracing-approximation-in-your-brow.md)
 - **2026-12-18** `[watchlist]` [mrdoob/three.js PR #36011: WebGLUniforms: Avoid boxed numbers in float uniform caches.](../items/2026/12/18/r-20261218-0091--mrdoob-three-js-pr-36011-webgluniforms-avoid-boxed-numbers-i.md)
 - **2026-12-18** `[watchlist]` [sparkjsdev/spark PR #505: Add `trimAccumulators` for reclaiming VRAM of oversized `SplatAccumulators`](../items/2026/12/18/r-20261218-0086--sparkjsdev-spark-pr-505-add-trimaccumulators-for-reclaiming.md)
@@ -138,8 +141,11 @@
 - **2026-12-18** `[must-read]` [DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting](../items/2026/12/18/r-20261218-0041--damn-gs-decoupled-appearance-and-motion-for-non-rigid-gaussi.md)
 - **2026-12-18** `[watchlist]` [PuzzleGS: Learning Editable Texture Atlases from Object-Centric 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0021--puzzlegs-learning-editable-texture-atlases-from-object-centr.md)
 
-## `relighting-appearance` (4)
+## `relighting-appearance` (7)
 
+- **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36041: Renderers: Improve backgroundBlurriness with BackgroundBlurGenerator.](../items/2026/12/19/r-20261219-0007--mrdoob-three-js-pr-36041-renderers-improve-backgroundblurrin.md)
+- **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36061: Addons: Remove `ProgressiveLightMap`.](../items/2026/12/19/r-20261219-0005--mrdoob-three-js-pr-36061-addons-remove-progressivelightmap.md)
+- **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36059: Examples: Add `webgpu_baking_lightprobes`.](../items/2026/12/19/r-20261219-0004--mrdoob-three-js-pr-36059-examples-add-webgpu-baking-lightpro.md)
 - **2026-12-18** `[watchlist]` [jordan-gibbs/QuasiRay: Ray tracing approximation in your browser. QuasiRay is a real-time WebGPU renderer for Three.js that uses Gaussian splatting to cache lighting on mesh surfaces.](../items/2026/12/18/r-20261218-0102--jordan-gibbs-quasiray-ray-tracing-approximation-in-your-brow.md)
 - **2026-12-18** `[watchlist]` [RefSift-GS: Reference Sifting in 3D Gaussian Splatting for Novel View Synthesis Under Challenging Illumination](../items/2026/12/18/r-20261218-0045--refsift-gs-reference-sifting-in-3d-gaussian-splatting-for-no.md)
 - **2026-12-18** `[watchlist]` [PuzzleGS: Learning Editable Texture Atlases from Object-Centric 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0021--puzzlegs-learning-editable-texture-atlases-from-object-centr.md)
@@ -154,8 +160,10 @@
 
 - **2026-12-18** `[watchlist]` [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](../items/2026/12/18/r-20261218-0005--detailtune4d-a-plug-in-for-refining-local-detail-in-dynamic.md)
 
-## `ecosystem-tooling` (19)
+## `ecosystem-tooling` (21)
 
+- **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36061: Addons: Remove `ProgressiveLightMap`.](../items/2026/12/19/r-20261219-0005--mrdoob-three-js-pr-36061-addons-remove-progressivelightmap.md)
+- **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36059: Examples: Add `webgpu_baking_lightprobes`.](../items/2026/12/19/r-20261219-0004--mrdoob-three-js-pr-36059-examples-add-webgpu-baking-lightpro.md)
 - **2026-12-18** `[watchlist]` [bhqanhuit/unsplat: From a 3DGS capture to a scene you control: an AI agent rebuilds it in Blender with per-object physics for Isaac Sim.](../items/2026/12/18/r-20261218-0103--bhqanhuit-unsplat-from-a-3dgs-capture-to-a-scene-you-control.md)
 - **2026-12-18** `[watchlist]` [colmap/colmap PR #5235: Turn pose_prior_mapper into a deprecated alias of mapper](../items/2026/12/18/r-20261218-0101--colmap-colmap-pr-5235-turn-pose-prior-mapper-into-a-deprecat.md)
 - **2026-12-18** `[watchlist]` [colmap/colmap PR #5237: Remove the deprecated pose prior bundle adjuster API](../items/2026/12/18/r-20261218-0099--colmap-colmap-pr-5237-remove-the-deprecated-pose-prior-bundl.md)

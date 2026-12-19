@@ -1,17 +1,17 @@
 {
   "meta": {
-    "last_apply_business_date": "2026-12-18",
-    "last_apply_run_id": "2026-12-18-112424"
+    "last_apply_business_date": "2026-12-19",
+    "last_apply_run_id": "2026-12-19-020321"
   },
   "sources": {
     "arxiv": {
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_radar": {
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:arthurbrussee/brush": {
@@ -21,40 +21,40 @@
         "0.2.0"
       ],
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:colmap/colmap": {
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:facebookresearch/vggt": {
       "known_tags": [],
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:graphdeco-inria/gaussian-splatting": {
       "known_tags": [],
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:hustvl/4dgaussians": {
       "known_tags": [],
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:immersive-web/webxr": {
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:khronosgroup/gltf": {
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:mkkellogg/gaussiansplats3d": {
@@ -66,18 +66,18 @@
         "v0.4.3"
       ],
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:mrdoob/three.js": {
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:naver/mast3r": {
       "known_tags": [],
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:nerfstudio-project/gsplat": {
@@ -89,7 +89,7 @@
         "v1.4.0"
       ],
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:nianticlabs/spz": {
@@ -101,7 +101,7 @@
         "v3.0.0+adobe.35"
       ],
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:nv-tlabs/3dgrut": {
@@ -110,12 +110,12 @@
         "v1.0.0"
       ],
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:playcanvas/engine": {
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:playcanvas/splat-transform": {
@@ -127,7 +127,7 @@
         "v3.11.1"
       ],
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:playcanvas/supersplat": {
@@ -139,7 +139,7 @@
         "v3.9.1"
       ],
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:sparkjsdev/spark": {
@@ -151,43 +151,43 @@
         "v2.1.0"
       ],
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "github_repo:w-m/3dgs-compression-survey": {
       "known_tags": [],
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "hn_algolia": {
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "huggingface_daily": {
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "npm": {
-      "last_attempt_utc": "2026-12-18T11:34:01Z",
+      "last_attempt_utc": "2026-12-19T02:07:21Z",
       "last_error": "@playcanvas/supersplat: HTTP Error 404: Not Found",
       "status": "degraded"
     },
     "rss:chrome-developers": {
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "rss:playcanvas-blog": {
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     },
     "rss:web-dev": {
       "last_error": null,
-      "last_success_utc": "2026-12-18T11:24:24Z",
+      "last_success_utc": "2026-12-19T02:03:21Z",
       "status": "ok"
     }
   }

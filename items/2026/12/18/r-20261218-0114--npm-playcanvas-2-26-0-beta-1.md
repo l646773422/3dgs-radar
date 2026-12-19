@@ -18,9 +18,9 @@ arxiv_id: null
 arxiv_version: null
 aliases: ["npm:playcanvas@2.26.0-beta.1", "url:https://npmjs.com/package/playcanvas/v/2.26.0-beta.1"]
 related_ids: []
-sources: ["npm@2026-12-18"]
+sources: ["npm@2026-12-18", "npm@2026-12-19"]
 first_seen: "2026-12-18T11:34:01Z"
-last_seen: "2026-12-18T11:34:01Z"
+last_seen: "2026-12-19T02:07:21Z"
 generated_by: "3d前沿管家 (antigravity)"
 human_reviewed: false
 ---

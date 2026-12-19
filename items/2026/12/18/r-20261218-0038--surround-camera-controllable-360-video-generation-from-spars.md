@@ -16,11 +16,11 @@ license: null
 venue: null
 arxiv_id: "2612.22924"
 arxiv_version: 1
-aliases: ["arxiv:2612.22924"]
+aliases: ["arxiv:2612.22924", "url:https://huggingface.co/papers/2612.22924"]
 related_ids: []
-sources: ["arxiv_api@2026-12-18"]
+sources: ["arxiv_api@2026-12-18", "huggingface_daily@2026-12-19"]
 first_seen: "2026-12-18T11:34:01Z"
-last_seen: "2026-12-18T11:34:01Z"
+last_seen: "2026-12-19T02:07:21Z"
 generated_by: "3d前沿管家 (antigravity)"
 human_reviewed: false
 ---
