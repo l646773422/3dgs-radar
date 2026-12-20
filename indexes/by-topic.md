@@ -1,7 +1,8 @@
 # Index by Topic
 
-## `calibration` (16)
+## `calibration` (17)
 
+- **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-18** `[watchlist]` [colmap/colmap PR #5235: Turn pose_prior_mapper into a deprecated alias of mapper](../items/2026/12/18/r-20261218-0101--colmap-colmap-pr-5235-turn-pose-prior-mapper-into-a-deprecat.md)
 - **2026-12-18** `[watchlist]` [colmap/colmap PR #5237: Remove the deprecated pose prior bundle adjuster API](../items/2026/12/18/r-20261218-0099--colmap-colmap-pr-5237-remove-the-deprecated-pose-prior-bundl.md)
 - **2026-12-18** `[watchlist]` [colmap/colmap PR #5208: Scene: Speed up ordered match extraction from finalized graphs](../items/2026/12/18/r-20261218-0097--colmap-colmap-pr-5208-scene-speed-up-ordered-match-extractio.md)
@@ -19,8 +20,9 @@
 - **2026-12-18** `[watchlist]` [AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0025--autocolmap-an-agentic-harness-for-tuning-sfm-in-3d-gaussian.md)
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 
-## `sfm-pose-free` (9)
+## `sfm-pose-free` (10)
 
+- **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-18** `[watchlist]` [colmap/colmap PR #5396: Normalize fundamental matrix from shared/one-sided focal two-view estimation](../items/2026/12/18/r-20261218-0092--colmap-colmap-pr-5396-normalize-fundamental-matrix-from-shar.md)
 - **2026-12-18** `[watchlist]` [Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting](../items/2026/12/18/r-20261218-0057--probabilistic-projection-for-adaptive-camera-optimization-in.md)
 - **2026-12-18** `[must-read]` [Edge-based Pose Optimization for 3D Foundation Models Revisited](../items/2026/12/18/r-20261218-0056--edge-based-pose-optimization-for-3d-foundation-models-revisi.md)
@@ -156,12 +158,14 @@
 - **2026-12-18** `[watchlist]` [bhqanhuit/unsplat: From a 3DGS capture to a scene you control: an AI agent rebuilds it in Blender with per-object physics for Isaac Sim.](../items/2026/12/18/r-20261218-0103--bhqanhuit-unsplat-from-a-3dgs-capture-to-a-scene-you-control.md)
 - **2026-12-18** `[watchlist]` [Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling](../items/2026/12/18/r-20261218-0010--multi-part-triplane-based-gaussian-splatting-for-efficient-a.md)
 
-## `benchmarks-datasets` (1)
+## `benchmarks-datasets` (2)
 
+- **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-18** `[watchlist]` [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](../items/2026/12/18/r-20261218-0005--detailtune4d-a-plug-in-for-refining-local-detail-in-dynamic.md)
 
-## `ecosystem-tooling` (21)
+## `ecosystem-tooling` (22)
 
+- **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36061: Addons: Remove `ProgressiveLightMap`.](../items/2026/12/19/r-20261219-0005--mrdoob-three-js-pr-36061-addons-remove-progressivelightmap.md)
 - **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36059: Examples: Add `webgpu_baking_lightprobes`.](../items/2026/12/19/r-20261219-0004--mrdoob-three-js-pr-36059-examples-add-webgpu-baking-lightpro.md)
 - **2026-12-18** `[watchlist]` [bhqanhuit/unsplat: From a 3DGS capture to a scene you control: an AI agent rebuilds it in Blender with per-object physics for Isaac Sim.](../items/2026/12/18/r-20261218-0103--bhqanhuit-unsplat-from-a-3dgs-capture-to-a-scene-you-control.md)

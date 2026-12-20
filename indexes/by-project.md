@@ -2,6 +2,7 @@
 
 ## 3d-pipeline (`3d-pipeline`)
 
+- **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-18** `[must-read]` [Edge-based Pose Optimization for 3D Foundation Models Revisited](../items/2026/12/18/r-20261218-0056--edge-based-pose-optimization-for-3d-foundation-models-revisi.md)
 - **2026-12-18** `[must-read]` [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0017--gs-learned-directional-culling-for-3d-gaussian-splatting.md)
 - **2026-12-18** `[must-read]` [sparkjsdev/spark PR #524: Decode SPZ v4 streams as their bytes arrive](../items/2026/12/18/r-20261218-0082--sparkjsdev-spark-pr-524-decode-spz-v4-streams-as-their-bytes.md)

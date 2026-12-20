@@ -18,9 +18,9 @@ arxiv_id: null
 arxiv_version: null
 aliases: ["github_repo_id:1498449285", "url:https://github.com/kgomez4734/sidefx-houdini-20-5"]
 related_ids: []
-sources: ["github_radar@2026-12-18", "github_radar@2026-12-19"]
+sources: ["github_radar@2026-12-18", "github_radar@2026-12-19", "github_radar@2026-12-20"]
 first_seen: "2026-12-18T11:34:01Z"
-last_seen: "2026-12-19T02:07:21Z"
+last_seen: "2026-12-20T02:07:00Z"
 generated_by: "3d前沿管家 (antigravity)"
 human_reviewed: false
 ---

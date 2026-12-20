@@ -18,9 +18,9 @@ arxiv_id: null
 arxiv_version: null
 aliases: ["github_event:576201#pr:36066", "url:https://github.com/mrdoob/three.js/pull/36066"]
 related_ids: []
-sources: ["github_repo:mrdoob/three.js@2026-12-19"]
+sources: ["github_repo:mrdoob/three.js@2026-12-19", "github_repo:mrdoob/three.js@2026-12-20"]
 first_seen: "2026-12-19T02:07:21Z"
-last_seen: "2026-12-19T02:07:21Z"
+last_seen: "2026-12-20T02:07:00Z"
 generated_by: "3d前沿管家 (antigravity)"
 human_reviewed: false
 ---
