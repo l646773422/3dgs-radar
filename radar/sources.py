@@ -71,6 +71,18 @@ PLACEHOLDER_RE = re.compile(
     re.IGNORECASE,
 )
 
+DEFAULT_GITHUB_RADAR_SPAM_PATTERNS = (
+    r"\bblender[-_\s]?\d",
+    r"\bhoudini[-_\s]?\d",
+    r"\bphotoshop\b",
+    r"\bpremiere\b",
+    r"\bafter[-_\s]?effects\b",
+    r"\bautocad\b",
+    r"\bcinema[-_\s]?4d\b",
+    r"\bzbrush\b",
+    r"\b(crack(?:ed)?|keygen|serial[-_\s]?key|activation[-_\s]?key|free[-_\s]?download|full[-_\s]?version|pre[-_\s]?activated|repack)\b",
+)
+
 
 def strip_html(raw: str) -> str:
     text = re.sub(r"<script[^>]*>.*?</script>", " ", raw, flags=re.IGNORECASE | re.DOTALL)
@@ -101,7 +113,10 @@ def matches_recall(text: str, cfg: RadarConfig, *, strict_robotics: bool = False
     recall_cfg = cfg.sources.get("recall", {})
     positives = [str(p).lower() for p in recall_cfg.get("positive_phrases", [])]
     negatives = [str(n).lower() for n in recall_cfg.get("negative_phrases", [])]
+    hard_negatives = [str(n).lower() for n in recall_cfg.get("hard_negative_phrases", [])]
 
+    if any(hneg and hneg in haystack for hneg in hard_negatives):
+        return []
     matched_pos = [p for p in positives if p in haystack]
     if not matched_pos:
         return []
@@ -110,7 +125,7 @@ def matches_recall(text: str, cfg: RadarConfig, *, strict_robotics: bool = False
         k in haystack for k in ("pose-free", "bundle adjustment", "structure-from-motion", "vggt", "mast3r")
     ):
         return []
-    if not has_strong and any(neg in haystack for neg in negatives):
+    if not has_strong and any(neg and neg in haystack for neg in negatives):
         return []
     return matched_pos
 
@@ -366,7 +381,7 @@ def collect_huggingface_daily(
         if not matched:
             continue
         gh_repo = str(paper.get("githubRepo") or row.get("githubRepo") or "").strip()
-        gh_urls = [gh_repo] if gh_repo else extract_github_urls_from_text(summary)
+        gh_urls = list(dict.fromkeys(([gh_repo] if gh_repo else []) + extract_github_urls_from_text(summary)))
         items.append(
             {
                 "kind": "paper",
@@ -548,56 +563,72 @@ def collect_github_repos(
                 extra_cursor = {}
 
             if repo_cfg.get("track_prs", False):
-                prs, _ = client.get_json(
-                    f"{api_base}/repos/{full_name}/pulls?state=closed&sort=updated&direction=desc&per_page=20",
-                    headers=headers,
-                    bucket="github",
-                    min_interval_sec=0.25,
-                )
-                for pr in prs if isinstance(prs, list) else []:
-                    merged_at = parse_iso_utc(pr.get("merged_at"))
-                    if not merged_at or merged_at < since:
-                        continue
-                    ok_basic, _ = is_nontrivial_pr(pr, repo_cfg, gh_cfg, pr_files=None)
-                    if not ok_basic:
-                        continue
-                    pr_num = int(pr["number"])
-                    pr_files = None
-                    if repo_cfg.get("tier") == "vertical":
-                        try:
-                            files_json, _ = client.get_json(
-                                f"{api_base}/repos/{full_name}/pulls/{pr_num}/files?per_page=30",
-                                headers=headers,
-                                bucket="github",
-                                min_interval_sec=0.25,
-                            )
-                            if isinstance(files_json, list):
-                                pr_files = files_json
-                        except Exception:
-                            pr_files = None
-                        ok_deep, _ = is_nontrivial_pr(pr, repo_cfg, gh_cfg, pr_files=pr_files)
-                        if not ok_deep:
-                            continue
-                    pr_url = str(pr.get("html_url") or f"https://github.com/{full_name}/pull/{pr_num}")
-                    repo_items.append(
-                        {
-                            "kind": "pr",
-                            "title": f"{full_name} PR #{pr_num}: {pr.get('title') or ''}",
-                            "url": pr_url,
-                            "aliases": [
-                                f"github_event:{repo_id}#pr:{pr_num}",
-                                f"url:{canonicalize_url(pr_url)}",
-                            ],
-                            "source": source_key,
-                            "repo": full_name,
-                            "repo_id": repo_id,
-                            "pr_number": pr_num,
-                            "license": repo_license,
-                            "published_utc": iso_utc(merged_at),
-                            "snippet": str(pr.get("body") or "")[:1800],
-                            "hint_projects": list(repo_cfg.get("projects", [])),
-                        }
+                pr_per_page = min(100, max(1, int(gh_cfg.get("pr_per_page", 50))))
+                pr_max_pages = max(1, int(repo_cfg.get("pr_max_pages", gh_cfg.get("pr_max_pages", 4))))
+                seen_pr_nums: set[int] = set()
+                for page in range(1, pr_max_pages + 1):
+                    prs, _ = client.get_json(
+                        f"{api_base}/repos/{full_name}/pulls?state=closed&sort=updated&direction=desc&per_page={pr_per_page}&page={page}",
+                        headers=headers,
+                        bucket="github",
+                        min_interval_sec=0.25,
                     )
+                    if not isinstance(prs, list) or not prs:
+                        break
+                    reached_cutoff = False
+                    for pr in prs:
+                        updated_at = parse_iso_utc(pr.get("updated_at"))
+                        if updated_at is not None and updated_at < since:
+                            reached_cutoff = True
+                            break
+                        merged_at = parse_iso_utc(pr.get("merged_at"))
+                        if not merged_at or merged_at < since:
+                            continue
+                        pr_num = int(pr["number"])
+                        if pr_num in seen_pr_nums:
+                            continue
+                        seen_pr_nums.add(pr_num)
+                        ok_basic, _ = is_nontrivial_pr(pr, repo_cfg, gh_cfg, pr_files=None)
+                        if not ok_basic:
+                            continue
+                        pr_files = None
+                        if repo_cfg.get("tier") == "vertical":
+                            try:
+                                files_json, _ = client.get_json(
+                                    f"{api_base}/repos/{full_name}/pulls/{pr_num}/files?per_page=30",
+                                    headers=headers,
+                                    bucket="github",
+                                    min_interval_sec=0.25,
+                                )
+                                if isinstance(files_json, list):
+                                    pr_files = files_json
+                            except Exception:
+                                pr_files = None
+                            ok_deep, _ = is_nontrivial_pr(pr, repo_cfg, gh_cfg, pr_files=pr_files)
+                            if not ok_deep:
+                                continue
+                        pr_url = str(pr.get("html_url") or f"https://github.com/{full_name}/pull/{pr_num}")
+                        repo_items.append(
+                            {
+                                "kind": "pr",
+                                "title": f"{full_name} PR #{pr_num}: {pr.get('title') or ''}",
+                                "url": pr_url,
+                                "aliases": [
+                                    f"github_event:{repo_id}#pr:{pr_num}",
+                                    f"url:{canonicalize_url(pr_url)}",
+                                ],
+                                "source": source_key,
+                                "repo": full_name,
+                                "repo_id": repo_id,
+                                "pr_number": pr_num,
+                                "license": repo_license,
+                                "published_utc": iso_utc(merged_at),
+                                "snippet": str(pr.get("body") or "")[:1800],
+                                "hint_projects": list(repo_cfg.get("projects", [])),
+                            }
+                        )
+                    if reached_cutoff or len(prs) < pr_per_page:
+                        break
 
             all_items.extend(repo_items)
             per_repo_status[source_key] = {
@@ -616,6 +647,33 @@ def collect_github_repos(
         "degraded_repos": degraded_repos,
         "per_repo": per_repo_status,
     }
+
+
+def is_spam_github_repo(repo: dict[str, Any], cfg: RadarConfig) -> tuple[bool, str]:
+    """Deterministic guard rejecting commercial-software crack/SEO-spam repositories."""
+    radar_cfg = cfg.sources.get("github", {}).get("radar", {})
+    raw_patterns = radar_cfg.get("spam_patterns")
+    patterns = list(raw_patterns) if isinstance(raw_patterns, list) and raw_patterns else list(DEFAULT_GITHUB_RADAR_SPAM_PATTERNS)
+
+    full_name = str(repo.get("full_name") or "")
+    desc = str(repo.get("description") or "")
+    topics = [str(t) for t in repo.get("topics", [])]
+    haystack = f"{full_name} {desc} {' '.join(topics)}"
+
+    for pat in patterns:
+        if re.search(str(pat), haystack, flags=re.IGNORECASE):
+            return True, "spam_pattern_match"
+
+    language = repo.get("language")
+    license_obj = repo.get("license")
+    license_id = (license_obj or {}).get("spdx_id") if isinstance(license_obj, dict) else None
+    if not language and not license_id:
+        desc_lower = desc.lower()
+        has_strong_desc = any(anchor in desc_lower for anchor in STRONG_3DGS_ANCHORS)
+        if not has_strong_desc:
+            return True, "no_language_no_license"
+
+    return False, "ok"
 
 
 def collect_github_radar(
@@ -658,6 +716,9 @@ def collect_github_radar(
                 rid = int(repo["id"])
                 if rid in by_repo_id:
                     continue
+                is_spam, _ = is_spam_github_repo(repo, cfg)
+                if is_spam:
+                    continue
                 full_name = str(repo.get("full_name") or "")
                 html_url = str(repo.get("html_url") or f"https://github.com/{full_name}")
                 desc = str(repo.get("description") or "")
@@ -693,6 +754,12 @@ def collect_github_radar(
     }
 
 
+def is_npm_prerelease(version: str) -> bool:
+    """Return True if a SemVer version string contains a prerelease identifier (e.g. 2.25.0-beta.27)."""
+    core = str(version).strip().split("+", 1)[0]
+    return "-" in core
+
+
 def collect_npm(
     client: HttpClient,
     cfg: RadarConfig,
@@ -704,26 +771,44 @@ def collect_npm(
     npm_cfg = cfg.sources.get("npm", {})
     if not npm_cfg.get("enabled", True):
         return [], {"status": "disabled", "count": 0}
-    cursor = cursors.get_source("npm")
-    last_ok = parse_iso_utc(cursor.get("last_success_utc"))
+    legacy_cursor = cursors.get_source("npm")
+    legacy_last_ok = parse_iso_utc(legacy_cursor.get("last_success_utc"))
     cold_days = int(cfg.sources.get("general", {}).get("cold_start_days", 7))
-    since = now - timedelta(days=force_backfill_days or cold_days) if (force_backfill_days or not last_ok) else last_ok - timedelta(minutes=15)
+    max_catchup = int(cfg.sources.get("general", {}).get("max_catchup_days", 14))
+    skip_prereleases = bool(npm_cfg.get("skip_prereleases", True))
 
     items: list[dict[str, Any]] = []
     errors: list[str] = []
-    for pkg in npm_cfg.get("packages", []):
-        enc = urllib.parse.quote(str(pkg), safe="")
+    degraded_packages: list[str] = []
+    per_package: dict[str, Any] = {}
+
+    for pkg_raw in npm_cfg.get("packages", []):
+        pkg = str(pkg_raw)
+        source_key = f"npm:{pkg.lower()}"
+        pkg_cursor = cursors.get_source(source_key)
+        last_ok = parse_iso_utc(pkg_cursor.get("last_success_utc")) or legacy_last_ok
+        if force_backfill_days is not None:
+            since = now - timedelta(days=force_backfill_days)
+        elif last_ok is None:
+            since = now - timedelta(days=cold_days)
+        else:
+            since = max(last_ok - timedelta(minutes=15), now - timedelta(days=max_catchup))
+
+        enc = urllib.parse.quote(pkg, safe="")
+        pkg_items: list[dict[str, Any]] = []
         try:
             data, _ = client.get_json(f"https://registry.npmjs.org/{enc}", bucket="npm", min_interval_sec=0.3)
             times = data.get("time", {})
             for ver, ts_str in times.items():
                 if ver in {"created", "modified"}:
                     continue
+                if skip_prereleases and is_npm_prerelease(str(ver)):
+                    continue
                 pub = parse_iso_utc(str(ts_str))
                 if not pub or pub < since:
                     continue
                 pkg_url = f"https://www.npmjs.com/package/{pkg}/v/{ver}"
-                items.append(
+                pkg_items.append(
                     {
                         "kind": "release",
                         "title": f"npm {pkg}@{ver}",
@@ -734,16 +819,28 @@ def collect_npm(
                         "snippet": f"Published npm package {pkg} version {ver} at {iso_utc(pub)}.",
                     }
                 )
+            items.extend(pkg_items)
+            per_package[source_key] = {
+                "status": "ok",
+                "count": len(pkg_items),
+                "watermark_utc": iso_utc(now),
+            }
         except Exception as exc:
+            degraded_packages.append(pkg)
             errors.append(f"{pkg}: {exc}")
+            per_package[source_key] = {
+                "status": "degraded",
+                "error": str(exc),
+                "count": 0,
+            }
 
-    if errors and not items:
-        return [], {"status": "degraded", "error": "; ".join(errors), "count": 0}
     return items, {
         "status": "degraded" if errors else "ok",
         "error": "; ".join(errors) if errors else None,
         "count": len(items),
         "watermark_utc": iso_utc(now) if not errors else None,
+        "degraded_packages": degraded_packages,
+        "per_package": per_package,
     }
 
 

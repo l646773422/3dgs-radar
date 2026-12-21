@@ -3,7 +3,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any
 
@@ -27,6 +27,7 @@ from radar.render import (
 )
 from radar.schema import validate_decisions
 from radar.sources import (
+    classify_github_repo_code_status,
     collect_arxiv,
     collect_github_radar,
     collect_github_repos,
@@ -43,6 +44,7 @@ from radar.utils import (
     business_date,
     canonicalize_url,
     extract_arxiv_id,
+    extract_github_repo,
     iso_utc,
     iso_week_label,
     parse_iso_utc,
@@ -61,9 +63,34 @@ def _freeze_candidates(run_dir: Path, payload: dict[str, Any]) -> dict[str, Any]
     return payload
 
 
+def _extract_new_github_repo_urls(
+    raw_urls: list[str],
+    existing_code_url: str | None,
+) -> list[tuple[str, str]]:
+    """Return deduplicated (owner/repo, https://github.com/owner/repo) pairs not already recorded as existing_code_url."""
+    existing_slug = extract_github_repo(existing_code_url or "")
+    existing_slug_low = existing_slug.lower() if existing_slug else None
+    out: list[tuple[str, str]] = []
+    seen: set[str] = set()
+    for raw_url in raw_urls:
+        slug = extract_github_repo(str(raw_url or ""))
+        if not slug:
+            continue
+        low = slug.lower()
+        if low == existing_slug_low or low in seen:
+            continue
+        seen.add(low)
+        out.append((slug, f"https://github.com/{slug}"))
+    return out
+
+
 def _dedup_and_annotate(
     raw_items: list[dict[str, Any]],
     registry: Registry,
+    *,
+    client: HttpClient | None = None,
+    cfg: RadarConfig | None = None,
+    now: datetime | None = None,
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
     """
     Separate incoming raw items into:
@@ -71,17 +98,22 @@ def _dedup_and_annotate(
     - silent_merges: already-known items from another source (merged silently into registry on apply)
     - collisions: hard alias conflicts requiring operator attention
     """
+    ref_now = now or utc_now()
     candidates: list[dict[str, Any]] = []
     silent_merges: list[dict[str, Any]] = []
     collisions: list[dict[str, Any]] = []
     batch_alias_map: dict[str, int] = {}
+    seen_event_ids: set[str] = set()
+    inspected_repos: dict[str, dict[str, Any] | None] = {}
 
     for raw in raw_items:
         kind = raw.get("kind", "paper")
         if kind == "milestone":
             ev_id = raw.get("event_id")
-            if ev_id and ev_id in registry.event_ids:
+            if ev_id and (ev_id in registry.event_ids or ev_id in seen_event_ids):
                 continue
+            if ev_id:
+                seen_event_ids.add(ev_id)
             cand = dict(raw)
             cand["candidate_id"] = f"c-{len(candidates) + 1:04d}"
             candidates.append(cand)
@@ -105,7 +137,8 @@ def _dedup_and_annotate(
                 and int(raw["arxiv_version"]) > int(existing.get("arxiv_version") or 1)
             ):
                 ev_id = f"milestone:{matched_id}:arxiv_v{raw['arxiv_version']}"
-                if ev_id not in registry.event_ids:
+                if ev_id not in registry.event_ids and ev_id not in seen_event_ids:
+                    seen_event_ids.add(ev_id)
                     cand = dict(raw)
                     cand["kind"] = "milestone"
                     cand["milestone_type"] = "arxiv_revision"
@@ -114,17 +147,93 @@ def _dedup_and_annotate(
                     cand["candidate_id"] = f"c-{len(candidates) + 1:04d}"
                     candidates.append(cand)
                     continue
-            silent_merges.append(
-                {
-                    "item_id": matched_id,
-                    "source": raw.get("source"),
-                    "url": raw.get("url"),
-                    "add_aliases": [a for a in aliases if a not in existing.get("aliases", [])],
-                    "upvotes": raw.get("upvotes"),
-                    "points": raw.get("points"),
-                    "detected_github_urls": raw.get("detected_github_urls", []),
-                }
+
+            is_tracked_paper_needing_code = (
+                existing.get("kind") == "paper"
+                and existing.get("status") in {"must-read", "watchlist"}
+                and existing.get("code_status") != "released"
             )
+            new_gh_repos = (
+                _extract_new_github_repo_urls(raw.get("detected_github_urls") or [], existing.get("code_url"))
+                if is_tracked_paper_needing_code
+                else []
+            )
+            inspected_placeholder: dict[str, Any] | None = None
+            if new_gh_repos and client is not None and cfg is not None:
+                emitted_code_release = False
+                for repo_slug, _repo_url in new_gh_repos:
+                    cache_key = repo_slug.lower()
+                    if cache_key in inspected_repos:
+                        repo_info = inspected_repos[cache_key]
+                        if repo_info is None:
+                            continue
+                    else:
+                        try:
+                            repo_info = classify_github_repo_code_status(client, cfg, repo_slug)
+                            inspected_repos[cache_key] = repo_info
+                        except Exception:
+                            inspected_repos[cache_key] = None
+                            continue
+                    if repo_info["code_status"] == "released":
+                        ev_id = f"milestone:{matched_id}:code_released:{repo_info['repo_id']}"
+                        if ev_id not in registry.event_ids and ev_id not in seen_event_ids:
+                            seen_event_ids.add(ev_id)
+                            cand_aliases = [a for a in aliases if a not in existing.get("aliases", [])]
+                            repo_alias = f"github_repo_id:{repo_info['repo_id']}"
+                            if (
+                                registry.alias_to_id.get(repo_alias) in (None, matched_id)
+                                and repo_alias not in existing.get("aliases", [])
+                            ):
+                                cand_aliases.insert(0, repo_alias)
+                            candidates.append(
+                                {
+                                    "candidate_id": f"c-{len(candidates) + 1:04d}",
+                                    "kind": "milestone",
+                                    "milestone_type": "code_released",
+                                    "milestone_target_id": matched_id,
+                                    "event_id": ev_id,
+                                    "title": f"[Code Released] {existing.get('title') or raw.get('title', '')}",
+                                    "url": repo_info["url"],
+                                    "aliases": list(dict.fromkeys(cand_aliases)),
+                                    "source": raw.get("source") or "silent_merge",
+                                    "published_utc": raw.get("published_utc") or iso_utc(ref_now),
+                                    "code_status": "released",
+                                    "code_url": repo_info["url"],
+                                    "license": repo_info["license"],
+                                    "snippet": (
+                                        f"Tracked paper {matched_id} now has substantive code discovered via "
+                                        f"{raw.get('source') or 'cross-source merge'} at {repo_info['url']} "
+                                        f"({repo_info['code_files']} code files, "
+                                        f"license={repo_info['license'] or 'unknown'}, stars={repo_info['stars']})."
+                                    ),
+                                }
+                            )
+                        emitted_code_release = True
+                        break
+                    elif inspected_placeholder is None:
+                        inspected_placeholder = repo_info
+                if emitted_code_release:
+                    continue
+
+            sm_entry: dict[str, Any] = {
+                "item_id": matched_id,
+                "source": raw.get("source"),
+                "url": raw.get("url"),
+                "add_aliases": [a for a in aliases if a not in existing.get("aliases", [])],
+                "upvotes": raw.get("upvotes"),
+                "points": raw.get("points"),
+                "detected_github_urls": raw.get("detected_github_urls", []),
+            }
+            if new_gh_repos:
+                if inspected_placeholder is not None:
+                    sm_entry["discovered_code_url"] = inspected_placeholder["url"]
+                    sm_entry["discovered_code_status"] = inspected_placeholder["code_status"]
+                    sm_entry["discovered_code_checked_at"] = iso_utc(ref_now)
+                    sm_entry["schedule_immediate_code_check"] = False
+                else:
+                    sm_entry["discovered_code_url"] = new_gh_repos[0][1]
+                    sm_entry["schedule_immediate_code_check"] = True
+            silent_merges.append(sm_entry)
             continue
 
         # Intra-batch dedup across multiple sources in the same run (e.g., arXiv + HF + HN)
@@ -242,9 +351,17 @@ def cmd_fetch(cfg: RadarConfig, args: argparse.Namespace) -> int:
             # 5. npm registry
             npm_items, npm_info = collect_npm(client, cfg, cursors, now=now, force_backfill_days=backfill)
             raw_items.extend(npm_items)
-            source_health["npm"] = npm_info
-            if npm_info.get("status") == "ok" and npm_info.get("watermark_utc"):
-                pending_watermarks["npm"] = {"watermark_utc": npm_info["watermark_utc"]}
+            if npm_info.get("per_package"):
+                for pkey, pinfo in npm_info["per_package"].items():
+                    source_health[pkey] = pinfo
+                    if pinfo.get("status") == "ok" and pinfo.get("watermark_utc"):
+                        pending_watermarks[pkey] = {"watermark_utc": pinfo["watermark_utc"]}
+                if npm_info.get("status") == "ok" and npm_info.get("watermark_utc"):
+                    pending_watermarks["npm"] = {"watermark_utc": npm_info["watermark_utc"]}
+            else:
+                source_health["npm"] = npm_info
+                if npm_info.get("status") == "ok" and npm_info.get("watermark_utc"):
+                    pending_watermarks["npm"] = {"watermark_utc": npm_info["watermark_utc"]}
 
             # 6. HN Algolia
             hn_items, hn_info = collect_hn(client, cfg, cursors, now=now, force_backfill_days=backfill)
@@ -278,7 +395,13 @@ def cmd_fetch(cfg: RadarConfig, args: argparse.Namespace) -> int:
             pending_watermarks = fixture_data.get("pending_watermarks", {})
             milestone_checked_updates = fixture_data.get("milestone_checked_updates", [])
 
-        candidates, silent_merges, collisions = _dedup_and_annotate(raw_items, registry)
+        candidates, silent_merges, collisions = _dedup_and_annotate(
+            raw_items,
+            registry,
+            client=None if args.offline_fixture else client,
+            cfg=cfg,
+            now=now,
+        )
         run_dir.mkdir(parents=True, exist_ok=True)
         payload = {
             "schema_version": 1,
@@ -488,12 +611,45 @@ def cmd_apply(cfg: RadarConfig, args: argparse.Namespace) -> int:
             iid = sm["item_id"]
             if iid not in registry.items:
                 continue
+            existing = registry.items[iid]
+            set_fields: dict[str, Any] = {"last_seen": now_iso}
+            if (
+                existing.get("kind") == "paper"
+                and existing.get("status") in {"must-read", "watchlist"}
+                and existing.get("code_status") != "released"
+            ):
+                disc_url = sm.get("discovered_code_url")
+                if not disc_url and sm.get("detected_github_urls"):
+                    new_repos = _extract_new_github_repo_urls(
+                        sm.get("detected_github_urls") or [], existing.get("code_url")
+                    )
+                    if new_repos:
+                        disc_url = new_repos[0][1]
+                if disc_url:
+                    existing_slug = extract_github_repo(existing.get("code_url") or "")
+                    disc_slug = extract_github_repo(str(disc_url))
+                    if not existing_slug or (disc_slug and disc_slug.lower() != existing_slug.lower()):
+                        set_fields["code_url"] = disc_url
+                        disc_status = sm.get("discovered_code_status")
+                        if disc_status == "placeholder" and existing.get("code_status") in (None, "none"):
+                            set_fields["code_status"] = "placeholder"
+                        if sm.get("discovered_code_checked_at"):
+                            set_fields["code_checked_at"] = sm["discovered_code_checked_at"]
+                            if not existing.get("next_code_check_at"):
+                                set_fields["next_code_check_at"] = (
+                                    compute_next_check_at(
+                                        existing.get("first_seen") or now_iso, intervals, now=now
+                                    )
+                                    or iso_utc(now + timedelta(days=intervals[0] if intervals else 3))
+                                )
+                        else:
+                            set_fields["next_code_check_at"] = now_iso
             registry.update_item(
                 iid,
                 run_id=args.run,
                 add_aliases=sm.get("add_aliases") or None,
                 add_sources=[{"source": sm.get("source"), "url": sm.get("url"), "seen_at": now_iso}],
-                set_fields={"last_seen": now_iso},
+                set_fields=set_fields,
             )
             touched_item_ids.add(iid)
 
@@ -581,12 +737,25 @@ def cmd_apply(cfg: RadarConfig, args: argparse.Namespace) -> int:
                 target_id = dec["merge_into"]
                 existing = registry.items[target_id]
                 new_aliases = [a for a in cand.get("aliases", []) if a not in existing.get("aliases", [])]
+                merge_set_fields: dict[str, Any] = {"last_seen": now_iso}
+                if (
+                    existing.get("kind") == "paper"
+                    and existing.get("status") in {"must-read", "watchlist"}
+                    and existing.get("code_status") != "released"
+                    and cand.get("detected_github_urls")
+                ):
+                    new_repos = _extract_new_github_repo_urls(
+                        cand.get("detected_github_urls") or [], existing.get("code_url")
+                    )
+                    if new_repos:
+                        merge_set_fields["code_url"] = new_repos[0][1]
+                        merge_set_fields["next_code_check_at"] = now_iso
                 registry.update_item(
                     target_id,
                     run_id=args.run,
                     add_aliases=new_aliases or None,
                     add_sources=[{"source": cand.get("source"), "url": cand.get("url"), "seen_at": now_iso}],
-                    set_fields={"last_seen": now_iso},
+                    set_fields=merge_set_fields,
                 )
                 touched_item_ids.add(target_id)
 

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import http.client
 import json
 import os
 import time
@@ -9,6 +10,8 @@ import urllib.request
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
+
+RETRYABLE_HTTP_CODES = frozenset({429, 500, 502, 503, 504})
 
 
 @dataclass
@@ -27,6 +30,10 @@ class RadarConfig:
     @property
     def http_timeout(self) -> int:
         return int(self.sources.get("general", {}).get("http_timeout_sec", 25))
+
+    @property
+    def http_retries(self) -> int:
+        return int(self.sources.get("general", {}).get("http_retries", 2))
 
     @property
     def user_agent(self) -> str:
@@ -122,14 +129,17 @@ class HttpClient:
         headers: dict[str, str] | None = None,
         bucket: str = "default",
         min_interval_sec: float = 0.0,
-        retries: int = 2,
+        retries: int | None = None,
         timeout: int | None = None,
+        backoff_base_sec: float = 1.5,
+        max_backoff_sec: float = 15.0,
     ) -> tuple[bytes, dict[str, str]]:
         req_headers = {"User-Agent": self.cfg.user_agent}
         if headers:
             req_headers.update(headers)
+        max_retries = max(0, self.cfg.http_retries if retries is None else retries)
         last_exc: Exception | None = None
-        for attempt in range(retries + 1):
+        for attempt in range(max_retries + 1):
             self._pace(bucket, min_interval_sec)
             req = urllib.request.Request(url, headers=req_headers, method="GET")
             try:
@@ -139,16 +149,29 @@ class HttpClient:
                     return raw, resp_headers
             except urllib.error.HTTPError as exc:
                 last_exc = exc
-                if exc.code in (429, 500, 502, 503, 504) and attempt < retries:
+                if exc.code in RETRYABLE_HTTP_CODES and attempt < max_retries:
                     retry_after = exc.headers.get("Retry-After") if exc.headers else None
-                    delay = float(retry_after) if retry_after and retry_after.isdigit() else 2.0 * (attempt + 1)
-                    time.sleep(min(delay, 15.0))
+                    delay = backoff_base_sec * (2**attempt)
+                    if retry_after:
+                        ra_clean = str(retry_after).strip()
+                        try:
+                            parsed_ra = float(ra_clean)
+                            if parsed_ra >= 0:
+                                delay = parsed_ra
+                        except ValueError:
+                            pass
+                    try:
+                        exc.close()
+                    except Exception:
+                        pass
+                    time.sleep(min(delay, max_backoff_sec))
                     continue
                 raise
-            except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            except (urllib.error.URLError, TimeoutError, ConnectionResetError, http.client.HTTPException, OSError) as exc:
                 last_exc = exc
-                if attempt < retries:
-                    time.sleep(1.5 * (attempt + 1))
+                if attempt < max_retries:
+                    delay = min(backoff_base_sec * (2**attempt), max_backoff_sec)
+                    time.sleep(delay)
                     continue
                 raise
         assert last_exc is not None
@@ -161,7 +184,7 @@ class HttpClient:
         headers: dict[str, str] | None = None,
         bucket: str = "default",
         min_interval_sec: float = 0.0,
-        retries: int = 2,
+        retries: int | None = None,
         timeout: int | None = None,
     ) -> tuple[str, dict[str, str]]:
         raw, resp_headers = self.get_bytes(
@@ -181,7 +204,7 @@ class HttpClient:
         headers: dict[str, str] | None = None,
         bucket: str = "default",
         min_interval_sec: float = 0.0,
-        retries: int = 2,
+        retries: int | None = None,
         timeout: int | None = None,
     ) -> tuple[Any, dict[str, str]]:
         text, resp_headers = self.get_text(

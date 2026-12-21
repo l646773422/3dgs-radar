@@ -5,10 +5,14 @@ import shutil
 import subprocess
 import tempfile
 import unittest
+from datetime import datetime, timezone
 from pathlib import Path
+from unittest import mock
 
-from radar.cli import main as radar_main
+from radar.cli import _dedup_and_annotate, main as radar_main
+from radar.config import load_config
 from radar.registry import CursorStore, Registry
+from radar.utils import parse_iso_utc
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -279,6 +283,214 @@ class TestEndToEndDrills(unittest.TestCase):
             reg = Registry.load(repo / "state" / "registry.jsonl")
             self.assertEqual(len(reg.items), 0)
             self.assertFalse((repo / "digests" / "2026-12-18.md").exists())
+
+    def test_silent_merge_preserves_detected_github_urls_offline_and_online(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            repo, _ = _setup_temp_repo(tmp_path)
+
+            # Day 1: create tracked paper with code_status="none" and no code_url
+            day1_fix = tmp_path / "d1.json"
+            day1_fix.write_text(
+                json.dumps(
+                    {
+                        "items": [
+                            {
+                                "kind": "paper",
+                                "title": "SparseStream 4DGS",
+                                "url": "https://arxiv.org/abs/2612.04444",
+                                "aliases": ["arxiv:2612.04444"],
+                                "source": "arxiv_rss",
+                                "arxiv_id": "2612.04444",
+                                "arxiv_version": 1,
+                                "snippet": "Compact streaming 4DGS.",
+                                "matched_keywords": ["4dgs"],
+                            }
+                        ],
+                        "source_health": {"arxiv": {"status": "ok", "count": 1}},
+                        "pending_watermarks": {},
+                    }
+                ),
+                encoding="utf-8",
+            )
+            self.assertEqual(
+                radar_main(["--repo", str(repo), "fetch", "--run", "run-1", "--date", "2026-12-18", "--offline-fixture", str(day1_fix)]),
+                0,
+            )
+            cand1 = json.loads((repo / "runs" / "run-1" / "candidates.json").read_text(encoding="utf-8"))
+            dec1 = {
+                "schema_version": 1,
+                "run_id": "run-1",
+                "business_date": "2026-12-18",
+                "candidates_sha256": cand1["candidates_sha256"],
+                "generated_by": "test-bot",
+                "decisions": [
+                    {
+                        "candidate_id": "c-0001",
+                        "action": "create",
+                        "merge_into": None,
+                        "status": "must-read",
+                        "status_reason": "high_impact_direct_fit",
+                        "read_depth": "abstract",
+                        "tags": ["4dgs-dynamic"],
+                        "target_projects": ["4dgs-spatial-platform"],
+                        "relevance_score": 4.5,
+                        "one_liner": "Streams 4DGS.",
+                        "summary": "Abstract summary.",
+                        "code_status": "none",
+                    }
+                ],
+            }
+            (repo / "runs" / "run-1" / "decisions.json").write_text(json.dumps(dec1), encoding="utf-8")
+            self.assertEqual(radar_main(["--repo", str(repo), "apply", "--run", "run-1", "--no-commit"]), 0)
+
+            reg1 = Registry.load(repo / "state" / "registry.jsonl")
+            item_id = "r-20261218-0001"
+            self.assertIsNone(reg1.items[item_id]["code_url"])
+            self.assertEqual(reg1.items[item_id]["code_status"], "none")
+
+            # Part A (Online): _dedup_and_annotate inspects repo via classify_github_repo_code_status
+            cfg = load_config(repo)
+            now_dt = datetime(2026, 12, 19, 2, 0, 0, tzinfo=timezone.utc)
+            hf_raw = [
+                {
+                    "kind": "paper",
+                    "title": "SparseStream 4DGS",
+                    "url": "https://arxiv.org/abs/2612.04444",
+                    "aliases": ["arxiv:2612.04444", "url:https://huggingface.co/papers/2612.04444"],
+                    "source": "huggingface_daily",
+                    "detected_github_urls": ["https://github.com/acme/sparsestream-4dgs"],
+                },
+                # Also simulate milestone_poller emitting the same event_id in the same run -> must deduplicate!
+                {
+                    "kind": "milestone",
+                    "milestone_type": "code_released",
+                    "milestone_target_id": item_id,
+                    "event_id": f"milestone:{item_id}:code_released:555123",
+                    "title": "[Code Released] SparseStream 4DGS",
+                    "url": "https://github.com/acme/sparsestream-4dgs",
+                    "aliases": ["github_repo_id:555123"],
+                    "source": "milestone_poller",
+                    "code_status": "released",
+                    "code_url": "https://github.com/acme/sparsestream-4dgs",
+                },
+            ]
+            released_repo_info = {
+                "repo": "acme/sparsestream-4dgs",
+                "repo_id": 555123,
+                "url": "https://github.com/acme/sparsestream-4dgs",
+                "code_status": "released",
+                "code_files": 14,
+                "license": "MIT",
+                "stars": 88,
+                "pushed_at": "2026-12-19T00:00:00Z",
+            }
+            with mock.patch("radar.cli.classify_github_repo_code_status", return_value=released_repo_info) as mock_cls:
+                cands_on, sm_on, col_on = _dedup_and_annotate(
+                    hf_raw, reg1, client=object(), cfg=cfg, now=now_dt  # type: ignore[arg-type]
+                )
+                self.assertEqual(mock_cls.call_count, 1)
+                self.assertEqual(col_on, [])
+                self.assertEqual(sm_on, [])
+                self.assertEqual(len(cands_on), 1)
+                self.assertEqual(cands_on[0]["kind"], "milestone")
+                self.assertEqual(cands_on[0]["milestone_type"], "code_released")
+                self.assertEqual(cands_on[0]["milestone_target_id"], item_id)
+                self.assertEqual(cands_on[0]["event_id"], f"milestone:{item_id}:code_released:555123")
+                self.assertEqual(cands_on[0]["code_url"], "https://github.com/acme/sparsestream-4dgs")
+
+            # Verify idempotency: if event_id is already in registry.event_ids, no duplicate milestone is emitted
+            reg1.event_ids.add(f"milestone:{item_id}:code_released:555123")
+            with mock.patch("radar.cli.classify_github_repo_code_status", return_value=released_repo_info):
+                cands_dup, _, _ = _dedup_and_annotate(
+                    [hf_raw[0]], reg1, client=object(), cfg=cfg, now=now_dt  # type: ignore[arg-type]
+                )
+                self.assertEqual(cands_dup, [])
+
+            # Online placeholder classification: stays in silent_merges with placeholder metadata (no false milestone)
+            placeholder_repo_info = {
+                "repo": "acme/sparsestream-4dgs",
+                "repo_id": 555123,
+                "url": "https://github.com/acme/sparsestream-4dgs",
+                "code_status": "placeholder",
+                "code_files": 0,
+                "license": None,
+                "stars": 12,
+                "pushed_at": "2026-12-19T00:00:00Z",
+            }
+            with mock.patch("radar.cli.classify_github_repo_code_status", return_value=placeholder_repo_info):
+                cands_ph, sm_ph, _ = _dedup_and_annotate(
+                    [hf_raw[0]], reg1, client=object(), cfg=cfg, now=now_dt  # type: ignore[arg-type]
+                )
+                self.assertEqual(cands_ph, [])
+                self.assertEqual(len(sm_ph), 1)
+                self.assertEqual(sm_ph[0]["discovered_code_url"], "https://github.com/acme/sparsestream-4dgs")
+                self.assertEqual(sm_ph[0]["discovered_code_status"], "placeholder")
+                self.assertFalse(sm_ph[0]["schedule_immediate_code_check"])
+
+            # Online inspection transient failure: gracefully falls back to silent_merge with immediate check
+            with mock.patch("radar.cli.classify_github_repo_code_status", side_effect=RuntimeError("github 503")):
+                cands_err, sm_err, _ = _dedup_and_annotate(
+                    [hf_raw[0]], reg1, client=object(), cfg=cfg, now=now_dt  # type: ignore[arg-type]
+                )
+                self.assertEqual(cands_err, [])
+                self.assertEqual(len(sm_err), 1)
+                self.assertEqual(sm_err[0]["discovered_code_url"], "https://github.com/acme/sparsestream-4dgs")
+                self.assertTrue(sm_err[0]["schedule_immediate_code_check"])
+
+            # Part B (Offline fixture): zero network calls, propagates code_url + schedules immediate check
+            day2_fix = tmp_path / "d2.json"
+            day2_fix.write_text(
+                json.dumps(
+                    {
+                        "items": [
+                            {
+                                "kind": "paper",
+                                "title": "SparseStream 4DGS",
+                                "url": "https://arxiv.org/abs/2612.04444",
+                                "aliases": ["arxiv:2612.04444", "url:https://huggingface.co/papers/2612.04444"],
+                                "source": "huggingface_daily",
+                                "detected_github_urls": ["https://github.com/acme/sparsestream-4dgs"],
+                            }
+                        ],
+                        "source_health": {"huggingface_daily": {"status": "ok", "count": 1}},
+                        "pending_watermarks": {},
+                    }
+                ),
+                encoding="utf-8",
+            )
+            with mock.patch("radar.cli.classify_github_repo_code_status", side_effect=AssertionError("No network in offline fixture")):
+                self.assertEqual(
+                    radar_main(["--repo", str(repo), "fetch", "--run", "run-2", "--date", "2026-12-19", "--offline-fixture", str(day2_fix)]),
+                    0,
+                )
+            cand2 = json.loads((repo / "runs" / "run-2" / "candidates.json").read_text(encoding="utf-8"))
+            self.assertEqual(cand2["candidates"], [])
+            self.assertEqual(len(cand2["silent_merges"]), 1)
+            self.assertEqual(cand2["silent_merges"][0]["discovered_code_url"], "https://github.com/acme/sparsestream-4dgs")
+            self.assertTrue(cand2["silent_merges"][0]["schedule_immediate_code_check"])
+
+            dec2 = {
+                "schema_version": 1,
+                "run_id": "run-2",
+                "business_date": "2026-12-19",
+                "candidates_sha256": cand2["candidates_sha256"],
+                "generated_by": "test-bot",
+                "decisions": [],
+            }
+            (repo / "runs" / "run-2" / "decisions.json").write_text(json.dumps(dec2), encoding="utf-8")
+            self.assertEqual(radar_main(["--repo", str(repo), "apply", "--run", "run-2", "--no-commit"]), 0)
+
+            reg2 = Registry.load(repo / "state" / "registry.jsonl")
+            updated = reg2.items[item_id]
+            self.assertEqual(updated["code_url"], "https://github.com/acme/sparsestream-4dgs")
+            self.assertIsNotNone(updated["next_code_check_at"])
+            # Scheduled immediately (due now)
+            due_now = reg2.due_milestone_items(now=parse_iso_utc(updated["next_code_check_at"]))
+            self.assertEqual([it["id"] for it in due_now], [item_id])
+            # Re-rendered card displays the newly discovered GitHub link
+            card_md = (repo / updated["card_path"]).read_text(encoding="utf-8")
+            self.assertIn("https://github.com/acme/sparsestream-4dgs", card_md)
 
 
 if __name__ == "__main__":

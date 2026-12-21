@@ -55,11 +55,19 @@ negative_phrases = [
   "gaussian distribution",
   "gaussian kernel",
   "gaussian filter",
+]
+
+# Out-of-scope domain terms: ALWAYS reject even when a strong 3DGS anchor is present.
+hard_negative_phrases = [
   "endoscopy",
+  "endoscopic",
+  "laparoscopic",
   "colonoscopy",
   "histopathology",
   "remote sensing",
   "hyperspectral",
+  "cardiac mri",
+  "x-ray",
 ]
 
 [arxiv]
@@ -80,6 +88,8 @@ enabled = true
 api_base = "https://api.github.com"
 search_min_interval_sec = 2.2
 non_trivial_pr_min_lines = 40
+pr_per_page = 50
+pr_max_pages = 4
 bot_authors = [
   "dependabot[bot]",
   "renovate[bot]",
@@ -104,6 +114,17 @@ queries = [
   "\"gaussian splatting\" in:name,description,readme",
   "3dgs OR 4dgs in:name,description,topics",
   "gsplat OR supersplat OR \"splat\" webgpu OR webxr in:name,description,readme",
+]
+spam_patterns = [
+  "\\bblender[-_\\s]?\\d",
+  "\\bhoudini[-_\\s]?\\d",
+  "\\bphotoshop\\b",
+  "\\bpremiere\\b",
+  "\\bafter[-_\\s]?effects\\b",
+  "\\bautocad\\b",
+  "\\bcinema[-_\\s]?4d\\b",
+  "\\bzbrush\\b",
+  "\\b(crack(?:ed)?|keygen|serial[-_\\s]?key|activation[-_\\s]?key|free[-_\\s]?download|full[-_\\s]?version|pre[-_\\s]?activated|repack)\\b",
 ]
 
 # Vertical 3DGS / 4DGS / calibration repos: track Releases/Tags + non-trivial merged PRs.
@@ -227,7 +248,7 @@ tier = "broad"
 track_releases = true
 track_tags = false
 track_prs = true
-pr_keywords = ["splat", "gaussian", "webxr", "webgpu", "batchedmesh"]
+pr_keywords = ["splat", "gaussian", "webxr", "batchedmesh"]
 projects = ["4dgs-spatial-platform"]
 
 [[github.repos]]
@@ -259,9 +280,9 @@ projects = ["4dgs-spatial-platform"]
 
 [npm]
 enabled = true
+skip_prereleases = true
 packages = [
   "@playcanvas/splat-transform",
-  "@playcanvas/supersplat",
   "playcanvas",
   "three",
 ]
