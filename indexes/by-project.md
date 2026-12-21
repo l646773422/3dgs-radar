@@ -2,6 +2,10 @@
 
 ## 3d-pipeline (`3d-pipeline`)
 
+- **2026-12-21** `[must-read]` [BinCVER/Flash4DGS: Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering (ICLR 2027)](../items/2026/12/21/r-20261221-0004--bincver-flash4dgs-flash4dgs-fast-and-compact-4d-gaussian-spl.md)
+- **2026-12-21** `[watchlist]` [Lens Studio 5.26 Imports Static Gaussian Splats as GSAF](../items/2026/12/21/r-20261221-0007--lens-studio-5-26-imports-static-gaussian-splats-as-gsaf.md)
+- **2026-12-21** `[watchlist]` [Blender Agent Skills 2.1.1 Brings Gaussian Splat Inspection](../items/2026/12/21/r-20261221-0006--blender-agent-skills-2-1-1-brings-gaussian-splat-inspection.md)
+- **2026-12-21** `[watchlist]` [colmap/colmap PR #5417: Add SMERF MP-SfM overlap split datasets to reconstruction benchmark](../items/2026/12/21/r-20261221-0003--colmap-colmap-pr-5417-add-smerf-mp-sfm-overlap-split-dataset.md)
 - **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-18** `[must-read]` [Edge-based Pose Optimization for 3D Foundation Models Revisited](../items/2026/12/18/r-20261218-0056--edge-based-pose-optimization-for-3d-foundation-models-revisi.md)
 - **2026-12-18** `[must-read]` [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0017--gs-learned-directional-culling-for-3d-gaussian-splatting.md)
@@ -41,6 +45,10 @@
 
 ## 4DGS-Spatial-Platform (`4dgs-spatial-platform`)
 
+- **2026-12-21** `[must-read]` [BinCVER/Flash4DGS: Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering (ICLR 2027)](../items/2026/12/21/r-20261221-0004--bincver-flash4dgs-flash4dgs-fast-and-compact-4d-gaussian-spl.md)
+- **2026-12-21** `[watchlist]` [Lens Studio 5.26 Imports Static Gaussian Splats as GSAF](../items/2026/12/21/r-20261221-0007--lens-studio-5-26-imports-static-gaussian-splats-as-gsaf.md)
+- **2026-12-21** `[watchlist]` [artem-kaseka/photo-to-3dgs: Google Antigravity Agent Skill: turn any still photo into a 60 fps Three.js + 3DGS multi-element showcase with 5 lookdev passes, MP4 export, and stereo audio.](../items/2026/12/21/r-20261221-0005--artem-kaseka-photo-to-3dgs-google-antigravity-agent-skill-tu.md)
+- **2026-12-21** `[watchlist]` [SoftIcon Splat Viewer 1.1 WordPress Plugin Adds a Ruler](../items/2026/12/21/r-20261221-0008--softicon-splat-viewer-1-1-wordpress-plugin-adds-a-ruler.md)
 - **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36041: Renderers: Improve backgroundBlurriness with BackgroundBlurGenerator.](../items/2026/12/19/r-20261219-0007--mrdoob-three-js-pr-36041-renderers-improve-backgroundblurrin.md)
 - **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36059: Examples: Add `webgpu_baking_lightprobes`.](../items/2026/12/19/r-20261219-0004--mrdoob-three-js-pr-36059-examples-add-webgpu-baking-lightpro.md)
 - **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36061: Addons: Remove `ProgressiveLightMap`.](../items/2026/12/19/r-20261219-0005--mrdoob-three-js-pr-36061-addons-remove-progressivelightmap.md)

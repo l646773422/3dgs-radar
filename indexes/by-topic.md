@@ -1,7 +1,8 @@
 # Index by Topic
 
-## `calibration` (17)
+## `calibration` (18)
 
+- **2026-12-21** `[watchlist]` [colmap/colmap PR #5417: Add SMERF MP-SfM overlap split datasets to reconstruction benchmark](../items/2026/12/21/r-20261221-0003--colmap-colmap-pr-5417-add-smerf-mp-sfm-overlap-split-dataset.md)
 - **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-18** `[watchlist]` [colmap/colmap PR #5235: Turn pose_prior_mapper into a deprecated alias of mapper](../items/2026/12/18/r-20261218-0101--colmap-colmap-pr-5235-turn-pose-prior-mapper-into-a-deprecat.md)
 - **2026-12-18** `[watchlist]` [colmap/colmap PR #5237: Remove the deprecated pose prior bundle adjuster API](../items/2026/12/18/r-20261218-0099--colmap-colmap-pr-5237-remove-the-deprecated-pose-prior-bundl.md)
@@ -20,8 +21,9 @@
 - **2026-12-18** `[watchlist]` [AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0025--autocolmap-an-agentic-harness-for-tuning-sfm-in-3d-gaussian.md)
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 
-## `sfm-pose-free` (10)
+## `sfm-pose-free` (11)
 
+- **2026-12-21** `[watchlist]` [colmap/colmap PR #5417: Add SMERF MP-SfM overlap split datasets to reconstruction benchmark](../items/2026/12/21/r-20261221-0003--colmap-colmap-pr-5417-add-smerf-mp-sfm-overlap-split-dataset.md)
 - **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-18** `[watchlist]` [colmap/colmap PR #5396: Normalize fundamental matrix from shared/one-sided focal two-view estimation](../items/2026/12/18/r-20261218-0092--colmap-colmap-pr-5396-normalize-fundamental-matrix-from-shar.md)
 - **2026-12-18** `[watchlist]` [Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting](../items/2026/12/18/r-20261218-0057--probabilistic-projection-for-adaptive-camera-optimization-in.md)
@@ -57,8 +59,10 @@
 - **2026-12-18** `[watchlist]` [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](../items/2026/12/18/r-20261218-0014--flowsplat-global-gaussian-allocation-for-sparse-view-reconst.md)
 - **2026-12-18** `[watchlist]` [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](../items/2026/12/18/r-20261218-0005--detailtune4d-a-plug-in-for-refining-local-detail-in-dynamic.md)
 
-## `4dgs-dynamic` (10)
+## `4dgs-dynamic` (12)
 
+- **2026-12-21** `[watchlist]` [Lens Studio 5.26 Imports Static Gaussian Splats as GSAF](../items/2026/12/21/r-20261221-0007--lens-studio-5-26-imports-static-gaussian-splats-as-gsaf.md)
+- **2026-12-21** `[must-read]` [BinCVER/Flash4DGS: Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering (ICLR 2027)](../items/2026/12/21/r-20261221-0004--bincver-flash4dgs-flash4dgs-fast-and-compact-4d-gaussian-spl.md)
 - **2026-12-18** `[watchlist]` [TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video](../items/2026/12/18/r-20261218-0060--timeresgs-temporally-resamplable-4d-gaussian-splatting-for-v.md)
 - **2026-12-18** `[watchlist]` [Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes](../items/2026/12/18/r-20261218-0047--fast4dgs-optimizing-4d-gaussian-splatting-in-minutes.md)
 - **2026-12-18** `[must-read]` [DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting](../items/2026/12/18/r-20261218-0041--damn-gs-decoupled-appearance-and-motion-for-non-rigid-gaussi.md)
@@ -70,8 +74,10 @@
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 - **2026-12-18** `[watchlist]` [Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression](../items/2026/12/18/r-20261218-0002--coordinate-reshaped-triplane-video-representation-for-dynami.md)
 
-## `rendering-optimization` (16)
+## `rendering-optimization` (18)
 
+- **2026-12-21** `[watchlist]` [artem-kaseka/photo-to-3dgs: Google Antigravity Agent Skill: turn any still photo into a 60 fps Three.js + 3DGS multi-element showcase with 5 lookdev passes, MP4 export, and stereo audio.](../items/2026/12/21/r-20261221-0005--artem-kaseka-photo-to-3dgs-google-antigravity-agent-skill-tu.md)
+- **2026-12-21** `[must-read]` [BinCVER/Flash4DGS: Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering (ICLR 2027)](../items/2026/12/21/r-20261221-0004--bincver-flash4dgs-flash4dgs-fast-and-compact-4d-gaussian-spl.md)
 - **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36041: Renderers: Improve backgroundBlurriness with BackgroundBlurGenerator.](../items/2026/12/19/r-20261219-0007--mrdoob-three-js-pr-36041-renderers-improve-backgroundblurrin.md)
 - **2026-12-18** `[watchlist]` [jordan-gibbs/QuasiRay: Ray tracing approximation in your browser. QuasiRay is a real-time WebGPU renderer for Three.js that uses Gaussian splatting to cache lighting on mesh surfaces.](../items/2026/12/18/r-20261218-0102--jordan-gibbs-quasiray-ray-tracing-approximation-in-your-brow.md)
 - **2026-12-18** `[watchlist]` [mrdoob/three.js PR #36011: WebGLUniforms: Avoid boxed numbers in float uniform caches.](../items/2026/12/18/r-20261218-0091--mrdoob-three-js-pr-36011-webgluniforms-avoid-boxed-numbers-i.md)
@@ -89,8 +95,10 @@
 - **2026-12-18** `[must-read]` [DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting](../items/2026/12/18/r-20261218-0041--damn-gs-decoupled-appearance-and-motion-for-non-rigid-gaussi.md)
 - **2026-12-18** `[must-read]` [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0017--gs-learned-directional-culling-for-3d-gaussian-splatting.md)
 
-## `web-xr-webgpu` (14)
+## `web-xr-webgpu` (16)
 
+- **2026-12-21** `[watchlist]` [SoftIcon Splat Viewer 1.1 WordPress Plugin Adds a Ruler](../items/2026/12/21/r-20261221-0008--softicon-splat-viewer-1-1-wordpress-plugin-adds-a-ruler.md)
+- **2026-12-21** `[watchlist]` [artem-kaseka/photo-to-3dgs: Google Antigravity Agent Skill: turn any still photo into a 60 fps Three.js + 3DGS multi-element showcase with 5 lookdev passes, MP4 export, and stereo audio.](../items/2026/12/21/r-20261221-0005--artem-kaseka-photo-to-3dgs-google-antigravity-agent-skill-tu.md)
 - **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36041: Renderers: Improve backgroundBlurriness with BackgroundBlurGenerator.](../items/2026/12/19/r-20261219-0007--mrdoob-three-js-pr-36041-renderers-improve-backgroundblurrin.md)
 - **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36059: Examples: Add `webgpu_baking_lightprobes`.](../items/2026/12/19/r-20261219-0004--mrdoob-three-js-pr-36059-examples-add-webgpu-baking-lightpro.md)
 - **2026-12-18** `[watchlist]` [jordan-gibbs/QuasiRay: Ray tracing approximation in your browser. QuasiRay is a real-time WebGPU renderer for Three.js that uses Gaussian splatting to cache lighting on mesh surfaces.](../items/2026/12/18/r-20261218-0102--jordan-gibbs-quasiray-ray-tracing-approximation-in-your-brow.md)
@@ -106,8 +114,11 @@
 - **2026-12-18** `[watchlist]` [playcanvas/engine PR #10386: fix: Copy the camera image on WebGL from the first frame, and keep it out of other draws](../items/2026/12/18/r-20261218-0071--playcanvas-engine-pr-10386-fix-copy-the-camera-image-on-webg.md)
 - **2026-12-18** `[must-read]` [playcanvas/engine v2.25.0: v2.25.0](../items/2026/12/18/r-20261218-0068--playcanvas-engine-v2-25-0-v2-25-0.md)
 
-## `compression-formats` (13)
+## `compression-formats` (16)
 
+- **2026-12-21** `[watchlist]` [Lens Studio 5.26 Imports Static Gaussian Splats as GSAF](../items/2026/12/21/r-20261221-0007--lens-studio-5-26-imports-static-gaussian-splats-as-gsaf.md)
+- **2026-12-21** `[watchlist]` [Blender Agent Skills 2.1.1 Brings Gaussian Splat Inspection](../items/2026/12/21/r-20261221-0006--blender-agent-skills-2-1-1-brings-gaussian-splat-inspection.md)
+- **2026-12-21** `[must-read]` [BinCVER/Flash4DGS: Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering (ICLR 2027)](../items/2026/12/21/r-20261221-0004--bincver-flash4dgs-flash4dgs-fast-and-compact-4d-gaussian-spl.md)
 - **2026-12-18** `[watchlist]` [sparkjsdev/spark PR #508: Generate types from spark-rs for Packed-/ExtSplatsResult](../items/2026/12/18/r-20261218-0085--sparkjsdev-spark-pr-508-generate-types-from-spark-rs-for-pac.md)
 - **2026-12-18** `[watchlist]` [sparkjsdev/spark PR #513: Replace ruzstd with zrip for SPZ v4 ZSTD decompression](../items/2026/12/18/r-20261218-0084--sparkjsdev-spark-pr-513-replace-ruzstd-with-zrip-for-spz-v4.md)
 - **2026-12-18** `[watchlist]` [sparkjsdev/spark PR #526: Fix SH decoding for custom splat encodings during LoD generation](../items/2026/12/18/r-20261218-0083--sparkjsdev-spark-pr-526-fix-sh-decoding-for-custom-splat-enc.md)
@@ -122,16 +133,18 @@
 - **2026-12-18** `[watchlist]` [Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission](../items/2026/12/18/r-20261218-0003--efficient-conversion-of-3d-pbr-meshes-to-a-relightable-tripl.md)
 - **2026-12-18** `[watchlist]` [Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression](../items/2026/12/18/r-20261218-0002--coordinate-reshaped-triplane-video-representation-for-dynami.md)
 
-## `pruning-distillation` (5)
+## `pruning-distillation` (6)
 
+- **2026-12-21** `[must-read]` [BinCVER/Flash4DGS: Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering (ICLR 2027)](../items/2026/12/21/r-20261221-0004--bincver-flash4dgs-flash4dgs-fast-and-compact-4d-gaussian-spl.md)
 - **2026-12-18** `[watchlist]` [SensitiveSplat: Feed-Forward Controllable 3D Gaussian Splatting via Rendering Sensitivity and Self Distillation](../items/2026/12/18/r-20261218-0050--sensitivesplat-feed-forward-controllable-3d-gaussian-splatti.md)
 - **2026-12-18** `[watchlist]` [Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes](../items/2026/12/18/r-20261218-0047--fast4dgs-optimizing-4d-gaussian-splatting-in-minutes.md)
 - **2026-12-18** `[watchlist]` [PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views](../items/2026/12/18/r-20261218-0034--pivotsplat-geometrically-accurate-feed-forward-gaussian-spla.md)
 - **2026-12-18** `[must-read]` [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0017--gs-learned-directional-culling-for-3d-gaussian-splatting.md)
 - **2026-12-18** `[watchlist]` [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](../items/2026/12/18/r-20261218-0014--flowsplat-global-gaussian-allocation-for-sparse-view-reconst.md)
 
-## `filtering-denoising` (4)
+## `filtering-denoising` (5)
 
+- **2026-12-21** `[watchlist]` [Blender Agent Skills 2.1.1 Brings Gaussian Splat Inspection](../items/2026/12/21/r-20261221-0006--blender-agent-skills-2-1-1-brings-gaussian-splat-inspection.md)
 - **2026-12-18** `[watchlist]` [playcanvas/splat-transform PR #394: Report per-filter Gaussian counts on the streaming path](../items/2026/12/18/r-20261218-0067--playcanvas-splat-transform-pr-394-report-per-filter-gaussian.md)
 - **2026-12-18** `[watchlist]` [RefSift-GS: Reference Sifting in 3D Gaussian Splatting for Novel View Synthesis Under Challenging Illumination](../items/2026/12/18/r-20261218-0045--refsift-gs-reference-sifting-in-3d-gaussian-splatting-for-no.md)
 - **2026-12-18** `[watchlist]` [PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields](../items/2026/12/18/r-20261218-0028--pnfsurf-gaussian-surface-reconstruction-guided-by-projective.md)
@@ -158,13 +171,19 @@
 - **2026-12-18** `[watchlist]` [bhqanhuit/unsplat: From a 3DGS capture to a scene you control: an AI agent rebuilds it in Blender with per-object physics for Isaac Sim.](../items/2026/12/18/r-20261218-0103--bhqanhuit-unsplat-from-a-3dgs-capture-to-a-scene-you-control.md)
 - **2026-12-18** `[watchlist]` [Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling](../items/2026/12/18/r-20261218-0010--multi-part-triplane-based-gaussian-splatting-for-efficient-a.md)
 
-## `benchmarks-datasets` (2)
+## `benchmarks-datasets` (3)
 
+- **2026-12-21** `[watchlist]` [colmap/colmap PR #5417: Add SMERF MP-SfM overlap split datasets to reconstruction benchmark](../items/2026/12/21/r-20261221-0003--colmap-colmap-pr-5417-add-smerf-mp-sfm-overlap-split-dataset.md)
 - **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-18** `[watchlist]` [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](../items/2026/12/18/r-20261218-0005--detailtune4d-a-plug-in-for-refining-local-detail-in-dynamic.md)
 
-## `ecosystem-tooling` (22)
+## `ecosystem-tooling` (27)
 
+- **2026-12-21** `[watchlist]` [SoftIcon Splat Viewer 1.1 WordPress Plugin Adds a Ruler](../items/2026/12/21/r-20261221-0008--softicon-splat-viewer-1-1-wordpress-plugin-adds-a-ruler.md)
+- **2026-12-21** `[watchlist]` [Lens Studio 5.26 Imports Static Gaussian Splats as GSAF](../items/2026/12/21/r-20261221-0007--lens-studio-5-26-imports-static-gaussian-splats-as-gsaf.md)
+- **2026-12-21** `[watchlist]` [Blender Agent Skills 2.1.1 Brings Gaussian Splat Inspection](../items/2026/12/21/r-20261221-0006--blender-agent-skills-2-1-1-brings-gaussian-splat-inspection.md)
+- **2026-12-21** `[watchlist]` [artem-kaseka/photo-to-3dgs: Google Antigravity Agent Skill: turn any still photo into a 60 fps Three.js + 3DGS multi-element showcase with 5 lookdev passes, MP4 export, and stereo audio.](../items/2026/12/21/r-20261221-0005--artem-kaseka-photo-to-3dgs-google-antigravity-agent-skill-tu.md)
+- **2026-12-21** `[watchlist]` [colmap/colmap PR #5417: Add SMERF MP-SfM overlap split datasets to reconstruction benchmark](../items/2026/12/21/r-20261221-0003--colmap-colmap-pr-5417-add-smerf-mp-sfm-overlap-split-dataset.md)
 - **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36061: Addons: Remove `ProgressiveLightMap`.](../items/2026/12/19/r-20261219-0005--mrdoob-three-js-pr-36061-addons-remove-progressivelightmap.md)
 - **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36059: Examples: Add `webgpu_baking_lightprobes`.](../items/2026/12/19/r-20261219-0004--mrdoob-three-js-pr-36059-examples-add-webgpu-baking-lightpro.md)

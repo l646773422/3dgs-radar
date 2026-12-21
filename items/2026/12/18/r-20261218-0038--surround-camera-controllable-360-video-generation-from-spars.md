@@ -10,17 +10,17 @@ relevance_score: 2.8
 target_projects: ["3d-pipeline"]
 tags: ["reconstruction"]
 url: "https://arxiv.org/abs/2612.22924"
-code_status: "none"
-code_url: null
-license: null
+code_status: "released"
+code_url: "https://github.com/facebookresearch/surround"
+license: "FAIR Noncommercial Research License"
 venue: null
 arxiv_id: "2612.22924"
 arxiv_version: 1
-aliases: ["arxiv:2612.22924", "url:https://huggingface.co/papers/2612.22924"]
+aliases: ["arxiv:2612.22924", "url:https://huggingface.co/papers/2612.22924", "github_repo_id:1489295500"]
 related_ids: []
 sources: ["arxiv_api@2026-12-18", "huggingface_daily@2026-12-19", "huggingface_daily@2026-12-20"]
 first_seen: "2026-12-18T11:34:01Z"
-last_seen: "2026-12-20T02:07:00Z"
+last_seen: "2026-12-21T02:15:39Z"
 generated_by: "3d前沿管家 (antigravity)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261218-0038` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2612.22924
-- **Code**: `none`
+- **Code**: https://github.com/facebookresearch/surround (`released`, license: `FAIR Noncommercial Research License`)
 
 ## One-Liner
 
@@ -47,3 +47,7 @@ Surround 从任意数量无序透视图出发，以 360° 持久点云渲染作�
 
 - **Read Depth**: `abstract`
 - 摘要：以 360° 持久点云渲染为条件生成全景视频，蒸馏后达 6.8 FPS 并改善下游 3DGS 重建。
+
+## Updates
+
+- **2026-12-21 [code_released]**: 代码与 4 个预训练检查点已开源（960p/1440p；40 步双向与 4 步自回归），采用 FAIR 非商用研究许可；1440p 81 帧约需 96 GB 显存，配套 MapAnything 点云工具与推理脚本。 ([link](https://github.com/facebookresearch/surround))
