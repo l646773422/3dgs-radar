@@ -18,9 +18,9 @@ arxiv_id: null
 arxiv_version: null
 aliases: ["github_repo_id:1501395168", "url:https://github.com/BinCVER/Flash4DGS"]
 related_ids: []
-sources: ["github_radar@2026-12-21"]
+sources: ["github_radar@2026-12-21", "github_radar@2026-12-21"]
 first_seen: "2026-12-21T02:15:39Z"
-last_seen: "2026-12-21T02:15:39Z"
+last_seen: "2026-12-21T05:39:06Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---

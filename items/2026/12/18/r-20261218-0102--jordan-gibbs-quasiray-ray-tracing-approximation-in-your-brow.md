@@ -18,9 +18,9 @@ arxiv_id: null
 arxiv_version: null
 aliases: ["github_repo_id:1499550470", "url:https://github.com/jordan-gibbs/QuasiRay"]
 related_ids: []
-sources: ["github_radar@2026-12-18", "github_radar@2026-12-19", "github_radar@2026-12-20", "github_radar@2026-12-21"]
+sources: ["github_radar@2026-12-18", "github_radar@2026-12-19", "github_radar@2026-12-20", "github_radar@2026-12-21", "github_radar@2026-12-21"]
 first_seen: "2026-12-18T11:34:01Z"
-last_seen: "2026-12-21T02:15:39Z"
+last_seen: "2026-12-21T05:39:06Z"
 generated_by: "3d前沿管家 (antigravity)"
 human_reviewed: false
 ---
