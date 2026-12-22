@@ -10,17 +10,17 @@ relevance_score: 3.2
 target_projects: ["4dgs-spatial-platform"]
 tags: ["4dgs-dynamic", "physics-interaction", "compression-formats"]
 url: "https://arxiv.org/abs/2612.29009"
-code_status: "none"
-code_url: null
+code_status: "placeholder"
+code_url: "https://github.com/Vincentqyw/cv-arxiv-daily"
 license: null
-venue: "CVPR 2026 Workshops"
+venue: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, June 2026, pp. 5641-5650"
 arxiv_id: "2612.29009"
 arxiv_version: 1
 aliases: ["arxiv:2612.29009"]
 related_ids: []
 sources: ["arxiv_rss@2026-12-18", "arxiv_rss@2026-12-19"]
 first_seen: "2026-12-18T11:34:01Z"
-last_seen: "2026-12-19T02:07:21Z"
+last_seen: "2026-12-22T05:51:24Z"
 generated_by: "3d前沿管家 (antigravity)"
 human_reviewed: false
 ---
@@ -29,8 +29,8 @@ human_reviewed: false
 
 - **ID**: `r-20261218-0010` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2612.29009
-- **Code**: `none`
-- **Venue**: CVPR 2026 Workshops
+- **Code**: https://github.com/Vincentqyw/cv-arxiv-daily (`placeholder`, license: `unknown`)
+- **Venue**: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, June 2026, pp. 5641-5650
 
 ## One-Liner
 
@@ -48,3 +48,7 @@ MP-TVGS 在规范空间中学习紧凑的锚点与三平面特征，并将几何
 
 - **Read Depth**: `abstract`
 - 摘要：规范空间三平面锚点结合显式分部件正向运动学，支持旋转与平移关节端到端学习。
+
+## Updates
+
+- **2026-12-22 [venue_accepted]**: venue_accepted：arXiv journal_ref 更新为 CVPR Workshops（June 2026, pp. 5641-5650）正式出版信息，确认录用。 ([link](https://arxiv.org/abs/2612.29009))

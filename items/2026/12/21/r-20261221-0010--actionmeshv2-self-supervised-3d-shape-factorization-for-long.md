@@ -10,17 +10,17 @@ relevance_score: 3.0
 target_projects: ["4dgs-spatial-platform"]
 tags: ["4dgs-dynamic", "reconstruction"]
 url: "https://arxiv.org/abs/2612.29558"
-code_status: "none"
-code_url: null
-license: null
+code_status: "released"
+code_url: "https://github.com/facebookresearch/actionmeshv2"
+license: "NOASSERTION"
 venue: null
 arxiv_id: "2612.29558"
 arxiv_version: 1
-aliases: ["arxiv:2612.29558"]
+aliases: ["arxiv:2612.29558", "github_repo_id:1497621096", "url:https://huggingface.co/papers/2612.29558", "url:https://github.com/facebookresearch/actionmeshv2"]
 related_ids: []
-sources: ["arxiv_rss@2026-12-21"]
+sources: ["arxiv_rss@2026-12-21", "github_radar@2026-12-22"]
 first_seen: "2026-12-21T05:39:06Z"
-last_seen: "2026-12-21T05:39:06Z"
+last_seen: "2026-12-22T05:51:24Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261221-0010` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2612.29558
-- **Code**: `none`
+- **Code**: https://github.com/facebookresearch/actionmeshv2 (`released`, license: `NOASSERTION`)
 
 ## One-Liner
 
@@ -47,3 +47,7 @@ ActionMeshV2 面向视频驱动的 3D 资产生成式动画：不逐帧重新生
 
 - **Read Depth**: `abstract`
 - arXiv 摘要: 每帧 128 个表面变形节点替代数千潜变量 token，单一运动扩散模型同时驱动网格与 3D 高斯，ActionBench 上端到端快 11×、长序列最高 +23%。
+
+## Updates
+
+- **2026-12-22 [code_released]**: facebookresearch/actionmeshv2 开源推理代码（169 stars, 25 forks）：支持 Video→4D 与 {Video+3D}→4D，可输出网格或逐帧 3DGS PLY，权重托管于 Hugging Face；README 要求 NVIDIA GPU、PyTorch ≥2.4 及 gsplat、TripoSG/TripoSplat 等依赖；仓库许可元数据为 NOASSERTION。 ([link](https://github.com/facebookresearch/actionmeshv2))

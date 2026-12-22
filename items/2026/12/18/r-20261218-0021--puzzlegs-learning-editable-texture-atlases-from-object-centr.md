@@ -10,9 +10,9 @@ relevance_score: 3.3
 target_projects: ["4dgs-spatial-platform"]
 tags: ["segmentation-editing", "relighting-appearance"]
 url: "https://arxiv.org/abs/2612.26152"
-code_status: "none"
-code_url: null
-license: null
+code_status: "placeholder"
+code_url: "https://github.com/cakerdsp/geometry-vision-daily"
+license: "MIT"
 venue: "AAAI 2027"
 arxiv_id: "2612.26152"
 arxiv_version: 1
@@ -20,7 +20,7 @@ aliases: ["arxiv:2612.26152"]
 related_ids: []
 sources: ["arxiv_api@2026-12-18"]
 first_seen: "2026-12-18T11:34:01Z"
-last_seen: "2026-12-18T11:34:01Z"
+last_seen: "2026-12-22T05:51:24Z"
 generated_by: "3d前沿管家 (antigravity)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261218-0021` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2612.26152
-- **Code**: `none`
+- **Code**: https://github.com/cakerdsp/geometry-vision-daily (`placeholder`, license: `MIT`)
 - **Venue**: AAAI 2027
 
 ## One-Liner
@@ -48,3 +48,7 @@ PuzzleGS 在冻结几何的前提下，学习表面对齐高斯与共享纹理�
 
 - **Read Depth**: `abstract`
 - 摘要：通过抗畸变双向映射与外观分解将 3DGS 映射到规范纹理图集，支持免重训纹理编辑。
+
+## Updates
+
+- **2026-12-22 [code_released]**: 检测到代码链接 cakerdsp/geometry-vision-daily，但该仓库为每日论文汇总仓库而非 PuzzleGS 官方实现（同一 URL 同时匹配 DetailTune4D 与 MoMo）；仅标记 placeholder 并继续观察官方代码。 ([link](https://github.com/cakerdsp/geometry-vision-daily))

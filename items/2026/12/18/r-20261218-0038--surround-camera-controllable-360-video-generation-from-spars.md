@@ -18,9 +18,9 @@ arxiv_id: "2612.22924"
 arxiv_version: 1
 aliases: ["arxiv:2612.22924", "url:https://huggingface.co/papers/2612.22924", "github_repo_id:1489295500"]
 related_ids: []
-sources: ["arxiv_api@2026-12-18", "huggingface_daily@2026-12-19", "huggingface_daily@2026-12-20", "huggingface_daily@2026-12-21"]
+sources: ["arxiv_api@2026-12-18", "huggingface_daily@2026-12-19", "huggingface_daily@2026-12-20", "huggingface_daily@2026-12-21", "huggingface_daily@2026-12-22"]
 first_seen: "2026-12-18T11:34:01Z"
-last_seen: "2026-12-21T05:39:06Z"
+last_seen: "2026-12-22T05:51:24Z"
 generated_by: "3d前沿管家 (antigravity)"
 human_reviewed: false
 ---

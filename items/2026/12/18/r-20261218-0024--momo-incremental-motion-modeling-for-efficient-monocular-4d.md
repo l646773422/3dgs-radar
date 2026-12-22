@@ -10,9 +10,9 @@ relevance_score: 3.6
 target_projects: ["4dgs-spatial-platform", "3d-pipeline"]
 tags: ["4dgs-dynamic", "reconstruction", "compression-formats"]
 url: "https://arxiv.org/abs/2612.25425"
-code_status: "none"
-code_url: null
-license: null
+code_status: "placeholder"
+code_url: "https://github.com/cakerdsp/geometry-vision-daily"
+license: "MIT"
 venue: null
 arxiv_id: "2612.25425"
 arxiv_version: 1
@@ -20,7 +20,7 @@ aliases: ["arxiv:2612.25425"]
 related_ids: []
 sources: ["arxiv_api@2026-12-18"]
 first_seen: "2026-12-18T11:34:01Z"
-last_seen: "2026-12-18T11:34:01Z"
+last_seen: "2026-12-22T05:51:24Z"
 generated_by: "3d前沿管家 (antigravity)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261218-0024` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2612.25425
-- **Code**: `none`
+- **Code**: https://github.com/cakerdsp/geometry-vision-daily (`placeholder`, license: `MIT`)
 
 ## One-Liner
 
@@ -48,3 +48,7 @@ human_reviewed: false
 
 - **Read Depth**: `abstract`
 - 摘要：渐进按残差增加刚体运动基，在 DyCheck/NVIDIA 上以平均 8.1/6.0 个基追平 SoM 质量。
+
+## Updates
+
+- **2026-12-22 [code_released]**: 检测到代码链接 cakerdsp/geometry-vision-daily，但该仓库为每日论文汇总仓库而非 MoMo 官方实现（同一 URL 同时匹配 DetailTune4D 与 PuzzleGS）；仅标记 placeholder 并继续观察官方代码。 ([link](https://github.com/cakerdsp/geometry-vision-daily))

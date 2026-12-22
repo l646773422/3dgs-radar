@@ -10,17 +10,17 @@ relevance_score: 3.7
 target_projects: ["4dgs-spatial-platform", "3d-pipeline"]
 tags: ["4dgs-dynamic", "compression-formats"]
 url: "https://arxiv.org/abs/2612.27421"
-code_status: "none"
-code_url: null
+code_status: "placeholder"
+code_url: "https://github.com/Vincentqyw/cv-arxiv-daily"
 license: null
-venue: "CVPR 2026 Workshops (3DMV)"
+venue: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, 2026, pp. 239-247"
 arxiv_id: "2612.27421"
 arxiv_version: 1
 aliases: ["arxiv:2612.27421"]
 related_ids: []
 sources: ["arxiv_rss@2026-12-18", "arxiv_rss@2026-12-19"]
 first_seen: "2026-12-18T11:34:01Z"
-last_seen: "2026-12-19T02:07:21Z"
+last_seen: "2026-12-22T05:51:24Z"
 generated_by: "3d前沿管家 (antigravity)"
 human_reviewed: false
 ---
@@ -29,8 +29,8 @@ human_reviewed: false
 
 - **ID**: `r-20261218-0002` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2612.27421
-- **Code**: `none`
-- **Venue**: CVPR 2026 Workshops (3DMV)
+- **Code**: https://github.com/Vincentqyw/cv-arxiv-daily (`placeholder`, license: `unknown`)
+- **Venue**: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, 2026, pp. 239-247
 
 ## One-Liner
 
@@ -49,3 +49,7 @@ CVPR 2026 Workshop 论文，提出基于轻量查找表（LUT）的坐标重塑�
 
 - **Read Depth**: `abstract`
 - 摘要：通过轻量 LUT 自适应重塑三平面锚点投影，并引入跨 LUT 更新一致性损失以兼容 2D 视频压缩。
+
+## Updates
+
+- **2026-12-22 [venue_accepted]**: venue_accepted：arXiv journal_ref 更新为 CVPR Workshops 2026 正式出版信息（pp. 239-247），确认录用。 ([link](https://arxiv.org/abs/2612.27421))

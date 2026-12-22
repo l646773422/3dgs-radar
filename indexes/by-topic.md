@@ -1,7 +1,11 @@
 # Index by Topic
 
-## `calibration` (21)
+## `calibration` (25)
 
+- **2026-12-22** `[watchlist]` [priest735/AffineGS: [NeurIPS 2026] AffineGS: Unlocking Accurate Geometry in 3DGS via Spatially Varying Affine Rectification](../items/2026/12/22/r-20261222-0014--priest735-affinegs-neurips-2026-affinegs-unlocking-accurate.md)
+- **2026-12-22** `[watchlist]` [colmap/colmap datasets-bonn-dynamic-v1: Bonn Dynamic SfM benchmark v1](../items/2026/12/22/r-20261222-0013--colmap-colmap-datasets-bonn-dynamic-v1-bonn-dynamic-sfm-benc.md)
+- **2026-12-22** `[watchlist]` [colmap/colmap datasets-tum-dynamic-v1: TUM Dynamic SfM benchmark v1](../items/2026/12/22/r-20261222-0012--colmap-colmap-datasets-tum-dynamic-v1-tum-dynamic-sfm-benchm.md)
+- **2026-12-22** `[must-read]` [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](../items/2026/12/22/r-20261222-0001--worldmirror-3-scalable-feed-forward-3d-reconstruction-with-g.md)
 - **2026-12-21** `[must-read]` [CalibGS: Calibrated Selective Geometric Completion for 3D Gaussian Splatting](../items/2026/12/21/r-20261221-0019--calibgs-calibrated-selective-geometric-completion-for-3d-gau.md)
 - **2026-12-21** `[must-read]` [VGGT-$\mu$: Lightweight Relative Pose Regression at Scale](../items/2026/12/21/r-20261221-0018--vggt-mu-lightweight-relative-pose-regression-at-scale.md)
 - **2026-12-21** `[watchlist]` [ReVar3R: Gauge-Aware Perturbation Uncertainty for Feed-Forward 3D Reconstruction](../items/2026/12/21/r-20261221-0016--revar3r-gauge-aware-perturbation-uncertainty-for-feed-forwar.md)
@@ -24,8 +28,11 @@
 - **2026-12-18** `[watchlist]` [AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0025--autocolmap-an-agentic-harness-for-tuning-sfm-in-3d-gaussian.md)
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 
-## `sfm-pose-free` (14)
+## `sfm-pose-free` (17)
 
+- **2026-12-22** `[watchlist]` [colmap/colmap datasets-bonn-dynamic-v1: Bonn Dynamic SfM benchmark v1](../items/2026/12/22/r-20261222-0013--colmap-colmap-datasets-bonn-dynamic-v1-bonn-dynamic-sfm-benc.md)
+- **2026-12-22** `[watchlist]` [colmap/colmap datasets-tum-dynamic-v1: TUM Dynamic SfM benchmark v1](../items/2026/12/22/r-20261222-0012--colmap-colmap-datasets-tum-dynamic-v1-tum-dynamic-sfm-benchm.md)
+- **2026-12-22** `[must-read]` [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](../items/2026/12/22/r-20261222-0001--worldmirror-3-scalable-feed-forward-3d-reconstruction-with-g.md)
 - **2026-12-21** `[must-read]` [VGGT-$\mu$: Lightweight Relative Pose Regression at Scale](../items/2026/12/21/r-20261221-0018--vggt-mu-lightweight-relative-pose-regression-at-scale.md)
 - **2026-12-21** `[watchlist]` [ReVar3R: Gauge-Aware Perturbation Uncertainty for Feed-Forward 3D Reconstruction](../items/2026/12/21/r-20261221-0016--revar3r-gauge-aware-perturbation-uncertainty-for-feed-forwar.md)
 - **2026-12-21** `[must-read]` [LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning](../items/2026/12/21/r-20261221-0015--locosplat-real-time-feed-forward-3d-gaussian-splatting-with.md)
@@ -41,8 +48,11 @@
 - **2026-12-18** `[watchlist]` [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](../items/2026/12/18/r-20261218-0014--flowsplat-global-gaussian-allocation-for-sparse-view-reconst.md)
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 
-## `reconstruction` (28)
+## `reconstruction` (31)
 
+- **2026-12-22** `[watchlist]` [StorySplat Releases Preview VR Apps for Quest 3 and PC VR; Companion 0.4.8 Adds Solid Surfaces Training](../items/2026/12/22/r-20261222-0015--storysplat-releases-preview-vr-apps-for-quest-3-and-pc-vr-co.md)
+- **2026-12-22** `[watchlist]` [priest735/AffineGS: [NeurIPS 2026] AffineGS: Unlocking Accurate Geometry in 3DGS via Spatially Varying Affine Rectification](../items/2026/12/22/r-20261222-0014--priest735-affinegs-neurips-2026-affinegs-unlocking-accurate.md)
+- **2026-12-22** `[must-read]` [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](../items/2026/12/22/r-20261222-0001--worldmirror-3-scalable-feed-forward-3d-reconstruction-with-g.md)
 - **2026-12-21** `[watchlist]` [Aertak Reality Studio 0.5.0 Adds 360° Insta360 .insv Video Input](../items/2026/12/21/r-20261221-0024--aertak-reality-studio-0-5-0-adds-360-insta360-insv-video-inp.md)
 - **2026-12-21** `[must-read]` [CalibGS: Calibrated Selective Geometric Completion for 3D Gaussian Splatting](../items/2026/12/21/r-20261221-0019--calibgs-calibrated-selective-geometric-completion-for-3d-gau.md)
 - **2026-12-21** `[must-read]` [VGGT-$\mu$: Lightweight Relative Pose Regression at Scale](../items/2026/12/21/r-20261221-0018--vggt-mu-lightweight-relative-pose-regression-at-scale.md)
@@ -72,8 +82,10 @@
 - **2026-12-18** `[watchlist]` [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](../items/2026/12/18/r-20261218-0014--flowsplat-global-gaussian-allocation-for-sparse-view-reconst.md)
 - **2026-12-18** `[watchlist]` [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](../items/2026/12/18/r-20261218-0005--detailtune4d-a-plug-in-for-refining-local-detail-in-dynamic.md)
 
-## `4dgs-dynamic` (14)
+## `4dgs-dynamic` (16)
 
+- **2026-12-22** `[watchlist]` [colmap/colmap datasets-bonn-dynamic-v1: Bonn Dynamic SfM benchmark v1](../items/2026/12/22/r-20261222-0013--colmap-colmap-datasets-bonn-dynamic-v1-bonn-dynamic-sfm-benc.md)
+- **2026-12-22** `[watchlist]` [colmap/colmap datasets-tum-dynamic-v1: TUM Dynamic SfM benchmark v1](../items/2026/12/22/r-20261222-0012--colmap-colmap-datasets-tum-dynamic-v1-tum-dynamic-sfm-benchm.md)
 - **2026-12-21** `[watchlist]` [ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](../items/2026/12/21/r-20261221-0010--actionmeshv2-self-supervised-3d-shape-factorization-for-long.md)
 - **2026-12-21** `[must-read]` [InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training](../items/2026/12/21/r-20261221-0009--instantgs-redesigning-3d-gaussian-splatting-for-subsecond-tr.md)
 - **2026-12-21** `[watchlist]` [Lens Studio 5.26 Imports Static Gaussian Splats as GSAF](../items/2026/12/21/r-20261221-0007--lens-studio-5-26-imports-static-gaussian-splats-as-gsaf.md)
@@ -89,8 +101,12 @@
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 - **2026-12-18** `[watchlist]` [Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression](../items/2026/12/18/r-20261218-0002--coordinate-reshaped-triplane-video-representation-for-dynami.md)
 
-## `rendering-optimization` (22)
+## `rendering-optimization` (26)
 
+- **2026-12-22** `[watchlist]` [mote.gs: Open-Source WebGPU Engine Draws Procedural Worlds as Gaussian Splats Without Sorting](../items/2026/12/22/r-20261222-0016--mote-gs-open-source-webgpu-engine-draws-procedural-worlds-as.md)
+- **2026-12-22** `[watchlist]` [playcanvas/engine PR #10416: Share environment atlas sampling in one shader chunk](../items/2026/12/22/r-20261222-0009--playcanvas-engine-pr-10416-share-environment-atlas-sampling.md)
+- **2026-12-22** `[watchlist]` [playcanvas/engine PR #10402: fix: Remove one-sided SSAO outlines, space taps by the golden angle and clamp samples](../items/2026/12/22/r-20261222-0006--playcanvas-engine-pr-10402-fix-remove-one-sided-ssao-outline.md)
+- **2026-12-22** `[must-read]` [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](../items/2026/12/22/r-20261222-0001--worldmirror-3-scalable-feed-forward-3d-reconstruction-with-g.md)
 - **2026-12-21** `[watchlist]` [Panoramic 3D Gaussian Splatting Compression via Spherical RD-Guided SH Reallocation](../items/2026/12/21/r-20261221-0025--panoramic-3d-gaussian-splatting-compression-via-spherical-rd.md)
 - **2026-12-21** `[watchlist]` [threepp 2026-12-16 Brings Gaussian Splat LOD to OpenGL](../items/2026/12/21/r-20261221-0023--threepp-2026-12-16-brings-gaussian-splat-lod-to-opengl.md)
 - **2026-12-21** `[must-read]` [LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning](../items/2026/12/21/r-20261221-0015--locosplat-real-time-feed-forward-3d-gaussian-splatting-with.md)
@@ -114,8 +130,11 @@
 - **2026-12-18** `[must-read]` [DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting](../items/2026/12/18/r-20261218-0041--damn-gs-decoupled-appearance-and-motion-for-non-rigid-gaussi.md)
 - **2026-12-18** `[must-read]` [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0017--gs-learned-directional-culling-for-3d-gaussian-splatting.md)
 
-## `web-xr-webgpu` (17)
+## `web-xr-webgpu` (20)
 
+- **2026-12-22** `[watchlist]` [mote.gs: Open-Source WebGPU Engine Draws Procedural Worlds as Gaussian Splats Without Sorting](../items/2026/12/22/r-20261222-0016--mote-gs-open-source-webgpu-engine-draws-procedural-worlds-as.md)
+- **2026-12-22** `[watchlist]` [StorySplat Releases Preview VR Apps for Quest 3 and PC VR; Companion 0.4.8 Adds Solid Surfaces Training](../items/2026/12/22/r-20261222-0015--storysplat-releases-preview-vr-apps-for-quest-3-and-pc-vr-co.md)
+- **2026-12-22** `[watchlist]` [playcanvas/engine PR #10421: Read texture CPU data through accessors outside Texture](../items/2026/12/22/r-20261222-0005--playcanvas-engine-pr-10421-read-texture-cpu-data-through-acc.md)
 - **2026-12-21** `[watchlist]` [gokayfem/spectral: Edit Gaussian splats with GLSL in the browser. Change materials, replace objects, relight a scene and export Gaussian PLY or SPLAT.](../items/2026/12/21/r-20261221-0021--gokayfem-spectral-edit-gaussian-splats-with-glsl-in-the-brow.md)
 - **2026-12-21** `[watchlist]` [SoftIcon Splat Viewer 1.1 WordPress Plugin Adds a Ruler](../items/2026/12/21/r-20261221-0008--softicon-splat-viewer-1-1-wordpress-plugin-adds-a-ruler.md)
 - **2026-12-21** `[watchlist]` [artem-kaseka/photo-to-3dgs: Google Antigravity Agent Skill: turn any still photo into a 60 fps Three.js + 3DGS multi-element showcase with 5 lookdev passes, MP4 export, and stereo audio.](../items/2026/12/21/r-20261221-0005--artem-kaseka-photo-to-3dgs-google-antigravity-agent-skill-tu.md)
@@ -134,8 +153,9 @@
 - **2026-12-18** `[watchlist]` [playcanvas/engine PR #10386: fix: Copy the camera image on WebGL from the first frame, and keep it out of other draws](../items/2026/12/18/r-20261218-0071--playcanvas-engine-pr-10386-fix-copy-the-camera-image-on-webg.md)
 - **2026-12-18** `[must-read]` [playcanvas/engine v2.25.0: v2.25.0](../items/2026/12/18/r-20261218-0068--playcanvas-engine-v2-25-0-v2-25-0.md)
 
-## `compression-formats` (18)
+## `compression-formats` (19)
 
+- **2026-12-22** `[watchlist]` [playcanvas/engine PR #10421: Read texture CPU data through accessors outside Texture](../items/2026/12/22/r-20261222-0005--playcanvas-engine-pr-10421-read-texture-cpu-data-through-acc.md)
 - **2026-12-21** `[watchlist]` [Panoramic 3D Gaussian Splatting Compression via Spherical RD-Guided SH Reallocation](../items/2026/12/21/r-20261221-0025--panoramic-3d-gaussian-splatting-compression-via-spherical-rd.md)
 - **2026-12-21** `[watchlist]` [threepp 2026-12-16 Brings Gaussian Splat LOD to OpenGL](../items/2026/12/21/r-20261221-0023--threepp-2026-12-16-brings-gaussian-splat-lod-to-opengl.md)
 - **2026-12-21** `[watchlist]` [Lens Studio 5.26 Imports Static Gaussian Splats as GSAF](../items/2026/12/21/r-20261221-0007--lens-studio-5-26-imports-static-gaussian-splats-as-gsaf.md)
@@ -165,8 +185,10 @@
 - **2026-12-18** `[must-read]` [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0017--gs-learned-directional-culling-for-3d-gaussian-splatting.md)
 - **2026-12-18** `[watchlist]` [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](../items/2026/12/18/r-20261218-0014--flowsplat-global-gaussian-allocation-for-sparse-view-reconst.md)
 
-## `filtering-denoising` (7)
+## `filtering-denoising` (9)
 
+- **2026-12-22** `[watchlist]` [StorySplat Releases Preview VR Apps for Quest 3 and PC VR; Companion 0.4.8 Adds Solid Surfaces Training](../items/2026/12/22/r-20261222-0015--storysplat-releases-preview-vr-apps-for-quest-3-and-pc-vr-co.md)
+- **2026-12-22** `[watchlist]` [priest735/AffineGS: [NeurIPS 2026] AffineGS: Unlocking Accurate Geometry in 3DGS via Spatially Varying Affine Rectification](../items/2026/12/22/r-20261222-0014--priest735-affinegs-neurips-2026-affinegs-unlocking-accurate.md)
 - **2026-12-21** `[must-read]` [CalibGS: Calibrated Selective Geometric Completion for 3D Gaussian Splatting](../items/2026/12/21/r-20261221-0019--calibgs-calibrated-selective-geometric-completion-for-3d-gau.md)
 - **2026-12-21** `[watchlist]` [ReVar3R: Gauge-Aware Perturbation Uncertainty for Feed-Forward 3D Reconstruction](../items/2026/12/21/r-20261221-0016--revar3r-gauge-aware-perturbation-uncertainty-for-feed-forwar.md)
 - **2026-12-21** `[watchlist]` [Blender Agent Skills 2.1.1 Brings Gaussian Splat Inspection](../items/2026/12/21/r-20261221-0006--blender-agent-skills-2-1-1-brings-gaussian-splat-inspection.md)
@@ -201,14 +223,21 @@
 - **2026-12-18** `[watchlist]` [bhqanhuit/unsplat: From a 3DGS capture to a scene you control: an AI agent rebuilds it in Blender with per-object physics for Isaac Sim.](../items/2026/12/18/r-20261218-0103--bhqanhuit-unsplat-from-a-3dgs-capture-to-a-scene-you-control.md)
 - **2026-12-18** `[watchlist]` [Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling](../items/2026/12/18/r-20261218-0010--multi-part-triplane-based-gaussian-splatting-for-efficient-a.md)
 
-## `benchmarks-datasets` (3)
+## `benchmarks-datasets` (5)
 
+- **2026-12-22** `[watchlist]` [colmap/colmap datasets-bonn-dynamic-v1: Bonn Dynamic SfM benchmark v1](../items/2026/12/22/r-20261222-0013--colmap-colmap-datasets-bonn-dynamic-v1-bonn-dynamic-sfm-benc.md)
+- **2026-12-22** `[watchlist]` [colmap/colmap datasets-tum-dynamic-v1: TUM Dynamic SfM benchmark v1](../items/2026/12/22/r-20261222-0012--colmap-colmap-datasets-tum-dynamic-v1-tum-dynamic-sfm-benchm.md)
 - **2026-12-21** `[watchlist]` [colmap/colmap PR #5417: Add SMERF MP-SfM overlap split datasets to reconstruction benchmark](../items/2026/12/21/r-20261221-0003--colmap-colmap-pr-5417-add-smerf-mp-sfm-overlap-split-dataset.md)
 - **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-18** `[watchlist]` [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](../items/2026/12/18/r-20261218-0005--detailtune4d-a-plug-in-for-refining-local-detail-in-dynamic.md)
 
-## `ecosystem-tooling` (31)
+## `ecosystem-tooling` (36)
 
+- **2026-12-22** `[watchlist]` [mote.gs: Open-Source WebGPU Engine Draws Procedural Worlds as Gaussian Splats Without Sorting](../items/2026/12/22/r-20261222-0016--mote-gs-open-source-webgpu-engine-draws-procedural-worlds-as.md)
+- **2026-12-22** `[watchlist]` [StorySplat Releases Preview VR Apps for Quest 3 and PC VR; Companion 0.4.8 Adds Solid Surfaces Training](../items/2026/12/22/r-20261222-0015--storysplat-releases-preview-vr-apps-for-quest-3-and-pc-vr-co.md)
+- **2026-12-22** `[watchlist]` [playcanvas/engine PR #10416: Share environment atlas sampling in one shader chunk](../items/2026/12/22/r-20261222-0009--playcanvas-engine-pr-10416-share-environment-atlas-sampling.md)
+- **2026-12-22** `[watchlist]` [playcanvas/engine PR #10402: fix: Remove one-sided SSAO outlines, space taps by the golden angle and clamp samples](../items/2026/12/22/r-20261222-0006--playcanvas-engine-pr-10402-fix-remove-one-sided-ssao-outline.md)
+- **2026-12-22** `[watchlist]` [playcanvas/engine PR #10421: Read texture CPU data through accessors outside Texture](../items/2026/12/22/r-20261222-0005--playcanvas-engine-pr-10421-read-texture-cpu-data-through-acc.md)
 - **2026-12-21** `[watchlist]` [Aertak Reality Studio 0.5.0 Adds 360° Insta360 .insv Video Input](../items/2026/12/21/r-20261221-0024--aertak-reality-studio-0-5-0-adds-360-insta360-insv-video-inp.md)
 - **2026-12-21** `[watchlist]` [threepp 2026-12-16 Brings Gaussian Splat LOD to OpenGL](../items/2026/12/21/r-20261221-0023--threepp-2026-12-16-brings-gaussian-splat-lod-to-opengl.md)
 - **2026-12-21** `[watchlist]` [gokayfem/spectral: Edit Gaussian splats with GLSL in the browser. Change materials, replace objects, relight a scene and export Gaussian PLY or SPLAT.](../items/2026/12/21/r-20261221-0021--gokayfem-spectral-edit-gaussian-splats-with-glsl-in-the-brow.md)

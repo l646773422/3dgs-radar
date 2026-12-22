@@ -2,6 +2,11 @@
 
 ## 3d-pipeline (`3d-pipeline`)
 
+- **2026-12-22** `[must-read]` [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](../items/2026/12/22/r-20261222-0001--worldmirror-3-scalable-feed-forward-3d-reconstruction-with-g.md)
+- **2026-12-22** `[watchlist]` [priest735/AffineGS: [NeurIPS 2026] AffineGS: Unlocking Accurate Geometry in 3DGS via Spatially Varying Affine Rectification](../items/2026/12/22/r-20261222-0014--priest735-affinegs-neurips-2026-affinegs-unlocking-accurate.md)
+- **2026-12-22** `[watchlist]` [StorySplat Releases Preview VR Apps for Quest 3 and PC VR; Companion 0.4.8 Adds Solid Surfaces Training](../items/2026/12/22/r-20261222-0015--storysplat-releases-preview-vr-apps-for-quest-3-and-pc-vr-co.md)
+- **2026-12-22** `[watchlist]` [colmap/colmap datasets-tum-dynamic-v1: TUM Dynamic SfM benchmark v1](../items/2026/12/22/r-20261222-0012--colmap-colmap-datasets-tum-dynamic-v1-tum-dynamic-sfm-benchm.md)
+- **2026-12-22** `[watchlist]` [colmap/colmap datasets-bonn-dynamic-v1: Bonn Dynamic SfM benchmark v1](../items/2026/12/22/r-20261222-0013--colmap-colmap-datasets-bonn-dynamic-v1-bonn-dynamic-sfm-benc.md)
 - **2026-12-21** `[must-read]` [InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training](../items/2026/12/21/r-20261221-0009--instantgs-redesigning-3d-gaussian-splatting-for-subsecond-tr.md)
 - **2026-12-21** `[must-read]` [LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning](../items/2026/12/21/r-20261221-0015--locosplat-real-time-feed-forward-3d-gaussian-splatting-with.md)
 - **2026-12-21** `[must-read]` [VGGT-$\mu$: Lightweight Relative Pose Regression at Scale](../items/2026/12/21/r-20261221-0018--vggt-mu-lightweight-relative-pose-regression-at-scale.md)
@@ -54,6 +59,11 @@
 
 ## 4DGS-Spatial-Platform (`4dgs-spatial-platform`)
 
+- **2026-12-22** `[watchlist]` [StorySplat Releases Preview VR Apps for Quest 3 and PC VR; Companion 0.4.8 Adds Solid Surfaces Training](../items/2026/12/22/r-20261222-0015--storysplat-releases-preview-vr-apps-for-quest-3-and-pc-vr-co.md)
+- **2026-12-22** `[watchlist]` [mote.gs: Open-Source WebGPU Engine Draws Procedural Worlds as Gaussian Splats Without Sorting](../items/2026/12/22/r-20261222-0016--mote-gs-open-source-webgpu-engine-draws-procedural-worlds-as.md)
+- **2026-12-22** `[watchlist]` [playcanvas/engine PR #10421: Read texture CPU data through accessors outside Texture](../items/2026/12/22/r-20261222-0005--playcanvas-engine-pr-10421-read-texture-cpu-data-through-acc.md)
+- **2026-12-22** `[watchlist]` [playcanvas/engine PR #10402: fix: Remove one-sided SSAO outlines, space taps by the golden angle and clamp samples](../items/2026/12/22/r-20261222-0006--playcanvas-engine-pr-10402-fix-remove-one-sided-ssao-outline.md)
+- **2026-12-22** `[watchlist]` [playcanvas/engine PR #10416: Share environment atlas sampling in one shader chunk](../items/2026/12/22/r-20261222-0009--playcanvas-engine-pr-10416-share-environment-atlas-sampling.md)
 - **2026-12-21** `[must-read]` [InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training](../items/2026/12/21/r-20261221-0009--instantgs-redesigning-3d-gaussian-splatting-for-subsecond-tr.md)
 - **2026-12-21** `[must-read]` [LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning](../items/2026/12/21/r-20261221-0015--locosplat-real-time-feed-forward-3d-gaussian-splatting-with.md)
 - **2026-12-21** `[must-read]` [BinCVER/Flash4DGS: Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering (ICLR 2027)](../items/2026/12/21/r-20261221-0004--bincver-flash4dgs-flash4dgs-fast-and-compact-4d-gaussian-spl.md)

@@ -10,17 +10,17 @@ relevance_score: 3.4
 target_projects: ["4dgs-spatial-platform"]
 tags: ["relighting-appearance", "compression-formats"]
 url: "https://arxiv.org/abs/2612.27441"
-code_status: "none"
-code_url: null
+code_status: "placeholder"
+code_url: "https://github.com/Vincentqyw/cv-arxiv-daily"
 license: null
-venue: "CVPR 2026 Workshops (AIGENS)"
+venue: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, 2026, pp. 9011-9019"
 arxiv_id: "2612.27441"
 arxiv_version: 1
 aliases: ["arxiv:2612.27441"]
 related_ids: []
 sources: ["arxiv_rss@2026-12-18", "arxiv_rss@2026-12-19"]
 first_seen: "2026-12-18T11:34:01Z"
-last_seen: "2026-12-19T02:07:21Z"
+last_seen: "2026-12-22T05:51:24Z"
 generated_by: "3d前沿管家 (antigravity)"
 human_reviewed: false
 ---
@@ -29,8 +29,8 @@ human_reviewed: false
 
 - **ID**: `r-20261218-0003` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2612.27441
-- **Code**: `none`
-- **Venue**: CVPR 2026 Workshops (AIGENS)
+- **Code**: https://github.com/Vincentqyw/cv-arxiv-daily (`placeholder`, license: `unknown`)
+- **Venue**: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, 2026, pp. 9011-9019
 
 ## One-Liner
 
@@ -48,3 +48,7 @@ CVPR 2026 Workshop 论文，将 PBR 网格直接监督转换为兼容视频传�
 
 - **Read Depth**: `abstract`
 - 摘要：直接基于 PBR 网格几何与 UV 纹理监督优化带 BRDF 属性的三平面 3DGS，兼容视频传输管线。
+
+## Updates
+
+- **2026-12-22 [venue_accepted]**: venue_accepted：arXiv journal_ref 更新为 CVPR Workshops 2026 正式出版信息（pp. 9011-9019），确认录用。 ([link](https://arxiv.org/abs/2612.27441))
