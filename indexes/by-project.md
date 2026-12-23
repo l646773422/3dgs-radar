@@ -2,6 +2,8 @@
 
 ## 3d-pipeline (`3d-pipeline`)
 
+- **2026-12-23** `[must-read]` [Progressive 4D Gaussian Splatting for Dynamic Scene Rendering](../items/2026/12/23/r-20261223-0022--progressive-4d-gaussian-splatting-for-dynamic-scene-renderin.md)
+- **2026-12-23** `[watchlist]` [metalsplat v0.4.0: Apple Silicon 3DGS/2DGS Rasterizer 3.5-4.6x Faster Training Steps, Adds Swappable MCMC/FastGS Densification](../items/2026/12/23/r-20261223-0024--metalsplat-v0-4-0-apple-silicon-3dgs-2dgs-rasterizer-3-5-4-6.md)
 - **2026-12-22** `[must-read]` [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](../items/2026/12/22/r-20261222-0001--worldmirror-3-scalable-feed-forward-3d-reconstruction-with-g.md)
 - **2026-12-22** `[watchlist]` [priest735/AffineGS: [NeurIPS 2026] AffineGS: Unlocking Accurate Geometry in 3DGS via Spatially Varying Affine Rectification](../items/2026/12/22/r-20261222-0014--priest735-affinegs-neurips-2026-affinegs-unlocking-accurate.md)
 - **2026-12-22** `[watchlist]` [StorySplat Releases Preview VR Apps for Quest 3 and PC VR; Companion 0.4.8 Adds Solid Surfaces Training](../items/2026/12/22/r-20261222-0015--storysplat-releases-preview-vr-apps-for-quest-3-and-pc-vr-co.md)
@@ -59,6 +61,19 @@
 
 ## 4DGS-Spatial-Platform (`4dgs-spatial-platform`)
 
+- **2026-12-23** `[must-read]` [Progressive 4D Gaussian Splatting for Dynamic Scene Rendering](../items/2026/12/23/r-20261223-0022--progressive-4d-gaussian-splatting-for-dynamic-scene-renderin.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10454: Fix SOG blind field masks on WebGL](../items/2026/12/23/r-20261223-0003--playcanvas-engine-pr-10454-fix-sog-blind-field-masks-on-webg.md)
+- **2026-12-23** `[watchlist]` [SplatFX: Browser-Based Gaussian Splat Editor on PlayCanvas with WGSL Shader Effects, Rigging and .ply Export](../items/2026/12/23/r-20261223-0023--splatfx-browser-based-gaussian-splat-editor-on-playcanvas-wi.md)
+- **2026-12-23** `[watchlist]` [mrdoob/three.js PR #36113: XRManager: Apply foveation after creating the XR layer](../items/2026/12/23/r-20261223-0020--mrdoob-three-js-pr-36113-xrmanager-apply-foveation-after-cre.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10457: fix: Keep sprites and splats in their layers when the composition changes](../items/2026/12/23/r-20261223-0001--playcanvas-engine-pr-10457-fix-keep-sprites-and-splats-in-th.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10438: Give WebXR CPU depth as R32F and remove A8, L8 and LA8 formats](../items/2026/12/23/r-20261223-0010--playcanvas-engine-pr-10438-give-webxr-cpu-depth-as-r32f-and.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10428: Add Scene#environment, the sky and brightness the scene is lit by](../items/2026/12/23/r-20261223-0015--playcanvas-engine-pr-10428-add-scene-environment-the-sky-and.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10423: Keep texture data in a CPU copy and write it with Texture#write](../items/2026/12/23/r-20261223-0017--playcanvas-engine-pr-10423-keep-texture-data-in-a-cpu-copy-a.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10436: Add Scene#background, the sky drawn behind the scene](../items/2026/12/23/r-20261223-0013--playcanvas-engine-pr-10436-add-scene-background-the-sky-draw.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10437: Add box projection to Scene#environment](../items/2026/12/23/r-20261223-0011--playcanvas-engine-pr-10437-add-box-projection-to-scene-envir.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10427: Generate environment lighting from the radiance of a sky](../items/2026/12/23/r-20261223-0018--playcanvas-engine-pr-10427-generate-environment-lighting-fro.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10445: Remove the RGB16F and RGB32F pixel formats](../items/2026/12/23/r-20261223-0007--playcanvas-engine-pr-10445-remove-the-rgb16f-and-rgb32f-pixe.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10439: Replace RGB8 and SRGB8 textures with RGBA8 and SRGBA8](../items/2026/12/23/r-20261223-0009--playcanvas-engine-pr-10439-replace-rgb8-and-srgb8-textures-w.md)
 - **2026-12-22** `[watchlist]` [StorySplat Releases Preview VR Apps for Quest 3 and PC VR; Companion 0.4.8 Adds Solid Surfaces Training](../items/2026/12/22/r-20261222-0015--storysplat-releases-preview-vr-apps-for-quest-3-and-pc-vr-co.md)
 - **2026-12-22** `[watchlist]` [mote.gs: Open-Source WebGPU Engine Draws Procedural Worlds as Gaussian Splats Without Sorting](../items/2026/12/22/r-20261222-0016--mote-gs-open-source-webgpu-engine-draws-procedural-worlds-as.md)
 - **2026-12-22** `[watchlist]` [playcanvas/engine PR #10421: Read texture CPU data through accessors outside Texture](../items/2026/12/22/r-20261222-0005--playcanvas-engine-pr-10421-read-texture-cpu-data-through-acc.md)

@@ -48,8 +48,9 @@
 - **2026-12-18** `[watchlist]` [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](../items/2026/12/18/r-20261218-0014--flowsplat-global-gaussian-allocation-for-sparse-view-reconst.md)
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 
-## `reconstruction` (31)
+## `reconstruction` (32)
 
+- **2026-12-23** `[watchlist]` [metalsplat v0.4.0: Apple Silicon 3DGS/2DGS Rasterizer 3.5-4.6x Faster Training Steps, Adds Swappable MCMC/FastGS Densification](../items/2026/12/23/r-20261223-0024--metalsplat-v0-4-0-apple-silicon-3dgs-2dgs-rasterizer-3-5-4-6.md)
 - **2026-12-22** `[watchlist]` [StorySplat Releases Preview VR Apps for Quest 3 and PC VR; Companion 0.4.8 Adds Solid Surfaces Training](../items/2026/12/22/r-20261222-0015--storysplat-releases-preview-vr-apps-for-quest-3-and-pc-vr-co.md)
 - **2026-12-22** `[watchlist]` [priest735/AffineGS: [NeurIPS 2026] AffineGS: Unlocking Accurate Geometry in 3DGS via Spatially Varying Affine Rectification](../items/2026/12/22/r-20261222-0014--priest735-affinegs-neurips-2026-affinegs-unlocking-accurate.md)
 - **2026-12-22** `[must-read]` [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](../items/2026/12/22/r-20261222-0001--worldmirror-3-scalable-feed-forward-3d-reconstruction-with-g.md)
@@ -82,8 +83,9 @@
 - **2026-12-18** `[watchlist]` [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](../items/2026/12/18/r-20261218-0014--flowsplat-global-gaussian-allocation-for-sparse-view-reconst.md)
 - **2026-12-18** `[watchlist]` [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](../items/2026/12/18/r-20261218-0005--detailtune4d-a-plug-in-for-refining-local-detail-in-dynamic.md)
 
-## `4dgs-dynamic` (16)
+## `4dgs-dynamic` (17)
 
+- **2026-12-23** `[must-read]` [Progressive 4D Gaussian Splatting for Dynamic Scene Rendering](../items/2026/12/23/r-20261223-0022--progressive-4d-gaussian-splatting-for-dynamic-scene-renderin.md)
 - **2026-12-22** `[watchlist]` [colmap/colmap datasets-bonn-dynamic-v1: Bonn Dynamic SfM benchmark v1](../items/2026/12/22/r-20261222-0013--colmap-colmap-datasets-bonn-dynamic-v1-bonn-dynamic-sfm-benc.md)
 - **2026-12-22** `[watchlist]` [colmap/colmap datasets-tum-dynamic-v1: TUM Dynamic SfM benchmark v1](../items/2026/12/22/r-20261222-0012--colmap-colmap-datasets-tum-dynamic-v1-tum-dynamic-sfm-benchm.md)
 - **2026-12-21** `[watchlist]` [ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](../items/2026/12/21/r-20261221-0010--actionmeshv2-self-supervised-3d-shape-factorization-for-long.md)
@@ -101,8 +103,12 @@
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 - **2026-12-18** `[watchlist]` [Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression](../items/2026/12/18/r-20261218-0002--coordinate-reshaped-triplane-video-representation-for-dynami.md)
 
-## `rendering-optimization` (26)
+## `rendering-optimization` (30)
 
+- **2026-12-23** `[must-read]` [Progressive 4D Gaussian Splatting for Dynamic Scene Rendering](../items/2026/12/23/r-20261223-0022--progressive-4d-gaussian-splatting-for-dynamic-scene-renderin.md)
+- **2026-12-23** `[watchlist]` [mrdoob/three.js PR #36113: XRManager: Apply foveation after creating the XR layer](../items/2026/12/23/r-20261223-0020--mrdoob-three-js-pr-36113-xrmanager-apply-foveation-after-cre.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10438: Give WebXR CPU depth as R32F and remove A8, L8 and LA8 formats](../items/2026/12/23/r-20261223-0010--playcanvas-engine-pr-10438-give-webxr-cpu-depth-as-r32f-and.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10454: Fix SOG blind field masks on WebGL](../items/2026/12/23/r-20261223-0003--playcanvas-engine-pr-10454-fix-sog-blind-field-masks-on-webg.md)
 - **2026-12-22** `[watchlist]` [mote.gs: Open-Source WebGPU Engine Draws Procedural Worlds as Gaussian Splats Without Sorting](../items/2026/12/22/r-20261222-0016--mote-gs-open-source-webgpu-engine-draws-procedural-worlds-as.md)
 - **2026-12-22** `[watchlist]` [playcanvas/engine PR #10416: Share environment atlas sampling in one shader chunk](../items/2026/12/22/r-20261222-0009--playcanvas-engine-pr-10416-share-environment-atlas-sampling.md)
 - **2026-12-22** `[watchlist]` [playcanvas/engine PR #10402: fix: Remove one-sided SSAO outlines, space taps by the golden angle and clamp samples](../items/2026/12/22/r-20261222-0006--playcanvas-engine-pr-10402-fix-remove-one-sided-ssao-outline.md)
@@ -130,8 +136,20 @@
 - **2026-12-18** `[must-read]` [DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting](../items/2026/12/18/r-20261218-0041--damn-gs-decoupled-appearance-and-motion-for-non-rigid-gaussi.md)
 - **2026-12-18** `[must-read]` [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0017--gs-learned-directional-culling-for-3d-gaussian-splatting.md)
 
-## `web-xr-webgpu` (20)
+## `web-xr-webgpu` (32)
 
+- **2026-12-23** `[watchlist]` [SplatFX: Browser-Based Gaussian Splat Editor on PlayCanvas with WGSL Shader Effects, Rigging and .ply Export](../items/2026/12/23/r-20261223-0023--splatfx-browser-based-gaussian-splat-editor-on-playcanvas-wi.md)
+- **2026-12-23** `[watchlist]` [mrdoob/three.js PR #36113: XRManager: Apply foveation after creating the XR layer](../items/2026/12/23/r-20261223-0020--mrdoob-three-js-pr-36113-xrmanager-apply-foveation-after-cre.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10427: Generate environment lighting from the radiance of a sky](../items/2026/12/23/r-20261223-0018--playcanvas-engine-pr-10427-generate-environment-lighting-fro.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10423: Keep texture data in a CPU copy and write it with Texture#write](../items/2026/12/23/r-20261223-0017--playcanvas-engine-pr-10423-keep-texture-data-in-a-cpu-copy-a.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10428: Add Scene#environment, the sky and brightness the scene is lit by](../items/2026/12/23/r-20261223-0015--playcanvas-engine-pr-10428-add-scene-environment-the-sky-and.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10436: Add Scene#background, the sky drawn behind the scene](../items/2026/12/23/r-20261223-0013--playcanvas-engine-pr-10436-add-scene-background-the-sky-draw.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10437: Add box projection to Scene#environment](../items/2026/12/23/r-20261223-0011--playcanvas-engine-pr-10437-add-box-projection-to-scene-envir.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10438: Give WebXR CPU depth as R32F and remove A8, L8 and LA8 formats](../items/2026/12/23/r-20261223-0010--playcanvas-engine-pr-10438-give-webxr-cpu-depth-as-r32f-and.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10439: Replace RGB8 and SRGB8 textures with RGBA8 and SRGBA8](../items/2026/12/23/r-20261223-0009--playcanvas-engine-pr-10439-replace-rgb8-and-srgb8-textures-w.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10445: Remove the RGB16F and RGB32F pixel formats](../items/2026/12/23/r-20261223-0007--playcanvas-engine-pr-10445-remove-the-rgb16f-and-rgb32f-pixe.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10454: Fix SOG blind field masks on WebGL](../items/2026/12/23/r-20261223-0003--playcanvas-engine-pr-10454-fix-sog-blind-field-masks-on-webg.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10457: fix: Keep sprites and splats in their layers when the composition changes](../items/2026/12/23/r-20261223-0001--playcanvas-engine-pr-10457-fix-keep-sprites-and-splats-in-th.md)
 - **2026-12-22** `[watchlist]` [mote.gs: Open-Source WebGPU Engine Draws Procedural Worlds as Gaussian Splats Without Sorting](../items/2026/12/22/r-20261222-0016--mote-gs-open-source-webgpu-engine-draws-procedural-worlds-as.md)
 - **2026-12-22** `[watchlist]` [StorySplat Releases Preview VR Apps for Quest 3 and PC VR; Companion 0.4.8 Adds Solid Surfaces Training](../items/2026/12/22/r-20261222-0015--storysplat-releases-preview-vr-apps-for-quest-3-and-pc-vr-co.md)
 - **2026-12-22** `[watchlist]` [playcanvas/engine PR #10421: Read texture CPU data through accessors outside Texture](../items/2026/12/22/r-20261222-0005--playcanvas-engine-pr-10421-read-texture-cpu-data-through-acc.md)
@@ -153,8 +171,11 @@
 - **2026-12-18** `[watchlist]` [playcanvas/engine PR #10386: fix: Copy the camera image on WebGL from the first frame, and keep it out of other draws](../items/2026/12/18/r-20261218-0071--playcanvas-engine-pr-10386-fix-copy-the-camera-image-on-webg.md)
 - **2026-12-18** `[must-read]` [playcanvas/engine v2.25.0: v2.25.0](../items/2026/12/18/r-20261218-0068--playcanvas-engine-v2-25-0-v2-25-0.md)
 
-## `compression-formats` (19)
+## `compression-formats` (22)
 
+- **2026-12-23** `[must-read]` [Progressive 4D Gaussian Splatting for Dynamic Scene Rendering](../items/2026/12/23/r-20261223-0022--progressive-4d-gaussian-splatting-for-dynamic-scene-renderin.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10439: Replace RGB8 and SRGB8 textures with RGBA8 and SRGBA8](../items/2026/12/23/r-20261223-0009--playcanvas-engine-pr-10439-replace-rgb8-and-srgb8-textures-w.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10454: Fix SOG blind field masks on WebGL](../items/2026/12/23/r-20261223-0003--playcanvas-engine-pr-10454-fix-sog-blind-field-masks-on-webg.md)
 - **2026-12-22** `[watchlist]` [playcanvas/engine PR #10421: Read texture CPU data through accessors outside Texture](../items/2026/12/22/r-20261222-0005--playcanvas-engine-pr-10421-read-texture-cpu-data-through-acc.md)
 - **2026-12-21** `[watchlist]` [Panoramic 3D Gaussian Splatting Compression via Spherical RD-Guided SH Reallocation](../items/2026/12/21/r-20261221-0025--panoramic-3d-gaussian-splatting-compression-via-spherical-rd.md)
 - **2026-12-21** `[watchlist]` [threepp 2026-12-16 Brings Gaussian Splat LOD to OpenGL](../items/2026/12/21/r-20261221-0023--threepp-2026-12-16-brings-gaussian-splat-lod-to-opengl.md)
@@ -175,8 +196,10 @@
 - **2026-12-18** `[watchlist]` [Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission](../items/2026/12/18/r-20261218-0003--efficient-conversion-of-3d-pbr-meshes-to-a-relightable-tripl.md)
 - **2026-12-18** `[watchlist]` [Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression](../items/2026/12/18/r-20261218-0002--coordinate-reshaped-triplane-video-representation-for-dynami.md)
 
-## `pruning-distillation` (7)
+## `pruning-distillation` (9)
 
+- **2026-12-23** `[watchlist]` [metalsplat v0.4.0: Apple Silicon 3DGS/2DGS Rasterizer 3.5-4.6x Faster Training Steps, Adds Swappable MCMC/FastGS Densification](../items/2026/12/23/r-20261223-0024--metalsplat-v0-4-0-apple-silicon-3dgs-2dgs-rasterizer-3-5-4-6.md)
+- **2026-12-23** `[must-read]` [Progressive 4D Gaussian Splatting for Dynamic Scene Rendering](../items/2026/12/23/r-20261223-0022--progressive-4d-gaussian-splatting-for-dynamic-scene-renderin.md)
 - **2026-12-21** `[must-read]` [InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training](../items/2026/12/21/r-20261221-0009--instantgs-redesigning-3d-gaussian-splatting-for-subsecond-tr.md)
 - **2026-12-21** `[must-read]` [BinCVER/Flash4DGS: Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering (ICLR 2027)](../items/2026/12/21/r-20261221-0004--bincver-flash4dgs-flash4dgs-fast-and-compact-4d-gaussian-spl.md)
 - **2026-12-18** `[watchlist]` [SensitiveSplat: Feed-Forward Controllable 3D Gaussian Splatting via Rendering Sensitivity and Self Distillation](../items/2026/12/18/r-20261218-0050--sensitivesplat-feed-forward-controllable-3d-gaussian-splatti.md)
@@ -197,8 +220,9 @@
 - **2026-12-18** `[watchlist]` [PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields](../items/2026/12/18/r-20261218-0028--pnfsurf-gaussian-surface-reconstruction-guided-by-projective.md)
 - **2026-12-18** `[watchlist]` [RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](../items/2026/12/18/r-20261218-0019--rasplat-reliability-aware-gaussian-splatting-for-generalizab.md)
 
-## `segmentation-editing` (6)
+## `segmentation-editing` (7)
 
+- **2026-12-23** `[watchlist]` [SplatFX: Browser-Based Gaussian Splat Editor on PlayCanvas with WGSL Shader Effects, Rigging and .ply Export](../items/2026/12/23/r-20261223-0023--splatfx-browser-based-gaussian-splat-editor-on-playcanvas-wi.md)
 - **2026-12-21** `[watchlist]` [gokayfem/spectral: Edit Gaussian splats with GLSL in the browser. Change materials, replace objects, relight a scene and export Gaussian PLY or SPLAT.](../items/2026/12/21/r-20261221-0021--gokayfem-spectral-edit-gaussian-splats-with-glsl-in-the-brow.md)
 - **2026-12-21** `[watchlist]` [ParticleSplat: Self-supervised Object-centric Latent Particle Splatting](../items/2026/12/21/r-20261221-0014--particlesplat-self-supervised-object-centric-latent-particle.md)
 - **2026-12-21** `[watchlist]` [Splatshot: 3D Face Avatar Generation from a Single Unconstrained Photo](../items/2026/12/21/r-20261221-0012--splatshot-3d-face-avatar-generation-from-a-single-unconstrai.md)
@@ -206,8 +230,14 @@
 - **2026-12-18** `[must-read]` [DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting](../items/2026/12/18/r-20261218-0041--damn-gs-decoupled-appearance-and-motion-for-non-rigid-gaussi.md)
 - **2026-12-18** `[watchlist]` [PuzzleGS: Learning Editable Texture Atlases from Object-Centric 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0021--puzzlegs-learning-editable-texture-atlases-from-object-centr.md)
 
-## `relighting-appearance` (9)
+## `relighting-appearance` (15)
 
+- **2026-12-23** `[watchlist]` [SplatFX: Browser-Based Gaussian Splat Editor on PlayCanvas with WGSL Shader Effects, Rigging and .ply Export](../items/2026/12/23/r-20261223-0023--splatfx-browser-based-gaussian-splat-editor-on-playcanvas-wi.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10427: Generate environment lighting from the radiance of a sky](../items/2026/12/23/r-20261223-0018--playcanvas-engine-pr-10427-generate-environment-lighting-fro.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10428: Add Scene#environment, the sky and brightness the scene is lit by](../items/2026/12/23/r-20261223-0015--playcanvas-engine-pr-10428-add-scene-environment-the-sky-and.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10436: Add Scene#background, the sky drawn behind the scene](../items/2026/12/23/r-20261223-0013--playcanvas-engine-pr-10436-add-scene-background-the-sky-draw.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10437: Add box projection to Scene#environment](../items/2026/12/23/r-20261223-0011--playcanvas-engine-pr-10437-add-box-projection-to-scene-envir.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10445: Remove the RGB16F and RGB32F pixel formats](../items/2026/12/23/r-20261223-0007--playcanvas-engine-pr-10445-remove-the-rgb16f-and-rgb32f-pixe.md)
 - **2026-12-21** `[watchlist]` [gokayfem/spectral: Edit Gaussian splats with GLSL in the browser. Change materials, replace objects, relight a scene and export Gaussian PLY or SPLAT.](../items/2026/12/21/r-20261221-0021--gokayfem-spectral-edit-gaussian-splats-with-glsl-in-the-brow.md)
 - **2026-12-21** `[watchlist]` [Splatshot: 3D Face Avatar Generation from a Single Unconstrained Photo](../items/2026/12/21/r-20261221-0012--splatshot-3d-face-avatar-generation-from-a-single-unconstrai.md)
 - **2026-12-19** `[watchlist]` [mrdoob/three.js PR #36041: Renderers: Improve backgroundBlurriness with BackgroundBlurGenerator.](../items/2026/12/19/r-20261219-0007--mrdoob-three-js-pr-36041-renderers-improve-backgroundblurrin.md)
@@ -231,8 +261,21 @@
 - **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-18** `[watchlist]` [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](../items/2026/12/18/r-20261218-0005--detailtune4d-a-plug-in-for-refining-local-detail-in-dynamic.md)
 
-## `ecosystem-tooling` (36)
+## `ecosystem-tooling` (49)
 
+- **2026-12-23** `[watchlist]` [metalsplat v0.4.0: Apple Silicon 3DGS/2DGS Rasterizer 3.5-4.6x Faster Training Steps, Adds Swappable MCMC/FastGS Densification](../items/2026/12/23/r-20261223-0024--metalsplat-v0-4-0-apple-silicon-3dgs-2dgs-rasterizer-3-5-4-6.md)
+- **2026-12-23** `[watchlist]` [SplatFX: Browser-Based Gaussian Splat Editor on PlayCanvas with WGSL Shader Effects, Rigging and .ply Export](../items/2026/12/23/r-20261223-0023--splatfx-browser-based-gaussian-splat-editor-on-playcanvas-wi.md)
+- **2026-12-23** `[watchlist]` [mrdoob/three.js PR #36113: XRManager: Apply foveation after creating the XR layer](../items/2026/12/23/r-20261223-0020--mrdoob-three-js-pr-36113-xrmanager-apply-foveation-after-cre.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10427: Generate environment lighting from the radiance of a sky](../items/2026/12/23/r-20261223-0018--playcanvas-engine-pr-10427-generate-environment-lighting-fro.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10423: Keep texture data in a CPU copy and write it with Texture#write](../items/2026/12/23/r-20261223-0017--playcanvas-engine-pr-10423-keep-texture-data-in-a-cpu-copy-a.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10428: Add Scene#environment, the sky and brightness the scene is lit by](../items/2026/12/23/r-20261223-0015--playcanvas-engine-pr-10428-add-scene-environment-the-sky-and.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10436: Add Scene#background, the sky drawn behind the scene](../items/2026/12/23/r-20261223-0013--playcanvas-engine-pr-10436-add-scene-background-the-sky-draw.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10437: Add box projection to Scene#environment](../items/2026/12/23/r-20261223-0011--playcanvas-engine-pr-10437-add-box-projection-to-scene-envir.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10438: Give WebXR CPU depth as R32F and remove A8, L8 and LA8 formats](../items/2026/12/23/r-20261223-0010--playcanvas-engine-pr-10438-give-webxr-cpu-depth-as-r32f-and.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10439: Replace RGB8 and SRGB8 textures with RGBA8 and SRGBA8](../items/2026/12/23/r-20261223-0009--playcanvas-engine-pr-10439-replace-rgb8-and-srgb8-textures-w.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10445: Remove the RGB16F and RGB32F pixel formats](../items/2026/12/23/r-20261223-0007--playcanvas-engine-pr-10445-remove-the-rgb16f-and-rgb32f-pixe.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10454: Fix SOG blind field masks on WebGL](../items/2026/12/23/r-20261223-0003--playcanvas-engine-pr-10454-fix-sog-blind-field-masks-on-webg.md)
+- **2026-12-23** `[watchlist]` [playcanvas/engine PR #10457: fix: Keep sprites and splats in their layers when the composition changes](../items/2026/12/23/r-20261223-0001--playcanvas-engine-pr-10457-fix-keep-sprites-and-splats-in-th.md)
 - **2026-12-22** `[watchlist]` [mote.gs: Open-Source WebGPU Engine Draws Procedural Worlds as Gaussian Splats Without Sorting](../items/2026/12/22/r-20261222-0016--mote-gs-open-source-webgpu-engine-draws-procedural-worlds-as.md)
 - **2026-12-22** `[watchlist]` [StorySplat Releases Preview VR Apps for Quest 3 and PC VR; Companion 0.4.8 Adds Solid Surfaces Training](../items/2026/12/22/r-20261222-0015--storysplat-releases-preview-vr-apps-for-quest-3-and-pc-vr-co.md)
 - **2026-12-22** `[watchlist]` [playcanvas/engine PR #10416: Share environment atlas sampling in one shader chunk](../items/2026/12/22/r-20261222-0009--playcanvas-engine-pr-10416-share-environment-atlas-sampling.md)

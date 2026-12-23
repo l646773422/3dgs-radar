@@ -10,17 +10,17 @@ relevance_score: 4.5
 target_projects: ["4dgs-spatial-platform", "3d-pipeline"]
 tags: ["4dgs-dynamic", "compression-formats", "rendering-optimization", "pruning-distillation"]
 url: "https://github.com/BinCVER/Flash4DGS"
-code_status: "placeholder"
+code_status: "released"
 code_url: "https://github.com/BinCVER/Flash4DGS"
-license: "Gaussian-Splatting License (non-commercial, upon code release)"
+license: "3DGS Research License (non-commercial)"
 venue: "ICLR 2027"
 arxiv_id: null
 arxiv_version: null
-aliases: ["github_repo_id:1501395168", "url:https://github.com/BinCVER/Flash4DGS"]
+aliases: ["github_repo_id:1501395168", "url:https://github.com/BinCVER/Flash4DGS", "arxiv:2612.30011", "url:https://huggingface.co/papers/2612.30011"]
 related_ids: []
-sources: ["github_radar@2026-12-21", "github_radar@2026-12-21", "github_radar@2026-12-22"]
+sources: ["github_radar@2026-12-21", "github_radar@2026-12-21", "github_radar@2026-12-22", "github_radar@2026-12-23"]
 first_seen: "2026-12-21T02:15:39Z"
-last_seen: "2026-12-22T05:51:24Z"
+last_seen: "2026-12-23T05:42:05Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261221-0004` | **Kind**: `repo` | **Status**: `must-read` (`high_impact_direct_fit`)
 - **Link**: https://github.com/BinCVER/Flash4DGS
-- **Code**: https://github.com/BinCVER/Flash4DGS (`placeholder`, license: `Gaussian-Splatting License (non-commercial, upon code release)`)
+- **Code**: https://github.com/BinCVER/Flash4DGS (`released`, license: `3DGS Research License (non-commercial)`)
 - **Venue**: ICLR 2027
 
 ## One-Liner
@@ -52,3 +52,7 @@ Flash4DGS 针对动态 4DGS 中每个高斯都携带完整角度-时间基函数
 - README: Flash4DGS 仅在零系数探测与多视角梯度一致性通过后激活 4DSH 的 `[A1,A2,A3,T1,T2]=(3,5,7,16,16)` 候选频带，并以 Compact Prefix Storage 存储活跃非 DC 行。
 - README 表格（作者报告）: Neural 3D Video 上 1,841 FPS、32.34 dB PSNR、71 MB、6.4% 活跃非 DC 行；MeetRoom 上 2,377 FPS、32.32 dB PSNR、46 MB、3.8% 活跃非 DC 行。
 - README: 7k 迭代训练在 Neural 3D Video 上约 6.4 分钟，相比 7k Uniform 4DSH 报告 +0.86 dB；VRU Basketball 上 7k 迭代为 875 FPS、29.18 dB、88 MB。
+
+## Updates
+
+- **2026-12-23 [milestone]**: Flash4DGS 正式开源完整训练/推理代码、CUDA 4D 光栅化器与 16 场景预训练权重（3DGS Research License），并附带零依赖 WebGL2 4DGS 工作室 FlashSplat 与 HF 模型流式加载；单卡 RTX 4090 7k 迭代约 6.4 分钟。 ([link](https://arxiv.org/abs/2612.30011))
