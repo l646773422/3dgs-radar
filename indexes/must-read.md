@@ -2,6 +2,8 @@
 
 | Date | Title | Projects | Code | Depth | Score |
 |---|---|---|---|---|---|
+| 2026-12-24 | [DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction](../items/2026/12/24/r-20261224-0006--dmap-efficient-dense-matching-and-bundle-adjustment-for-accu.md) | `3d-pipeline` | `released` | `deep` | 4.6 |
+| 2026-12-24 | [On-Demand Feed-Forward 4D Gaussian Splatting](../items/2026/12/24/r-20261224-0023--on-demand-feed-forward-4d-gaussian-splatting.md) | `4dgs-spatial-platform, 3d-pipeline` | `none` | `abstract` | 4.1 |
 | 2026-12-23 | [Progressive 4D Gaussian Splatting for Dynamic Scene Rendering](../items/2026/12/23/r-20261223-0022--progressive-4d-gaussian-splatting-for-dynamic-scene-renderin.md) | `4dgs-spatial-platform, 3d-pipeline` | `none` | `abstract` | 4.1 |
 | 2026-12-22 | [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](../items/2026/12/22/r-20261222-0001--worldmirror-3-scalable-feed-forward-3d-reconstruction-with-g.md) | `3d-pipeline` | `none` | `deep` | 4.6 |
 | 2026-12-21 | [InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training](../items/2026/12/21/r-20261221-0009--instantgs-redesigning-3d-gaussian-splatting-for-subsecond-tr.md) | `3d-pipeline, 4dgs-spatial-platform` | `none` | `deep` | 4.7 |

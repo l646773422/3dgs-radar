@@ -2,6 +2,10 @@
 
 ## 3d-pipeline (`3d-pipeline`)
 
+- **2026-12-24** `[must-read]` [DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction](../items/2026/12/24/r-20261224-0006--dmap-efficient-dense-matching-and-bundle-adjustment-for-accu.md)
+- **2026-12-24** `[must-read]` [On-Demand Feed-Forward 4D Gaussian Splatting](../items/2026/12/24/r-20261224-0023--on-demand-feed-forward-4d-gaussian-splatting.md)
+- **2026-12-24** `[watchlist]` [colmap/colmap PR #5429: Add scale-free parallax guard to relative pose benchmark scoring](../items/2026/12/24/r-20261224-0022--colmap-colmap-pr-5429-add-scale-free-parallax-guard-to-relat.md)
+- **2026-12-24** `[watchlist]` [SatSplatDiff: Geometry-preserving generative refinement for high-fidelity satellite Gaussian Splatting](../items/2026/12/24/r-20261224-0003--satsplatdiff-geometry-preserving-generative-refinement-for-h.md)
 - **2026-12-23** `[must-read]` [Progressive 4D Gaussian Splatting for Dynamic Scene Rendering](../items/2026/12/23/r-20261223-0022--progressive-4d-gaussian-splatting-for-dynamic-scene-renderin.md)
 - **2026-12-23** `[watchlist]` [metalsplat v0.4.0: Apple Silicon 3DGS/2DGS Rasterizer 3.5-4.6x Faster Training Steps, Adds Swappable MCMC/FastGS Densification](../items/2026/12/23/r-20261223-0024--metalsplat-v0-4-0-apple-silicon-3dgs-2dgs-rasterizer-3-5-4-6.md)
 - **2026-12-22** `[must-read]` [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](../items/2026/12/22/r-20261222-0001--worldmirror-3-scalable-feed-forward-3d-reconstruction-with-g.md)
@@ -61,6 +65,19 @@
 
 ## 4DGS-Spatial-Platform (`4dgs-spatial-platform`)
 
+- **2026-12-24** `[must-read]` [On-Demand Feed-Forward 4D Gaussian Splatting](../items/2026/12/24/r-20261224-0023--on-demand-feed-forward-4d-gaussian-splatting.md)
+- **2026-12-24** `[watchlist]` [sparkjsdev/spark PR #527: Pack SplatEditSdf data on a single texture and re-use them between SplatMeshes](../items/2026/12/24/r-20261224-0019--sparkjsdev-spark-pr-527-pack-splateditsdf-data-on-a-single-t.md)
+- **2026-12-24** `[watchlist]` [sparkjsdev/spark PR #510: Introduce `sortPrecision` option for SparkRenderer for float16 sorting](../items/2026/12/24/r-20261224-0021--sparkjsdev-spark-pr-510-introduce-sortprecision-option-for-s.md)
+- **2026-12-24** `[watchlist]` [playcanvas/engine PR #10470: Write gaussian splat resource textures with Texture#write instead of lock](../items/2026/12/24/r-20261224-0012--playcanvas-engine-pr-10470-write-gaussian-splat-resource-tex.md)
+- **2026-12-24** `[watchlist]` [playcanvas/engine PR #10466: Store environment filtering samples in a float texture](../items/2026/12/24/r-20261224-0014--playcanvas-engine-pr-10466-store-environment-filtering-sampl.md)
+- **2026-12-24** `[watchlist]` [playcanvas/engine PR #10481: perf: Write USDZ archives without fflate](../items/2026/12/24/r-20261224-0007--playcanvas-engine-pr-10481-perf-write-usdz-archives-without.md)
+- **2026-12-24** `[watchlist]` [sparkjsdev/spark PR #529: Detect file type correctly when fileBytes is a view into a larger buffer](../items/2026/12/24/r-20261224-0020--sparkjsdev-spark-pr-529-detect-file-type-correctly-when-file.md)
+- **2026-12-24** `[watchlist]` [playcanvas/engine PR #10405: Fix WebGPU picking for reverse-Z cameras](../items/2026/12/24/r-20261224-0011--playcanvas-engine-pr-10405-fix-webgpu-picking-for-reverse-z.md)
+- **2026-12-24** `[watchlist]` [playcanvas/engine PR #10469: Allow area lights on all devices](../items/2026/12/24/r-20261224-0013--playcanvas-engine-pr-10469-allow-area-lights-on-all-devices.md)
+- **2026-12-24** `[watchlist]` [playcanvas/engine PR #10465: Remove the ETC1, ATC and PVRTC pixel formats](../items/2026/12/24/r-20261224-0016--playcanvas-engine-pr-10465-remove-the-etc1-atc-and-pvrtc-pix.md)
+- **2026-12-24** `[watchlist]` [playcanvas/engine PR #10476: Move examples and scripts to Texture#write, and add Texture#getSource(options)](../items/2026/12/24/r-20261224-0009--playcanvas-engine-pr-10476-move-examples-and-scripts-to-text.md)
+- **2026-12-24** `[watchlist]` [playcanvas/engine PR #10467: Write engine textures with Texture#write instead of lock and upload](../items/2026/12/24/r-20261224-0015--playcanvas-engine-pr-10467-write-engine-textures-with-textur.md)
+- **2026-12-24** `[watchlist]` [playcanvas/engine PR #10475: docs: Fix the custom format example of GSplatContainer](../items/2026/12/24/r-20261224-0010--playcanvas-engine-pr-10475-docs-fix-the-custom-format-exampl.md)
 - **2026-12-23** `[must-read]` [Progressive 4D Gaussian Splatting for Dynamic Scene Rendering](../items/2026/12/23/r-20261223-0022--progressive-4d-gaussian-splatting-for-dynamic-scene-renderin.md)
 - **2026-12-23** `[watchlist]` [playcanvas/engine PR #10454: Fix SOG blind field masks on WebGL](../items/2026/12/23/r-20261223-0003--playcanvas-engine-pr-10454-fix-sog-blind-field-masks-on-webg.md)
 - **2026-12-23** `[watchlist]` [SplatFX: Browser-Based Gaussian Splat Editor on PlayCanvas with WGSL Shader Effects, Rigging and .ply Export](../items/2026/12/23/r-20261223-0023--splatfx-browser-based-gaussian-splat-editor-on-playcanvas-wi.md)
