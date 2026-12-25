@@ -11,16 +11,16 @@ target_projects: ["3d-pipeline", "4dgs-spatial-platform"]
 tags: ["reconstruction", "sfm-pose-free", "rendering-optimization"]
 url: "https://arxiv.org/abs/2610.04351"
 code_status: "none"
-code_url: null
-license: null
+code_url: "https://github.com/swang3081/LoCoSplat"
+license: "MIT"
 venue: null
 arxiv_id: "2610.04351"
-arxiv_version: 1
-aliases: ["arxiv:2610.04351"]
+arxiv_version: 3
+aliases: ["arxiv:2610.04351", "github_repo_id:1411405988"]
 related_ids: ["r-20261218-0034", "r-20261218-0037", "r-20261218-0050"]
 sources: ["arxiv_rss@2026-12-21", "arxiv_rss@2026-12-24"]
 first_seen: "2026-12-21T05:39:06Z"
-last_seen: "2026-12-24T05:40:21Z"
+last_seen: "2026-12-25T05:49:46Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261221-0015` | **Kind**: `paper` | **Status**: `must-read` (`high_impact_direct_fit`)
 - **Link**: https://arxiv.org/abs/2610.04351
-- **Code**: `none`
+- **Code**: https://github.com/swang3081/LoCoSplat (`none`, license: `MIT`)
 
 ## One-Liner
 
@@ -50,3 +50,8 @@ LoCoSplat 面向前馈 3DGS 的多视角聚合：保留深度引导的体素对�
 - arXiv HTML (`2610.04351v1`): 深度引导管线（冻结 DepthAnythingV2 ViT-B + 平面扫描代价体 + DPT 头）将像素反投影体素化为锚点，每个占据体素生成一个高斯。
 - arXiv HTML: 3D 阶段无学习型 3D 网络，仅将 132 维点特征线性投影到 16 维，在细/粗网格（H=0.128）做固定局部平均，再由 0.14M 点式 MLP 与点式头解码高斯属性。
 - arXiv HTML: RealEstate10K 上 6/12/24 视角 PSNR、SSIM、LPIPS 均领先，24 视角较 VolSplat +3.3 PSNR；6 视角在单张 RTX PRO 6000 上 33.0 ms（30.3 FPS），快 4.2×、峰值显存降 85%，训练快 2.7×（24 视角 5.9×）。
+
+## Updates
+
+- **2026-12-25 [code_released]**: 官方仓库 swang3081/LoCoSplat 已开源（MIT，README 标注 ICLR 2027）：含 305 个代码文件与 v1.0.0 权重，RealEstate10K 6/12/24 视角 checkpoint PSNR 31.51/31.47/30.57，6 视角 33 ms；已更新 code_url/code_status。 ([link](https://github.com/swang3081/LoCoSplat))
+- **2026-12-25 [arxiv_revision]**: 检测到 arXiv v3（2610.04351v3）；本次未逐项核验 v2→v3 修订内容；方法与代码细节已由官方仓库 README/代码补充核验。 ([link](https://arxiv.org/abs/2610.04351v3))

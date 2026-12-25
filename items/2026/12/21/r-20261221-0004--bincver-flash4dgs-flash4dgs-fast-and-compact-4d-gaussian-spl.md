@@ -18,9 +18,9 @@ arxiv_id: null
 arxiv_version: null
 aliases: ["github_repo_id:1501395168", "url:https://github.com/BinCVER/Flash4DGS", "arxiv:2612.30011", "url:https://huggingface.co/papers/2612.30011"]
 related_ids: []
-sources: ["github_radar@2026-12-21", "github_radar@2026-12-21", "github_radar@2026-12-22", "github_radar@2026-12-23", "github_radar@2026-12-24"]
+sources: ["github_radar@2026-12-21", "github_radar@2026-12-21", "github_radar@2026-12-22", "github_radar@2026-12-23", "github_radar@2026-12-24", "github_radar@2026-12-25"]
 first_seen: "2026-12-21T02:15:39Z"
-last_seen: "2026-12-24T05:40:21Z"
+last_seen: "2026-12-25T05:49:46Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---

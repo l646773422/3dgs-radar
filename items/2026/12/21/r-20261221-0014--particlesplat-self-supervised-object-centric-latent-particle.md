@@ -11,16 +11,16 @@ target_projects: ["3d-pipeline"]
 tags: ["reconstruction", "segmentation-editing"]
 url: "https://arxiv.org/abs/2609.19463"
 code_status: "none"
-code_url: null
-license: null
+code_url: "https://github.com/mango-jeongi/awesome-gaussian-splatting"
+license: "NOASSERTION"
 venue: null
 arxiv_id: "2609.19463"
-arxiv_version: 1
-aliases: ["arxiv:2609.19463"]
+arxiv_version: 2
+aliases: ["arxiv:2609.19463", "github_repo_id:1443847490"]
 related_ids: []
 sources: ["arxiv_rss@2026-12-21"]
 first_seen: "2026-12-21T05:39:06Z"
-last_seen: "2026-12-21T05:39:06Z"
+last_seen: "2026-12-25T05:49:46Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261221-0014` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2609.19463
-- **Code**: `none`
+- **Code**: https://github.com/mango-jeongi/awesome-gaussian-splatting (`none`, license: `NOASSERTION`)
 
 ## One-Liner
 
@@ -47,3 +47,8 @@ ParticleSplat 是自监督物体中心学习方法，把场景分解为表示语
 
 - **Read Depth**: `abstract`
 - arXiv 摘要: 将潜在粒子扩展为 3D 粒子空间并以新视角合成目标训练，把粒子变换为粒子对齐的 3D 高斯重建全场景，无监督学习物体掩码并支持潜在空间移动物体的场景编辑。
+
+## Updates
+
+- **2026-12-25 [code_released]**: 检测到的仓库 mango-jeongi/awesome-gaussian-splatting 是 3DGS 论文聚合的 awesome list 研究数据库（README 为精选论文目录，仅索引 ParticleSplat 的 arXiv/项目页），并非官方代码实现；不视为代码发布，原条目保持 watchlist。 ([link](https://github.com/mango-jeongi/awesome-gaussian-splatting))
+- **2026-12-25 [arxiv_revision]**: 检测到 arXiv v2（2609.19463v2）；本次未逐项深读核验修订内容，原条目保持 watchlist 跟踪。 ([link](https://arxiv.org/abs/2609.19463v2))

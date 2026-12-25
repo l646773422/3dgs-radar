@@ -11,16 +11,16 @@ target_projects: ["3d-pipeline"]
 tags: ["sfm-pose-free", "calibration", "filtering-denoising"]
 url: "https://arxiv.org/abs/2610.07883"
 code_status: "none"
-code_url: null
+code_url: "https://github.com/Kishore-suthersingh/3dgs-digital-twin"
 license: null
 venue: null
 arxiv_id: "2610.07883"
-arxiv_version: 1
-aliases: ["arxiv:2610.07883"]
+arxiv_version: 3
+aliases: ["arxiv:2610.07883", "github_repo_id:1455582276"]
 related_ids: ["r-20261218-0056", "r-20261218-0057"]
 sources: ["arxiv_rss@2026-12-21"]
 first_seen: "2026-12-21T05:39:06Z"
-last_seen: "2026-12-21T05:39:06Z"
+last_seen: "2026-12-25T05:49:46Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261221-0016` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2610.07883
-- **Code**: `none`
+- **Code**: https://github.com/Kishore-suthersingh/3dgs-digital-twin (`none`, license: `unknown`)
 
 ## One-Liner
 
@@ -47,3 +47,8 @@ ReVar3R 研究前馈 3D 重建的免训练扰动不确定性：当冻结模型�
 
 - **Read Depth**: `abstract`
 - arXiv 摘要: 揭示冻结 3D 模型输出坐标系未观测旋转导致扰动方差混入对称性，并提出配准到公共相似变换框架的 ReVar3R；在 VGGT/π³/MASt3R 上 18 个条件中 15 个降低 AUSE。
+
+## Updates
+
+- **2026-12-25 [code_released]**: 检测到的仓库 Kishore-suthersingh/3dgs-digital-twin 是个人 3DGS 数字孪生流水线/研究提案项目，仅在文献对照与引用中提及 ReVar3R，并非其官方实现；不视为代码发布，原条目保持 watchlist。 ([link](https://github.com/Kishore-suthersingh/3dgs-digital-twin))
+- **2026-12-25 [arxiv_revision]**: 检测到 arXiv v3（2610.07883v3）；本次未深读核验修订内容，原条目保持 watchlist。 ([link](https://arxiv.org/abs/2610.07883v3))
