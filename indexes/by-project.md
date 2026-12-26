@@ -2,6 +2,7 @@
 
 ## 3d-pipeline (`3d-pipeline`)
 
+- **2026-12-26** `[watchlist]` [Arekejoker/gaussian-turntable: 用一张全身定妆图制作可交互的 3D 高斯肖像。包含 MiniMax H3 环拍、相机标定、gsplat 训练、离线查看器和完整复现文档。](../items/2026/12/26/r-20261226-0006--arekejoker-gaussian-turntable-3d-minimax-h3-gsplat.md)
 - **2026-12-25** `[must-read]` [Memor: Scaling Flexible Memory Decoding for Spatial Intelligence](../items/2026/12/25/r-20261225-0027--memor-scaling-flexible-memory-decoding-for-spatial-intellige.md)
 - **2026-12-25** `[must-read]` [Compact and Unified Feed-Forward 4D Gaussian Splatting](../items/2026/12/25/r-20261225-0004--compact-and-unified-feed-forward-4d-gaussian-splatting.md)
 - **2026-12-25** `[must-read]` [xth430/zipp: ZIPP: Fast and Pixel-Precise Refinement of 3D Reconstructions](../items/2026/12/25/r-20261225-0036--xth430-zipp-zipp-fast-and-pixel-precise-refinement-of-3d-rec.md)
@@ -92,6 +93,7 @@
 
 ## 4DGS-Spatial-Platform (`4dgs-spatial-platform`)
 
+- **2026-12-26** `[must-read]` [sparkjsdev/spark v2.5.0: v2.5.0](../items/2026/12/26/r-20261226-0001--sparkjsdev-spark-v2-5-0-v2-5-0.md)
 - **2026-12-25** `[must-read]` [Compact and Unified Feed-Forward 4D Gaussian Splatting](../items/2026/12/25/r-20261225-0004--compact-and-unified-feed-forward-4d-gaussian-splatting.md)
 - **2026-12-25** `[must-read]` [SpecGS: Frequency-Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction](../items/2026/12/25/r-20261225-0001--specgs-frequency-spatial-support-coupled-gaussian-splatting.md)
 - **2026-12-25** `[watchlist]` [three.js r188 Adds Antialiased Mode for Gaussian Splats and Chunked SPZ v4 Decoding](../items/2026/12/25/r-20261225-0038--three-js-r188-adds-antialiased-mode-for-gaussian-splats-and.md)

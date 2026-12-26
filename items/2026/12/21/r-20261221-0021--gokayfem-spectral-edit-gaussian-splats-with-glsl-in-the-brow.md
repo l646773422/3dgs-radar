@@ -18,9 +18,9 @@ arxiv_id: null
 arxiv_version: null
 aliases: ["github_repo_id:1504729822", "url:https://github.com/gokayfem/spectral"]
 related_ids: []
-sources: ["github_radar@2026-12-21", "github_radar@2026-12-22", "github_radar@2026-12-23", "github_radar@2026-12-24", "github_radar@2026-12-25"]
+sources: ["github_radar@2026-12-21", "github_radar@2026-12-22", "github_radar@2026-12-23", "github_radar@2026-12-24", "github_radar@2026-12-25", "github_radar@2026-12-26"]
 first_seen: "2026-12-21T05:39:06Z"
-last_seen: "2026-12-25T05:49:46Z"
+last_seen: "2026-12-26T05:38:01Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---

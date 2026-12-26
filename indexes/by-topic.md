@@ -1,7 +1,8 @@
 # Index by Topic
 
-## `calibration` (34)
+## `calibration` (35)
 
+- **2026-12-26** `[watchlist]` [Arekejoker/gaussian-turntable: 用一张全身定妆图制作可交互的 3D 高斯肖像。包含 MiniMax H3 环拍、相机标定、gsplat 训练、离线查看器和完整复现文档。](../items/2026/12/26/r-20261226-0006--arekejoker-gaussian-turntable-3d-minimax-h3-gsplat.md)
 - **2026-12-25** `[watchlist]` [Kosmo-GFM: A Production-Ready Geometry Foundation Model](../items/2026/12/25/r-20261225-0039--kosmo-gfm-a-production-ready-geometry-foundation-model.md)
 - **2026-12-25** `[must-read]` [xth430/zipp: ZIPP: Fast and Pixel-Precise Refinement of 3D Reconstructions](../items/2026/12/25/r-20261225-0036--xth430-zipp-zipp-fast-and-pixel-precise-refinement-of-3d-rec.md)
 - **2026-12-25** `[watchlist]` [colmap/colmap PR #5441: Support Python 3.15 in pycolmap wheel builds](../items/2026/12/25/r-20261225-0034--colmap-colmap-pr-5441-support-python-3-15-in-pycolmap-wheel.md)
@@ -71,8 +72,9 @@
 - **2026-12-18** `[watchlist]` [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](../items/2026/12/18/r-20261218-0014--flowsplat-global-gaussian-allocation-for-sparse-view-reconst.md)
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 
-## `reconstruction` (58)
+## `reconstruction` (59)
 
+- **2026-12-26** `[watchlist]` [Arekejoker/gaussian-turntable: 用一张全身定妆图制作可交互的 3D 高斯肖像。包含 MiniMax H3 环拍、相机标定、gsplat 训练、离线查看器和完整复现文档。](../items/2026/12/26/r-20261226-0006--arekejoker-gaussian-turntable-3d-minimax-h3-gsplat.md)
 - **2026-12-25** `[watchlist]` [GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving](../items/2026/12/25/r-20261225-0041--goforward-geometry-and-observation-grounded-feed-forward-4d.md)
 - **2026-12-25** `[watchlist]` [VCSplat: Learning Geometry through View-Consistent Color Estimation for Feed-Forward 3D Gaussian Splatting](../items/2026/12/25/r-20261225-0040--vcsplat-learning-geometry-through-view-consistent-color-esti.md)
 - **2026-12-25** `[watchlist]` [Kosmo-GFM: A Production-Ready Geometry Foundation Model](../items/2026/12/25/r-20261225-0039--kosmo-gfm-a-production-ready-geometry-foundation-model.md)
@@ -164,8 +166,9 @@
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 - **2026-12-18** `[watchlist]` [Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression](../items/2026/12/18/r-20261218-0002--coordinate-reshaped-triplane-video-representation-for-dynami.md)
 
-## `rendering-optimization` (52)
+## `rendering-optimization` (53)
 
+- **2026-12-26** `[must-read]` [sparkjsdev/spark v2.5.0: v2.5.0](../items/2026/12/26/r-20261226-0001--sparkjsdev-spark-v2-5-0-v2-5-0.md)
 - **2026-12-25** `[watchlist]` [three.js r188 Adds Antialiased Mode for Gaussian Splats and Chunked SPZ v4 Decoding](../items/2026/12/25/r-20261225-0038--three-js-r188-adds-antialiased-mode-for-gaussian-splats-and.md)
 - **2026-12-25** `[watchlist]` [justianbuilds/OpenPersonGS: Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for a single GPU (RTX 3090/4090/5090). Turn 1 image into a 1.63M-splat 60fps 3D human — includes Codex/Claude skill, QA sweep & offline WebGL viewer.](../items/2026/12/25/r-20261225-0035--justianbuilds-openpersongs-open-source-single-photo-to-3d-ga.md)
 - **2026-12-25** `[watchlist]` [sparkjsdev/spark PR #538: Fix inverted `ownsTimer` value in SparkRenderer](../items/2026/12/25/r-20261225-0033--sparkjsdev-spark-pr-538-fix-inverted-ownstimer-value-in-spar.md)
@@ -219,8 +222,9 @@
 - **2026-12-18** `[must-read]` [DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting](../items/2026/12/18/r-20261218-0041--damn-gs-decoupled-appearance-and-motion-for-non-rigid-gaussi.md)
 - **2026-12-18** `[must-read]` [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0017--gs-learned-directional-culling-for-3d-gaussian-splatting.md)
 
-## `web-xr-webgpu` (43)
+## `web-xr-webgpu` (44)
 
+- **2026-12-26** `[must-read]` [sparkjsdev/spark v2.5.0: v2.5.0](../items/2026/12/26/r-20261226-0001--sparkjsdev-spark-v2-5-0-v2-5-0.md)
 - **2026-12-25** `[watchlist]` [three.js r188 Adds Antialiased Mode for Gaussian Splats and Chunked SPZ v4 Decoding](../items/2026/12/25/r-20261225-0038--three-js-r188-adds-antialiased-mode-for-gaussian-splats-and.md)
 - **2026-12-25** `[watchlist]` [playcanvas/engine PR #10485: Add typed parameters to Material#setParameter](../items/2026/12/25/r-20261225-0032--playcanvas-engine-pr-10485-add-typed-parameters-to-material.md)
 - **2026-12-24** `[watchlist]` [sparkjsdev/spark PR #510: Introduce `sortPrecision` option for SparkRenderer for float16 sorting](../items/2026/12/24/r-20261224-0021--sparkjsdev-spark-pr-510-introduce-sortprecision-option-for-s.md)
@@ -265,8 +269,9 @@
 - **2026-12-18** `[watchlist]` [playcanvas/engine PR #10386: fix: Copy the camera image on WebGL from the first frame, and keep it out of other draws](../items/2026/12/18/r-20261218-0071--playcanvas-engine-pr-10386-fix-copy-the-camera-image-on-webg.md)
 - **2026-12-18** `[must-read]` [playcanvas/engine v2.25.0: v2.25.0](../items/2026/12/18/r-20261218-0068--playcanvas-engine-v2-25-0-v2-25-0.md)
 
-## `compression-formats` (33)
+## `compression-formats` (34)
 
+- **2026-12-26** `[must-read]` [sparkjsdev/spark v2.5.0: v2.5.0](../items/2026/12/26/r-20261226-0001--sparkjsdev-spark-v2-5-0-v2-5-0.md)
 - **2026-12-25** `[watchlist]` [three.js r188 Adds Antialiased Mode for Gaussian Splats and Chunked SPZ v4 Decoding](../items/2026/12/25/r-20261225-0038--three-js-r188-adds-antialiased-mode-for-gaussian-splats-and.md)
 - **2026-12-25** `[watchlist]` [LichtFeld Studio 0.5.5: GPU SLAM from Raw Video without COLMAP, LiDAR Capture and 4DGS Training](../items/2026/12/25/r-20261225-0037--lichtfeld-studio-0-5-5-gpu-slam-from-raw-video-without-colma.md)
 - **2026-12-25** `[watchlist]` [playcanvas/engine PR #10482: perf: Pack the area light lookup tables](../items/2026/12/25/r-20261225-0031--playcanvas-engine-pr-10482-perf-pack-the-area-light-lookup-t.md)
@@ -384,8 +389,10 @@
 - **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-18** `[watchlist]` [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](../items/2026/12/18/r-20261218-0005--detailtune4d-a-plug-in-for-refining-local-detail-in-dynamic.md)
 
-## `ecosystem-tooling` (72)
+## `ecosystem-tooling` (74)
 
+- **2026-12-26** `[watchlist]` [Arekejoker/gaussian-turntable: 用一张全身定妆图制作可交互的 3D 高斯肖像。包含 MiniMax H3 环拍、相机标定、gsplat 训练、离线查看器和完整复现文档。](../items/2026/12/26/r-20261226-0006--arekejoker-gaussian-turntable-3d-minimax-h3-gsplat.md)
+- **2026-12-26** `[must-read]` [sparkjsdev/spark v2.5.0: v2.5.0](../items/2026/12/26/r-20261226-0001--sparkjsdev-spark-v2-5-0-v2-5-0.md)
 - **2026-12-25** `[watchlist]` [three.js r188 Adds Antialiased Mode for Gaussian Splats and Chunked SPZ v4 Decoding](../items/2026/12/25/r-20261225-0038--three-js-r188-adds-antialiased-mode-for-gaussian-splats-and.md)
 - **2026-12-25** `[watchlist]` [LichtFeld Studio 0.5.5: GPU SLAM from Raw Video without COLMAP, LiDAR Capture and 4DGS Training](../items/2026/12/25/r-20261225-0037--lichtfeld-studio-0-5-5-gpu-slam-from-raw-video-without-colma.md)
 - **2026-12-25** `[must-read]` [xth430/zipp: ZIPP: Fast and Pixel-Precise Refinement of 3D Reconstructions](../items/2026/12/25/r-20261225-0036--xth430-zipp-zipp-fast-and-pixel-precise-refinement-of-3d-rec.md)
