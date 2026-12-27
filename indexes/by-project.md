@@ -2,6 +2,10 @@
 
 ## 3d-pipeline (`3d-pipeline`)
 
+- **2026-12-27** `[must-read]` [colmap/colmap PR #5411: Add soft Gaussian prior on camera extra parameters to bundle adjustment](../items/2026/12/27/r-20261227-0001--colmap-colmap-pr-5411-add-soft-gaussian-prior-on-camera-extr.md)
+- **2026-12-27** `[must-read]` [colmap/colmap PR #5410: Add camera parameter bounds to bundle adjustment](../items/2026/12/27/r-20261227-0002--colmap-colmap-pr-5410-add-camera-parameter-bounds-to-bundle.md)
+- **2026-12-27** `[must-read]` [Fabric-Project/Gossamer: State of the Art Gaussian Splat training for Apple Silicon](../items/2026/12/27/r-20261227-0004--fabric-project-gossamer-state-of-the-art-gaussian-splat-trai.md)
+- **2026-12-27** `[watchlist]` [Skeegan123/bloodspatial: Local 3D reconstruction and Gaussian splatting in Blood, with native dual-fisheye support, visual SLAM and a macOS viewer.](../items/2026/12/27/r-20261227-0005--skeegan123-bloodspatial-local-3d-reconstruction-and-gaussian.md)
 - **2026-12-26** `[watchlist]` [Arekejoker/gaussian-turntable: 用一张全身定妆图制作可交互的 3D 高斯肖像。包含 MiniMax H3 环拍、相机标定、gsplat 训练、离线查看器和完整复现文档。](../items/2026/12/26/r-20261226-0006--arekejoker-gaussian-turntable-3d-minimax-h3-gsplat.md)
 - **2026-12-25** `[must-read]` [Memor: Scaling Flexible Memory Decoding for Spatial Intelligence](../items/2026/12/25/r-20261225-0027--memor-scaling-flexible-memory-decoding-for-spatial-intellige.md)
 - **2026-12-25** `[must-read]` [Compact and Unified Feed-Forward 4D Gaussian Splatting](../items/2026/12/25/r-20261225-0004--compact-and-unified-feed-forward-4d-gaussian-splatting.md)
@@ -93,6 +97,7 @@
 
 ## 4DGS-Spatial-Platform (`4dgs-spatial-platform`)
 
+- **2026-12-27** `[watchlist]` [neokrasav4ik/tab2vr: Play three.js and WebGPU browser games in PCVR. A Chrome and Edge extension that adds VR to sites that don't have it.](../items/2026/12/27/r-20261227-0006--neokrasav4ik-tab2vr-play-three-js-and-webgpu-browser-games-i.md)
 - **2026-12-26** `[must-read]` [sparkjsdev/spark v2.5.0: v2.5.0](../items/2026/12/26/r-20261226-0001--sparkjsdev-spark-v2-5-0-v2-5-0.md)
 - **2026-12-25** `[must-read]` [Compact and Unified Feed-Forward 4D Gaussian Splatting](../items/2026/12/25/r-20261225-0004--compact-and-unified-feed-forward-4d-gaussian-splatting.md)
 - **2026-12-25** `[must-read]` [SpecGS: Frequency-Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction](../items/2026/12/25/r-20261225-0001--specgs-frequency-spatial-support-coupled-gaussian-splatting.md)

@@ -11,16 +11,16 @@ target_projects: ["3d-pipeline"]
 tags: ["sfm-pose-free", "calibration"]
 url: "https://arxiv.org/abs/2612.22227"
 code_status: "none"
-code_url: null
+code_url: "https://github.com/Vincentqyw/cv-arxiv-daily"
 license: null
 venue: null
 arxiv_id: "2612.22227"
-arxiv_version: 1
+arxiv_version: 2
 aliases: ["arxiv:2612.22227"]
 related_ids: []
 sources: ["arxiv_api@2026-12-18"]
 first_seen: "2026-12-18T11:34:01Z"
-last_seen: "2026-12-18T11:34:01Z"
+last_seen: "2026-12-27T05:39:52Z"
 generated_by: "3d前沿管家 (antigravity)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261218-0043` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2612.22227
-- **Code**: `none`
+- **Code**: https://github.com/Vincentqyw/cv-arxiv-daily (`none`, license: `unknown`)
 
 ## One-Liner
 
@@ -47,3 +47,7 @@ GeoPilot 在每次迭代中利用当前估计位姿将局部点图变换到公�
 
 - **Read Depth**: `abstract`
 - 摘要：将公共坐标系 3D 点编码为交叉注意力旋转位置编码反馈给冻结 Pi3/VGGT，实现免训练迭代位姿精修。
+
+## Updates
+
+- **2026-12-27 [arxiv_revision]**: arXiv v2（2026-12-23）重传，摘要与 v1 一致、文件大小未变，未见方法/实验实质变更；维持 watchlist 3.5。 ([link](https://arxiv.org/abs/2612.22227v2))

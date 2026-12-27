@@ -15,12 +15,12 @@ code_url: null
 license: null
 venue: null
 arxiv_id: "2612.21437"
-arxiv_version: 1
+arxiv_version: 2
 aliases: ["arxiv:2612.21437"]
 related_ids: []
 sources: ["arxiv_api@2026-12-18"]
 first_seen: "2026-12-18T11:34:01Z"
-last_seen: "2026-12-18T11:34:01Z"
+last_seen: "2026-12-27T05:39:52Z"
 generated_by: "3d前沿管家 (antigravity)"
 human_reviewed: false
 ---
@@ -48,3 +48,7 @@ Fast4DGS 发现每个动态高斯的局部 Hessian 呈现明显块结构，因�
 
 - **Read Depth**: `abstract`
 - 摘要：分块并行局部牛顿优化 + 时空选定 tile 监督 + 贡献感知剪枝，实现 5x 4DGS 优化提速。
+
+## Updates
+
+- **2026-12-27 [arxiv_revision]**: arXiv v2（2026-12-22）文件由 1.56 MB 增至 13.95 MB，摘要未变，推测补充了实验或附录；建议后续核查新增结果，维持 watchlist 3.7。 ([link](https://arxiv.org/abs/2612.21437v2))

@@ -1,7 +1,11 @@
 # Index by Topic
 
-## `calibration` (35)
+## `calibration` (39)
 
+- **2026-12-27** `[watchlist]` [Skeegan123/bloodspatial: Local 3D reconstruction and Gaussian splatting in Blood, with native dual-fisheye support, visual SLAM and a macOS viewer.](../items/2026/12/27/r-20261227-0005--skeegan123-bloodspatial-local-3d-reconstruction-and-gaussian.md)
+- **2026-12-27** `[must-read]` [Fabric-Project/Gossamer: State of the Art Gaussian Splat training for Apple Silicon](../items/2026/12/27/r-20261227-0004--fabric-project-gossamer-state-of-the-art-gaussian-splat-trai.md)
+- **2026-12-27** `[must-read]` [colmap/colmap PR #5410: Add camera parameter bounds to bundle adjustment](../items/2026/12/27/r-20261227-0002--colmap-colmap-pr-5410-add-camera-parameter-bounds-to-bundle.md)
+- **2026-12-27** `[must-read]` [colmap/colmap PR #5411: Add soft Gaussian prior on camera extra parameters to bundle adjustment](../items/2026/12/27/r-20261227-0001--colmap-colmap-pr-5411-add-soft-gaussian-prior-on-camera-extr.md)
 - **2026-12-26** `[watchlist]` [Arekejoker/gaussian-turntable: 用一张全身定妆图制作可交互的 3D 高斯肖像。包含 MiniMax H3 环拍、相机标定、gsplat 训练、离线查看器和完整复现文档。](../items/2026/12/26/r-20261226-0006--arekejoker-gaussian-turntable-3d-minimax-h3-gsplat.md)
 - **2026-12-25** `[watchlist]` [Kosmo-GFM: A Production-Ready Geometry Foundation Model](../items/2026/12/25/r-20261225-0039--kosmo-gfm-a-production-ready-geometry-foundation-model.md)
 - **2026-12-25** `[must-read]` [xth430/zipp: ZIPP: Fast and Pixel-Precise Refinement of 3D Reconstructions](../items/2026/12/25/r-20261225-0036--xth430-zipp-zipp-fast-and-pixel-precise-refinement-of-3d-rec.md)
@@ -38,8 +42,9 @@
 - **2026-12-18** `[watchlist]` [AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0025--autocolmap-an-agentic-harness-for-tuning-sfm-in-3d-gaussian.md)
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 
-## `sfm-pose-free` (31)
+## `sfm-pose-free` (32)
 
+- **2026-12-27** `[must-read]` [Fabric-Project/Gossamer: State of the Art Gaussian Splat training for Apple Silicon](../items/2026/12/27/r-20261227-0004--fabric-project-gossamer-state-of-the-art-gaussian-splat-trai.md)
 - **2026-12-25** `[watchlist]` [VCSplat: Learning Geometry through View-Consistent Color Estimation for Feed-Forward 3D Gaussian Splatting](../items/2026/12/25/r-20261225-0040--vcsplat-learning-geometry-through-view-consistent-color-esti.md)
 - **2026-12-25** `[watchlist]` [Kosmo-GFM: A Production-Ready Geometry Foundation Model](../items/2026/12/25/r-20261225-0039--kosmo-gfm-a-production-ready-geometry-foundation-model.md)
 - **2026-12-25** `[watchlist]` [LichtFeld Studio 0.5.5: GPU SLAM from Raw Video without COLMAP, LiDAR Capture and 4DGS Training](../items/2026/12/25/r-20261225-0037--lichtfeld-studio-0-5-5-gpu-slam-from-raw-video-without-colma.md)
@@ -72,8 +77,12 @@
 - **2026-12-18** `[watchlist]` [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](../items/2026/12/18/r-20261218-0014--flowsplat-global-gaussian-allocation-for-sparse-view-reconst.md)
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 
-## `reconstruction` (59)
+## `reconstruction` (63)
 
+- **2026-12-27** `[watchlist]` [Skeegan123/bloodspatial: Local 3D reconstruction and Gaussian splatting in Blood, with native dual-fisheye support, visual SLAM and a macOS viewer.](../items/2026/12/27/r-20261227-0005--skeegan123-bloodspatial-local-3d-reconstruction-and-gaussian.md)
+- **2026-12-27** `[must-read]` [Fabric-Project/Gossamer: State of the Art Gaussian Splat training for Apple Silicon](../items/2026/12/27/r-20261227-0004--fabric-project-gossamer-state-of-the-art-gaussian-splat-trai.md)
+- **2026-12-27** `[must-read]` [colmap/colmap PR #5410: Add camera parameter bounds to bundle adjustment](../items/2026/12/27/r-20261227-0002--colmap-colmap-pr-5410-add-camera-parameter-bounds-to-bundle.md)
+- **2026-12-27** `[must-read]` [colmap/colmap PR #5411: Add soft Gaussian prior on camera extra parameters to bundle adjustment](../items/2026/12/27/r-20261227-0001--colmap-colmap-pr-5411-add-soft-gaussian-prior-on-camera-extr.md)
 - **2026-12-26** `[watchlist]` [Arekejoker/gaussian-turntable: 用一张全身定妆图制作可交互的 3D 高斯肖像。包含 MiniMax H3 环拍、相机标定、gsplat 训练、离线查看器和完整复现文档。](../items/2026/12/26/r-20261226-0006--arekejoker-gaussian-turntable-3d-minimax-h3-gsplat.md)
 - **2026-12-25** `[watchlist]` [GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving](../items/2026/12/25/r-20261225-0041--goforward-geometry-and-observation-grounded-feed-forward-4d.md)
 - **2026-12-25** `[watchlist]` [VCSplat: Learning Geometry through View-Consistent Color Estimation for Feed-Forward 3D Gaussian Splatting](../items/2026/12/25/r-20261225-0040--vcsplat-learning-geometry-through-view-consistent-color-esti.md)
@@ -222,8 +231,9 @@
 - **2026-12-18** `[must-read]` [DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting](../items/2026/12/18/r-20261218-0041--damn-gs-decoupled-appearance-and-motion-for-non-rigid-gaussi.md)
 - **2026-12-18** `[must-read]` [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0017--gs-learned-directional-culling-for-3d-gaussian-splatting.md)
 
-## `web-xr-webgpu` (44)
+## `web-xr-webgpu` (45)
 
+- **2026-12-27** `[watchlist]` [neokrasav4ik/tab2vr: Play three.js and WebGPU browser games in PCVR. A Chrome and Edge extension that adds VR to sites that don't have it.](../items/2026/12/27/r-20261227-0006--neokrasav4ik-tab2vr-play-three-js-and-webgpu-browser-games-i.md)
 - **2026-12-26** `[must-read]` [sparkjsdev/spark v2.5.0: v2.5.0](../items/2026/12/26/r-20261226-0001--sparkjsdev-spark-v2-5-0-v2-5-0.md)
 - **2026-12-25** `[watchlist]` [three.js r188 Adds Antialiased Mode for Gaussian Splats and Chunked SPZ v4 Decoding](../items/2026/12/25/r-20261225-0038--three-js-r188-adds-antialiased-mode-for-gaussian-splats-and.md)
 - **2026-12-25** `[watchlist]` [playcanvas/engine PR #10485: Add typed parameters to Material#setParameter](../items/2026/12/25/r-20261225-0032--playcanvas-engine-pr-10485-add-typed-parameters-to-material.md)
@@ -348,8 +358,9 @@
 - **2026-12-18** `[must-read]` [DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting](../items/2026/12/18/r-20261218-0041--damn-gs-decoupled-appearance-and-motion-for-non-rigid-gaussi.md)
 - **2026-12-18** `[watchlist]` [PuzzleGS: Learning Editable Texture Atlases from Object-Centric 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0021--puzzlegs-learning-editable-texture-atlases-from-object-centr.md)
 
-## `relighting-appearance` (19)
+## `relighting-appearance` (20)
 
+- **2026-12-27** `[must-read]` [Fabric-Project/Gossamer: State of the Art Gaussian Splat training for Apple Silicon](../items/2026/12/27/r-20261227-0004--fabric-project-gossamer-state-of-the-art-gaussian-splat-trai.md)
 - **2026-12-25** `[watchlist]` [From Restoration to Reconstruction: Rethinking 3D Gaussian Splatting for Underwater Scenes](../items/2026/12/25/r-20261225-0018--from-restoration-to-reconstruction-rethinking-3d-gaussian-sp.md)
 - **2026-12-24** `[watchlist]` [playcanvas/engine PR #10466: Store environment filtering samples in a float texture](../items/2026/12/24/r-20261224-0014--playcanvas-engine-pr-10466-store-environment-filtering-sampl.md)
 - **2026-12-24** `[watchlist]` [playcanvas/engine PR #10469: Allow area lights on all devices](../items/2026/12/24/r-20261224-0013--playcanvas-engine-pr-10469-allow-area-lights-on-all-devices.md)
@@ -389,8 +400,11 @@
 - **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-18** `[watchlist]` [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](../items/2026/12/18/r-20261218-0005--detailtune4d-a-plug-in-for-refining-local-detail-in-dynamic.md)
 
-## `ecosystem-tooling` (74)
+## `ecosystem-tooling` (77)
 
+- **2026-12-27** `[watchlist]` [neokrasav4ik/tab2vr: Play three.js and WebGPU browser games in PCVR. A Chrome and Edge extension that adds VR to sites that don't have it.](../items/2026/12/27/r-20261227-0006--neokrasav4ik-tab2vr-play-three-js-and-webgpu-browser-games-i.md)
+- **2026-12-27** `[watchlist]` [Skeegan123/bloodspatial: Local 3D reconstruction and Gaussian splatting in Blood, with native dual-fisheye support, visual SLAM and a macOS viewer.](../items/2026/12/27/r-20261227-0005--skeegan123-bloodspatial-local-3d-reconstruction-and-gaussian.md)
+- **2026-12-27** `[must-read]` [Fabric-Project/Gossamer: State of the Art Gaussian Splat training for Apple Silicon](../items/2026/12/27/r-20261227-0004--fabric-project-gossamer-state-of-the-art-gaussian-splat-trai.md)
 - **2026-12-26** `[watchlist]` [Arekejoker/gaussian-turntable: 用一张全身定妆图制作可交互的 3D 高斯肖像。包含 MiniMax H3 环拍、相机标定、gsplat 训练、离线查看器和完整复现文档。](../items/2026/12/26/r-20261226-0006--arekejoker-gaussian-turntable-3d-minimax-h3-gsplat.md)
 - **2026-12-26** `[must-read]` [sparkjsdev/spark v2.5.0: v2.5.0](../items/2026/12/26/r-20261226-0001--sparkjsdev-spark-v2-5-0-v2-5-0.md)
 - **2026-12-25** `[watchlist]` [three.js r188 Adds Antialiased Mode for Gaussian Splats and Chunked SPZ v4 Decoding](../items/2026/12/25/r-20261225-0038--three-js-r188-adds-antialiased-mode-for-gaussian-splats-and.md)

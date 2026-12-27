@@ -11,16 +11,16 @@ target_projects: ["4dgs-spatial-platform"]
 tags: ["4dgs-dynamic", "compression-formats"]
 url: "https://arxiv.org/abs/2612.23390"
 code_status: "none"
-code_url: null
+code_url: "https://github.com/Vincentqyw/cv-arxiv-daily"
 license: null
-venue: "IEEE MIPR 2026"
+venue: "2026 IEEE 9th International Conference on Multimedia Information Processing and Retrieval (MIPR), 2026"
 arxiv_id: "2612.23390"
 arxiv_version: 1
 aliases: ["arxiv:2612.23390", "doi:10.1109/mipr70517.2026.00051"]
 related_ids: []
 sources: ["arxiv_api@2026-12-18"]
 first_seen: "2026-12-18T11:34:01Z"
-last_seen: "2026-12-18T11:34:01Z"
+last_seen: "2026-12-27T05:39:52Z"
 generated_by: "3d前沿管家 (antigravity)"
 human_reviewed: false
 ---
@@ -29,8 +29,8 @@ human_reviewed: false
 
 - **ID**: `r-20261218-0036` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2612.23390
-- **Code**: `none`
-- **Venue**: IEEE MIPR 2026
+- **Code**: https://github.com/Vincentqyw/cv-arxiv-daily (`none`, license: `unknown`)
+- **Venue**: 2026 IEEE 9th International Conference on Multimedia Information Processing and Retrieval (MIPR), 2026
 
 ## One-Liner
 
@@ -48,3 +48,7 @@ IEEE MIPR 2026 论文，在 TVGS 基础上加入动态锚点跟踪预测与 YUV 
 
 - **Read Depth**: `abstract`
 - 摘要：锚点移动+时序位置预测+YUV pixel-shuffle 打包，相对原始 TVGS 获得显著 BD-rate 节省。
+
+## Updates
+
+- **2026-12-27 [venue_accepted]**: arXiv journal_ref 确认 MIPR 2026 收录；方法与实验无变化，维持 watchlist 3.4。 ([link](https://arxiv.org/abs/2612.23390))

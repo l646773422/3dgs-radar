@@ -2,6 +2,9 @@
 
 | Date | Title | Projects | Code | Depth | Score |
 |---|---|---|---|---|---|
+| 2026-12-27 | [colmap/colmap PR #5411: Add soft Gaussian prior on camera extra parameters to bundle adjustment](../items/2026/12/27/r-20261227-0001--colmap-colmap-pr-5411-add-soft-gaussian-prior-on-camera-extr.md) | `3d-pipeline` | `not_applicable` | `deep` | 4.4 |
+| 2026-12-27 | [colmap/colmap PR #5410: Add camera parameter bounds to bundle adjustment](../items/2026/12/27/r-20261227-0002--colmap-colmap-pr-5410-add-camera-parameter-bounds-to-bundle.md) | `3d-pipeline` | `not_applicable` | `deep` | 4.2 |
+| 2026-12-27 | [Fabric-Project/Gossamer: State of the Art Gaussian Splat training for Apple Silicon](../items/2026/12/27/r-20261227-0004--fabric-project-gossamer-state-of-the-art-gaussian-splat-trai.md) | `3d-pipeline` | `released` | `deep` | 4.1 |
 | 2026-12-26 | [sparkjsdev/spark v2.5.0: v2.5.0](../items/2026/12/26/r-20261226-0001--sparkjsdev-spark-v2-5-0-v2-5-0.md) | `4dgs-spatial-platform` | `released` | `deep` | 4.7 |
 | 2026-12-25 | [Memor: Scaling Flexible Memory Decoding for Spatial Intelligence](../items/2026/12/25/r-20261225-0027--memor-scaling-flexible-memory-decoding-for-spatial-intellige.md) | `3d-pipeline` | `released` | `deep` | 4.6 |
 | 2026-12-25 | [Compact and Unified Feed-Forward 4D Gaussian Splatting](../items/2026/12/25/r-20261225-0004--compact-and-unified-feed-forward-4d-gaussian-splatting.md) | `4dgs-spatial-platform, 3d-pipeline` | `none` | `deep` | 4.5 |
