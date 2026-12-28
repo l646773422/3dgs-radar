@@ -18,9 +18,9 @@ arxiv_id: "2612.39578"
 arxiv_version: null
 aliases: ["arxiv:2612.39578", "url:https://huggingface.co/papers/2612.39578"]
 related_ids: []
-sources: ["huggingface_daily@2026-12-25", "huggingface_daily@2026-12-26", "huggingface_daily@2026-12-27"]
+sources: ["huggingface_daily@2026-12-25", "huggingface_daily@2026-12-26", "huggingface_daily@2026-12-27", "huggingface_daily@2026-12-28"]
 first_seen: "2026-12-25T05:49:46Z"
-last_seen: "2026-12-27T05:39:52Z"
+last_seen: "2026-12-28T05:37:17Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---

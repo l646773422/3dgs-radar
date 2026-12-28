@@ -97,6 +97,7 @@
 
 ## 4DGS-Spatial-Platform (`4dgs-spatial-platform`)
 
+- **2026-12-28** `[watchlist]` [SceneView 4.84.0 Adds .splat Gaussian Splat Loading to Android and Web SDK](../items/2026/12/28/r-20261228-0001--sceneview-4-84-0-adds-splat-gaussian-splat-loading-to-androi.md)
 - **2026-12-27** `[watchlist]` [neokrasav4ik/tab2vr: Play three.js and WebGPU browser games in PCVR. A Chrome and Edge extension that adds VR to sites that don't have it.](../items/2026/12/27/r-20261227-0006--neokrasav4ik-tab2vr-play-three-js-and-webgpu-browser-games-i.md)
 - **2026-12-26** `[must-read]` [sparkjsdev/spark v2.5.0: v2.5.0](../items/2026/12/26/r-20261226-0001--sparkjsdev-spark-v2-5-0-v2-5-0.md)
 - **2026-12-25** `[must-read]` [Compact and Unified Feed-Forward 4D Gaussian Splatting](../items/2026/12/25/r-20261225-0004--compact-and-unified-feed-forward-4d-gaussian-splatting.md)

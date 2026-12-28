@@ -20,7 +20,7 @@ aliases: ["arxiv:2612.27945", "github_repo_id:1257919253"]
 related_ids: []
 sources: ["arxiv_rss@2026-12-18", "arxiv_rss@2026-12-19"]
 first_seen: "2026-12-18T11:34:01Z"
-last_seen: "2026-12-22T05:51:24Z"
+last_seen: "2026-12-28T05:37:17Z"
 generated_by: "3d前沿管家 (antigravity)"
 human_reviewed: false
 ---
@@ -51,3 +51,4 @@ human_reviewed: false
 ## Updates
 
 - **2026-12-22 [code_released]**: 检测到代码链接 cakerdsp/geometry-vision-daily，但该仓库为每日论文汇总仓库（README 显示滚动 7 天 82 篇论文与趋势分析），并非 DetailTune4D 官方实现；仅标记 placeholder 并继续观察官方代码。 ([link](https://github.com/cakerdsp/geometry-vision-daily))
+- **2026-12-28 [code_released]**: 代码检测命中仓库 cakerdsp/geometry-vision-daily（本次系 Prog4DGS r-20261223-0022 里程碑触发）：该仓库为每日自动生成的几何视觉论文聚合仓库（MIT，README 未提及 Prog4DGS 或 DetailTune4D），非官方代码；其 github_repo_id 别名已归属本条，故本次里程碑记录于此，不视为代码发布，本条维持 placeholder/watchlist，r-20261223-0022 保持 must-read 4.1。 ([link](https://github.com/cakerdsp/geometry-vision-daily))

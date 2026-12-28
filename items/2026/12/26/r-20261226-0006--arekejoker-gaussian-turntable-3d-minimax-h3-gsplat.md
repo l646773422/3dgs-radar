@@ -18,9 +18,9 @@ arxiv_id: null
 arxiv_version: null
 aliases: ["github_repo_id:1510320907", "url:https://github.com/Arekejoker/gaussian-turntable"]
 related_ids: []
-sources: ["github_radar@2026-12-26", "github_radar@2026-12-27"]
+sources: ["github_radar@2026-12-26", "github_radar@2026-12-27", "github_radar@2026-12-28"]
 first_seen: "2026-12-26T05:38:01Z"
-last_seen: "2026-12-27T05:39:52Z"
+last_seen: "2026-12-28T05:37:17Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---

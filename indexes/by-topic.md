@@ -231,8 +231,9 @@
 - **2026-12-18** `[must-read]` [DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting](../items/2026/12/18/r-20261218-0041--damn-gs-decoupled-appearance-and-motion-for-non-rigid-gaussi.md)
 - **2026-12-18** `[must-read]` [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0017--gs-learned-directional-culling-for-3d-gaussian-splatting.md)
 
-## `web-xr-webgpu` (45)
+## `web-xr-webgpu` (46)
 
+- **2026-12-28** `[watchlist]` [SceneView 4.84.0 Adds .splat Gaussian Splat Loading to Android and Web SDK](../items/2026/12/28/r-20261228-0001--sceneview-4-84-0-adds-splat-gaussian-splat-loading-to-androi.md)
 - **2026-12-27** `[watchlist]` [neokrasav4ik/tab2vr: Play three.js and WebGPU browser games in PCVR. A Chrome and Edge extension that adds VR to sites that don't have it.](../items/2026/12/27/r-20261227-0006--neokrasav4ik-tab2vr-play-three-js-and-webgpu-browser-games-i.md)
 - **2026-12-26** `[must-read]` [sparkjsdev/spark v2.5.0: v2.5.0](../items/2026/12/26/r-20261226-0001--sparkjsdev-spark-v2-5-0-v2-5-0.md)
 - **2026-12-25** `[watchlist]` [three.js r188 Adds Antialiased Mode for Gaussian Splats and Chunked SPZ v4 Decoding](../items/2026/12/25/r-20261225-0038--three-js-r188-adds-antialiased-mode-for-gaussian-splats-and.md)
@@ -400,8 +401,9 @@
 - **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-18** `[watchlist]` [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](../items/2026/12/18/r-20261218-0005--detailtune4d-a-plug-in-for-refining-local-detail-in-dynamic.md)
 
-## `ecosystem-tooling` (77)
+## `ecosystem-tooling` (78)
 
+- **2026-12-28** `[watchlist]` [SceneView 4.84.0 Adds .splat Gaussian Splat Loading to Android and Web SDK](../items/2026/12/28/r-20261228-0001--sceneview-4-84-0-adds-splat-gaussian-splat-loading-to-androi.md)
 - **2026-12-27** `[watchlist]` [neokrasav4ik/tab2vr: Play three.js and WebGPU browser games in PCVR. A Chrome and Edge extension that adds VR to sites that don't have it.](../items/2026/12/27/r-20261227-0006--neokrasav4ik-tab2vr-play-three-js-and-webgpu-browser-games-i.md)
 - **2026-12-27** `[watchlist]` [Skeegan123/bloodspatial: Local 3D reconstruction and Gaussian splatting in Blood, with native dual-fisheye support, visual SLAM and a macOS viewer.](../items/2026/12/27/r-20261227-0005--skeegan123-bloodspatial-local-3d-reconstruction-and-gaussian.md)
 - **2026-12-27** `[must-read]` [Fabric-Project/Gossamer: State of the Art Gaussian Splat training for Apple Silicon](../items/2026/12/27/r-20261227-0004--fabric-project-gossamer-state-of-the-art-gaussian-splat-trai.md)
