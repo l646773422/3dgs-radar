@@ -2,6 +2,11 @@
 
 ## 3d-pipeline (`3d-pipeline`)
 
+- **2026-12-29** `[must-read]` [harryzhangzhx/FlashSfM: Structure from motion in CUDA: photos to camera poses in a fraction of a second, and to trained 3D Gaussians in about one second](../items/2026/12/29/r-20261229-0006--harryzhangzhx-flashsfm-structure-from-motion-in-cuda-photos.md)
+- **2026-12-29** `[watchlist]` [TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](../items/2026/12/29/r-20261229-0001--terraweld-persistent-3d-worlds-from-imperfect-generated-view.md)
+- **2026-12-29** `[watchlist]` [colmap/colmap PR #5426: Add TUM Dynamic dataset to reconstruction benchmark](../items/2026/12/29/r-20261229-0005--colmap-colmap-pr-5426-add-tum-dynamic-dataset-to-reconstruct.md)
+- **2026-12-29** `[watchlist]` [colmap/colmap PR #5427: Add Bonn Dynamic dataset to reconstruction benchmark](../items/2026/12/29/r-20261229-0004--colmap-colmap-pr-5427-add-bonn-dynamic-dataset-to-reconstruc.md)
+- **2026-12-29** `[watchlist]` [colmap/colmap PR #5430: MVS: Initialize GpuMat pitch before allocation (fix)](../items/2026/12/29/r-20261229-0003--colmap-colmap-pr-5430-mvs-initialize-gpumat-pitch-before-all.md)
 - **2026-12-27** `[must-read]` [colmap/colmap PR #5411: Add soft Gaussian prior on camera extra parameters to bundle adjustment](../items/2026/12/27/r-20261227-0001--colmap-colmap-pr-5411-add-soft-gaussian-prior-on-camera-extr.md)
 - **2026-12-27** `[must-read]` [colmap/colmap PR #5410: Add camera parameter bounds to bundle adjustment](../items/2026/12/27/r-20261227-0002--colmap-colmap-pr-5410-add-camera-parameter-bounds-to-bundle.md)
 - **2026-12-27** `[must-read]` [Fabric-Project/Gossamer: State of the Art Gaussian Splat training for Apple Silicon](../items/2026/12/27/r-20261227-0004--fabric-project-gossamer-state-of-the-art-gaussian-splat-trai.md)
@@ -97,6 +102,9 @@
 
 ## 4DGS-Spatial-Platform (`4dgs-spatial-platform`)
 
+- **2026-12-29** `[watchlist]` [QuickZeck 1.3.5 adds 4D Gaussian splat playback and point cloud viewing](../items/2026/12/29/r-20261229-0008--quickzeck-1-3-5-adds-4d-gaussian-splat-playback-and-point-cl.md)
+- **2026-12-29** `[watchlist]` [Sony XYN adds browser Lab apps Spatial Scan Editor and Spatial Virtual Videographer for Gaussian splats](../items/2026/12/29/r-20261229-0007--sony-xyn-adds-browser-lab-apps-spatial-scan-editor-and-spati.md)
+- **2026-12-29** `[watchlist]` [mrdoob/three.js PR #36162: Instanced/BatchedMesh: Fix texture clone.](../items/2026/12/29/r-20261229-0002--mrdoob-three-js-pr-36162-instanced-batchedmesh-fix-texture-c.md)
 - **2026-12-28** `[watchlist]` [SceneView 4.84.0 Adds .splat Gaussian Splat Loading to Android and Web SDK](../items/2026/12/28/r-20261228-0001--sceneview-4-84-0-adds-splat-gaussian-splat-loading-to-androi.md)
 - **2026-12-27** `[watchlist]` [neokrasav4ik/tab2vr: Play three.js and WebGPU browser games in PCVR. A Chrome and Edge extension that adds VR to sites that don't have it.](../items/2026/12/27/r-20261227-0006--neokrasav4ik-tab2vr-play-three-js-and-webgpu-browser-games-i.md)
 - **2026-12-26** `[must-read]` [sparkjsdev/spark v2.5.0: v2.5.0](../items/2026/12/26/r-20261226-0001--sparkjsdev-spark-v2-5-0-v2-5-0.md)

@@ -42,8 +42,9 @@
 - **2026-12-18** `[watchlist]` [AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0025--autocolmap-an-agentic-harness-for-tuning-sfm-in-3d-gaussian.md)
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 
-## `sfm-pose-free` (32)
+## `sfm-pose-free` (33)
 
+- **2026-12-29** `[must-read]` [harryzhangzhx/FlashSfM: Structure from motion in CUDA: photos to camera poses in a fraction of a second, and to trained 3D Gaussians in about one second](../items/2026/12/29/r-20261229-0006--harryzhangzhx-flashsfm-structure-from-motion-in-cuda-photos.md)
 - **2026-12-27** `[must-read]` [Fabric-Project/Gossamer: State of the Art Gaussian Splat training for Apple Silicon](../items/2026/12/27/r-20261227-0004--fabric-project-gossamer-state-of-the-art-gaussian-splat-trai.md)
 - **2026-12-25** `[watchlist]` [VCSplat: Learning Geometry through View-Consistent Color Estimation for Feed-Forward 3D Gaussian Splatting](../items/2026/12/25/r-20261225-0040--vcsplat-learning-geometry-through-view-consistent-color-esti.md)
 - **2026-12-25** `[watchlist]` [Kosmo-GFM: A Production-Ready Geometry Foundation Model](../items/2026/12/25/r-20261225-0039--kosmo-gfm-a-production-ready-geometry-foundation-model.md)
@@ -77,8 +78,13 @@
 - **2026-12-18** `[watchlist]` [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](../items/2026/12/18/r-20261218-0014--flowsplat-global-gaussian-allocation-for-sparse-view-reconst.md)
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 
-## `reconstruction` (63)
+## `reconstruction` (68)
 
+- **2026-12-29** `[must-read]` [harryzhangzhx/FlashSfM: Structure from motion in CUDA: photos to camera poses in a fraction of a second, and to trained 3D Gaussians in about one second](../items/2026/12/29/r-20261229-0006--harryzhangzhx-flashsfm-structure-from-motion-in-cuda-photos.md)
+- **2026-12-29** `[watchlist]` [colmap/colmap PR #5426: Add TUM Dynamic dataset to reconstruction benchmark](../items/2026/12/29/r-20261229-0005--colmap-colmap-pr-5426-add-tum-dynamic-dataset-to-reconstruct.md)
+- **2026-12-29** `[watchlist]` [colmap/colmap PR #5427: Add Bonn Dynamic dataset to reconstruction benchmark](../items/2026/12/29/r-20261229-0004--colmap-colmap-pr-5427-add-bonn-dynamic-dataset-to-reconstruc.md)
+- **2026-12-29** `[watchlist]` [colmap/colmap PR #5430: MVS: Initialize GpuMat pitch before allocation (fix)](../items/2026/12/29/r-20261229-0003--colmap-colmap-pr-5430-mvs-initialize-gpumat-pitch-before-all.md)
+- **2026-12-29** `[watchlist]` [TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](../items/2026/12/29/r-20261229-0001--terraweld-persistent-3d-worlds-from-imperfect-generated-view.md)
 - **2026-12-27** `[watchlist]` [Skeegan123/bloodspatial: Local 3D reconstruction and Gaussian splatting in Blood, with native dual-fisheye support, visual SLAM and a macOS viewer.](../items/2026/12/27/r-20261227-0005--skeegan123-bloodspatial-local-3d-reconstruction-and-gaussian.md)
 - **2026-12-27** `[must-read]` [Fabric-Project/Gossamer: State of the Art Gaussian Splat training for Apple Silicon](../items/2026/12/27/r-20261227-0004--fabric-project-gossamer-state-of-the-art-gaussian-splat-trai.md)
 - **2026-12-27** `[must-read]` [colmap/colmap PR #5410: Add camera parameter bounds to bundle adjustment](../items/2026/12/27/r-20261227-0002--colmap-colmap-pr-5410-add-camera-parameter-bounds-to-bundle.md)
@@ -143,8 +149,9 @@
 - **2026-12-18** `[watchlist]` [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](../items/2026/12/18/r-20261218-0014--flowsplat-global-gaussian-allocation-for-sparse-view-reconst.md)
 - **2026-12-18** `[watchlist]` [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](../items/2026/12/18/r-20261218-0005--detailtune4d-a-plug-in-for-refining-local-detail-in-dynamic.md)
 
-## `4dgs-dynamic` (29)
+## `4dgs-dynamic` (30)
 
+- **2026-12-29** `[watchlist]` [QuickZeck 1.3.5 adds 4D Gaussian splat playback and point cloud viewing](../items/2026/12/29/r-20261229-0008--quickzeck-1-3-5-adds-4d-gaussian-splat-playback-and-point-cl.md)
 - **2026-12-25** `[watchlist]` [GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving](../items/2026/12/25/r-20261225-0041--goforward-geometry-and-observation-grounded-feed-forward-4d.md)
 - **2026-12-25** `[watchlist]` [LichtFeld Studio 0.5.5: GPU SLAM from Raw Video without COLMAP, LiDAR Capture and 4DGS Training](../items/2026/12/25/r-20261225-0037--lichtfeld-studio-0-5-5-gpu-slam-from-raw-video-without-colma.md)
 - **2026-12-25** `[must-read]` [Memor: Scaling Flexible Memory Decoding for Spatial Intelligence](../items/2026/12/25/r-20261225-0027--memor-scaling-flexible-memory-decoding-for-spatial-intellige.md)
@@ -175,8 +182,9 @@
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 - **2026-12-18** `[watchlist]` [Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression](../items/2026/12/18/r-20261218-0002--coordinate-reshaped-triplane-video-representation-for-dynami.md)
 
-## `rendering-optimization` (53)
+## `rendering-optimization` (54)
 
+- **2026-12-29** `[watchlist]` [TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](../items/2026/12/29/r-20261229-0001--terraweld-persistent-3d-worlds-from-imperfect-generated-view.md)
 - **2026-12-26** `[must-read]` [sparkjsdev/spark v2.5.0: v2.5.0](../items/2026/12/26/r-20261226-0001--sparkjsdev-spark-v2-5-0-v2-5-0.md)
 - **2026-12-25** `[watchlist]` [three.js r188 Adds Antialiased Mode for Gaussian Splats and Chunked SPZ v4 Decoding](../items/2026/12/25/r-20261225-0038--three-js-r188-adds-antialiased-mode-for-gaussian-splats-and.md)
 - **2026-12-25** `[watchlist]` [justianbuilds/OpenPersonGS: Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for a single GPU (RTX 3090/4090/5090). Turn 1 image into a 1.63M-splat 60fps 3D human — includes Codex/Claude skill, QA sweep & offline WebGL viewer.](../items/2026/12/25/r-20261225-0035--justianbuilds-openpersongs-open-source-single-photo-to-3d-ga.md)
@@ -231,8 +239,11 @@
 - **2026-12-18** `[must-read]` [DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting](../items/2026/12/18/r-20261218-0041--damn-gs-decoupled-appearance-and-motion-for-non-rigid-gaussi.md)
 - **2026-12-18** `[must-read]` [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0017--gs-learned-directional-culling-for-3d-gaussian-splatting.md)
 
-## `web-xr-webgpu` (46)
+## `web-xr-webgpu` (49)
 
+- **2026-12-29** `[watchlist]` [QuickZeck 1.3.5 adds 4D Gaussian splat playback and point cloud viewing](../items/2026/12/29/r-20261229-0008--quickzeck-1-3-5-adds-4d-gaussian-splat-playback-and-point-cl.md)
+- **2026-12-29** `[watchlist]` [Sony XYN adds browser Lab apps Spatial Scan Editor and Spatial Virtual Videographer for Gaussian splats](../items/2026/12/29/r-20261229-0007--sony-xyn-adds-browser-lab-apps-spatial-scan-editor-and-spati.md)
+- **2026-12-29** `[watchlist]` [mrdoob/three.js PR #36162: Instanced/BatchedMesh: Fix texture clone.](../items/2026/12/29/r-20261229-0002--mrdoob-three-js-pr-36162-instanced-batchedmesh-fix-texture-c.md)
 - **2026-12-28** `[watchlist]` [SceneView 4.84.0 Adds .splat Gaussian Splat Loading to Android and Web SDK](../items/2026/12/28/r-20261228-0001--sceneview-4-84-0-adds-splat-gaussian-splat-loading-to-androi.md)
 - **2026-12-27** `[watchlist]` [neokrasav4ik/tab2vr: Play three.js and WebGPU browser games in PCVR. A Chrome and Edge extension that adds VR to sites that don't have it.](../items/2026/12/27/r-20261227-0006--neokrasav4ik-tab2vr-play-three-js-and-webgpu-browser-games-i.md)
 - **2026-12-26** `[must-read]` [sparkjsdev/spark v2.5.0: v2.5.0](../items/2026/12/26/r-20261226-0001--sparkjsdev-spark-v2-5-0-v2-5-0.md)
@@ -345,8 +356,9 @@
 - **2026-12-18** `[watchlist]` [PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields](../items/2026/12/18/r-20261218-0028--pnfsurf-gaussian-surface-reconstruction-guided-by-projective.md)
 - **2026-12-18** `[watchlist]` [RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](../items/2026/12/18/r-20261218-0019--rasplat-reliability-aware-gaussian-splatting-for-generalizab.md)
 
-## `segmentation-editing` (11)
+## `segmentation-editing` (12)
 
+- **2026-12-29** `[watchlist]` [Sony XYN adds browser Lab apps Spatial Scan Editor and Spatial Virtual Videographer for Gaussian splats](../items/2026/12/29/r-20261229-0007--sony-xyn-adds-browser-lab-apps-spatial-scan-editor-and-spati.md)
 - **2026-12-25** `[watchlist]` [The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian](../items/2026/12/25/r-20261225-0026--the-geometry-of-identity-geometry-anchored-instance-segmenta.md)
 - **2026-12-25** `[watchlist]` [Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation](../items/2026/12/25/r-20261225-0011--group-splat-ray-consistently-quantized-gaussian-features-for.md)
 - **2026-12-25** `[watchlist]` [Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery](../items/2026/12/25/r-20261225-0006--semantic-atdom-open-vocabulary-semantic-active-tdom-generati.md)
@@ -387,8 +399,10 @@
 - **2026-12-18** `[watchlist]` [bhqanhuit/unsplat: From a 3DGS capture to a scene you control: an AI agent rebuilds it in Blender with per-object physics for Isaac Sim.](../items/2026/12/18/r-20261218-0103--bhqanhuit-unsplat-from-a-3dgs-capture-to-a-scene-you-control.md)
 - **2026-12-18** `[watchlist]` [Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling](../items/2026/12/18/r-20261218-0010--multi-part-triplane-based-gaussian-splatting-for-efficient-a.md)
 
-## `benchmarks-datasets` (11)
+## `benchmarks-datasets` (13)
 
+- **2026-12-29** `[watchlist]` [colmap/colmap PR #5426: Add TUM Dynamic dataset to reconstruction benchmark](../items/2026/12/29/r-20261229-0005--colmap-colmap-pr-5426-add-tum-dynamic-dataset-to-reconstruct.md)
+- **2026-12-29** `[watchlist]` [colmap/colmap PR #5427: Add Bonn Dynamic dataset to reconstruction benchmark](../items/2026/12/29/r-20261229-0004--colmap-colmap-pr-5427-add-bonn-dynamic-dataset-to-reconstruc.md)
 - **2026-12-25** `[watchlist]` [Kosmo-GFM: A Production-Ready Geometry Foundation Model](../items/2026/12/25/r-20261225-0039--kosmo-gfm-a-production-ready-geometry-foundation-model.md)
 - **2026-12-25** `[must-read]` [xth430/zipp: ZIPP: Fast and Pixel-Precise Refinement of 3D Reconstructions](../items/2026/12/25/r-20261225-0036--xth430-zipp-zipp-fast-and-pixel-precise-refinement-of-3d-rec.md)
 - **2026-12-25** `[must-read]` [Memor: Scaling Flexible Memory Decoding for Spatial Intelligence](../items/2026/12/25/r-20261225-0027--memor-scaling-flexible-memory-decoding-for-spatial-intellige.md)
@@ -401,8 +415,12 @@
 - **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-18** `[watchlist]` [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](../items/2026/12/18/r-20261218-0005--detailtune4d-a-plug-in-for-refining-local-detail-in-dynamic.md)
 
-## `ecosystem-tooling` (78)
+## `ecosystem-tooling` (82)
 
+- **2026-12-29** `[watchlist]` [QuickZeck 1.3.5 adds 4D Gaussian splat playback and point cloud viewing](../items/2026/12/29/r-20261229-0008--quickzeck-1-3-5-adds-4d-gaussian-splat-playback-and-point-cl.md)
+- **2026-12-29** `[watchlist]` [Sony XYN adds browser Lab apps Spatial Scan Editor and Spatial Virtual Videographer for Gaussian splats](../items/2026/12/29/r-20261229-0007--sony-xyn-adds-browser-lab-apps-spatial-scan-editor-and-spati.md)
+- **2026-12-29** `[watchlist]` [colmap/colmap PR #5430: MVS: Initialize GpuMat pitch before allocation (fix)](../items/2026/12/29/r-20261229-0003--colmap-colmap-pr-5430-mvs-initialize-gpumat-pitch-before-all.md)
+- **2026-12-29** `[watchlist]` [mrdoob/three.js PR #36162: Instanced/BatchedMesh: Fix texture clone.](../items/2026/12/29/r-20261229-0002--mrdoob-three-js-pr-36162-instanced-batchedmesh-fix-texture-c.md)
 - **2026-12-28** `[watchlist]` [SceneView 4.84.0 Adds .splat Gaussian Splat Loading to Android and Web SDK](../items/2026/12/28/r-20261228-0001--sceneview-4-84-0-adds-splat-gaussian-splat-loading-to-androi.md)
 - **2026-12-27** `[watchlist]` [neokrasav4ik/tab2vr: Play three.js and WebGPU browser games in PCVR. A Chrome and Edge extension that adds VR to sites that don't have it.](../items/2026/12/27/r-20261227-0006--neokrasav4ik-tab2vr-play-three-js-and-webgpu-browser-games-i.md)
 - **2026-12-27** `[watchlist]` [Skeegan123/bloodspatial: Local 3D reconstruction and Gaussian splatting in Blood, with native dual-fisheye support, visual SLAM and a macOS viewer.](../items/2026/12/27/r-20261227-0005--skeegan123-bloodspatial-local-3d-reconstruction-and-gaussian.md)

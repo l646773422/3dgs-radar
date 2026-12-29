@@ -18,9 +18,9 @@ arxiv_id: null
 arxiv_version: null
 aliases: ["github_repo_id:1508344251", "url:https://github.com/xth430/zipp"]
 related_ids: ["r-20261224-0006"]
-sources: ["github_radar@2026-12-25", "github_radar@2026-12-26", "github_radar@2026-12-27", "github_radar@2026-12-28"]
+sources: ["github_radar@2026-12-25", "github_radar@2026-12-26", "github_radar@2026-12-27", "github_radar@2026-12-28", "github_radar@2026-12-29"]
 first_seen: "2026-12-25T05:49:46Z"
-last_seen: "2026-12-28T05:37:17Z"
+last_seen: "2026-12-29T05:45:04Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
