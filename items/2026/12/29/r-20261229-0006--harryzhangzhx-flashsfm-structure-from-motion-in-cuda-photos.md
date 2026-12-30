@@ -18,9 +18,9 @@ arxiv_id: null
 arxiv_version: null
 aliases: ["github_repo_id:1512061345", "url:https://github.com/harryzhangzhx/FlashSfM"]
 related_ids: ["r-20261221-0009"]
-sources: ["github_radar@2026-12-29"]
+sources: ["github_radar@2026-12-29", "github_radar@2026-12-30"]
 first_seen: "2026-12-29T05:45:04Z"
-last_seen: "2026-12-29T05:45:04Z"
+last_seen: "2026-12-30T05:46:04Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---

@@ -10,17 +10,17 @@ relevance_score: 3.9
 target_projects: ["3d-pipeline"]
 tags: ["sfm-pose-free", "reconstruction", "calibration", "benchmarks-datasets"]
 url: "https://arxiv.org/abs/2511.10647"
-code_status: "none"
-code_url: null
-license: null
+code_status: "released"
+code_url: "https://github.com/ByteDance-Seed/Depth-Anything-3"
+license: "Apache-2.0"
 venue: null
 arxiv_id: "2511.10647"
-arxiv_version: 1
-aliases: ["arxiv:2511.10647"]
+arxiv_version: 2
+aliases: ["arxiv:2511.10647", "github_repo_id:1094841344"]
 related_ids: []
 sources: ["arxiv_rss@2026-12-25"]
 first_seen: "2026-12-25T05:49:46Z"
-last_seen: "2026-12-25T05:49:46Z"
+last_seen: "2026-12-30T05:46:04Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261225-0019` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2511.10647
-- **Code**: `none`
+- **Code**: https://github.com/ByteDance-Seed/Depth-Anything-3 (`released`, license: `Apache-2.0`)
 
 ## One-Liner
 
@@ -48,3 +48,8 @@ arXiv:2511.10647（cs.CV；本次 replace 公告）提出 Depth Anything 3（DA3
 - **Read Depth**: `abstract`
 - arXiv 摘要 (`2511.10647`): DA3 用单一普通 transformer 主干（如 vanilla DINO encoder）与 singular depth-ray 预测目标，从任意数量视图、有无位姿均可预测空间一致几何；teacher-student 训练，仅在公开学术数据集训练。
 - arXiv 摘要: 新视觉几何基准全部任务 SOTA，相对 VGGT 相机位姿精度平均 +44.3%、几何精度 +25.1%，并超过 DA2 单目深度；本次为 replace 公告。
+
+## Updates
+
+- **2026-12-30 [code_released]**: code_released：ByteDance-Seed/Depth-Anything-3 作为 2511.10647 官方代码登记（Apache-2.0，100 代码文件，6903 stars/765 forks）；README 显示 DA3 各系列模型、Gradio Web UI、CLI、glb/npz/ply/3DGS 导出与 DA3-Streaming（<12 GB 显存长视频滑窗）均已发布；原条目由 3.9 观察上调至 4.0。 ([link](https://github.com/ByteDance-Seed/Depth-Anything-3))
+- **2026-12-30 [arxiv_revision]**: arXiv v2 检测：2511.10647 出现 v2；未逐项深读修订内容，维持 watchlist 3.9。 ([link](https://arxiv.org/abs/2511.10647v2))

@@ -2,6 +2,8 @@
 
 | Date | Title | Projects | Code | Depth | Score |
 |---|---|---|---|---|---|
+| 2026-12-30 | [Structure-from-Motion by Looping a Feedforward Transformer](../items/2026/12/30/r-20261230-0016--structure-from-motion-by-looping-a-feedforward-transformer.md) | `3d-pipeline` | `released` | `deep` | 4.5 |
+| 2026-12-30 | [The Camera That Never Moved: How Wrong Focal Lengths Create False Motion in Feed-Forward 3D Models](../items/2026/12/30/r-20261230-0007--the-camera-that-never-moved-how-wrong-focal-lengths-create-f.md) | `3d-pipeline` | `none` | `deep` | 4.1 |
 | 2026-12-29 | [harryzhangzhx/FlashSfM: Structure from motion in CUDA: photos to camera poses in a fraction of a second, and to trained 3D Gaussians in about one second](../items/2026/12/29/r-20261229-0006--harryzhangzhx-flashsfm-structure-from-motion-in-cuda-photos.md) | `3d-pipeline` | `released` | `deep` | 4.2 |
 | 2026-12-27 | [colmap/colmap PR #5411: Add soft Gaussian prior on camera extra parameters to bundle adjustment](../items/2026/12/27/r-20261227-0001--colmap-colmap-pr-5411-add-soft-gaussian-prior-on-camera-extr.md) | `3d-pipeline` | `not_applicable` | `deep` | 4.4 |
 | 2026-12-27 | [colmap/colmap PR #5410: Add camera parameter bounds to bundle adjustment](../items/2026/12/27/r-20261227-0002--colmap-colmap-pr-5410-add-camera-parameter-bounds-to-bundle.md) | `3d-pipeline` | `not_applicable` | `deep` | 4.2 |

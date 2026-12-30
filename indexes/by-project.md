@@ -2,6 +2,15 @@
 
 ## 3d-pipeline (`3d-pipeline`)
 
+- **2026-12-30** `[must-read]` [Structure-from-Motion by Looping a Feedforward Transformer](../items/2026/12/30/r-20261230-0016--structure-from-motion-by-looping-a-feedforward-transformer.md)
+- **2026-12-30** `[must-read]` [The Camera That Never Moved: How Wrong Focal Lengths Create False Motion in Feed-Forward 3D Models](../items/2026/12/30/r-20261230-0007--the-camera-that-never-moved-how-wrong-focal-lengths-create-f.md)
+- **2026-12-30** `[watchlist]` [Fast Active Reconstruction by Omnidirectional View](../items/2026/12/30/r-20261230-0001--fast-active-reconstruction-by-omnidirectional-view.md)
+- **2026-12-30** `[watchlist]` [SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing](../items/2026/12/30/r-20261230-0002--surfinst-gs-surface-aligned-contrastive-instance-gaussian-sp.md)
+- **2026-12-30** `[watchlist]` [Separating Look-Alike Places and Aligning Revisits in Feed-Forward 3D Reconstruction](../items/2026/12/30/r-20261230-0005--separating-look-alike-places-and-aligning-revisits-in-feed-f.md)
+- **2026-12-30** `[watchlist]` [VDASplat: Feed-Forward Viewpoint-Guided Decoupled Adaptation and Rendering](../items/2026/12/30/r-20261230-0003--vdasplat-feed-forward-viewpoint-guided-decoupled-adaptation.md)
+- **2026-12-30** `[watchlist]` [Collaborative Multi-view Stereo and Three-dimensional Gaussian Splatting for Surface Reconstruction](../items/2026/12/30/r-20261230-0014--collaborative-multi-view-stereo-and-three-dimensional-gaussi.md)
+- **2026-12-30** `[watchlist]` [Imagine a World with an Evolving Panoramic Memory](../items/2026/12/30/r-20261230-0009--imagine-a-world-with-an-evolving-panoramic-memory.md)
+- **2026-12-30** `[watchlist]` [OmniRaindrop: A Comprehensive Benchmark for Dual-Focused Raindrop Removal under Day and Night Scenes](../items/2026/12/30/r-20261230-0010--omniraindrop-a-comprehensive-benchmark-for-dual-focused-rain.md)
 - **2026-12-29** `[must-read]` [harryzhangzhx/FlashSfM: Structure from motion in CUDA: photos to camera poses in a fraction of a second, and to trained 3D Gaussians in about one second](../items/2026/12/29/r-20261229-0006--harryzhangzhx-flashsfm-structure-from-motion-in-cuda-photos.md)
 - **2026-12-29** `[watchlist]` [TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](../items/2026/12/29/r-20261229-0001--terraweld-persistent-3d-worlds-from-imperfect-generated-view.md)
 - **2026-12-29** `[watchlist]` [colmap/colmap PR #5426: Add TUM Dynamic dataset to reconstruction benchmark](../items/2026/12/29/r-20261229-0005--colmap-colmap-pr-5426-add-tum-dynamic-dataset-to-reconstruct.md)
@@ -102,6 +111,10 @@
 
 ## 4DGS-Spatial-Platform (`4dgs-spatial-platform`)
 
+- **2026-12-30** `[watchlist]` [PanopticQuery: Unified Query-Time Reasoning for 4D Scenes](../items/2026/12/30/r-20261230-0011--panopticquery-unified-query-time-reasoning-for-4d-scenes.md)
+- **2026-12-30** `[watchlist]` [4DAnyone: Create Anyone in 4D from a Casual Monocular Video](../items/2026/12/30/r-20261230-0015--4danyone-create-anyone-in-4d-from-a-casual-monocular-video.md)
+- **2026-12-30** `[watchlist]` [LumiField: Light Videos Like CG - Video Relighting with Surface-Aligned Irradiance Fields](../items/2026/12/30/r-20261230-0006--lumifield-light-videos-like-cg-video-relighting-with-surface.md)
+- **2026-12-30** `[watchlist]` [OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving](../items/2026/12/30/r-20261230-0008--omninwm-fast-real-time-interactive-4d-world-modeling-for-aut.md)
 - **2026-12-29** `[watchlist]` [QuickZeck 1.3.5 adds 4D Gaussian splat playback and point cloud viewing](../items/2026/12/29/r-20261229-0008--quickzeck-1-3-5-adds-4d-gaussian-splat-playback-and-point-cl.md)
 - **2026-12-29** `[watchlist]` [Sony XYN adds browser Lab apps Spatial Scan Editor and Spatial Virtual Videographer for Gaussian splats](../items/2026/12/29/r-20261229-0007--sony-xyn-adds-browser-lab-apps-spatial-scan-editor-and-spati.md)
 - **2026-12-29** `[watchlist]` [mrdoob/three.js PR #36162: Instanced/BatchedMesh: Fix texture clone.](../items/2026/12/29/r-20261229-0002--mrdoob-three-js-pr-36162-instanced-batchedmesh-fix-texture-c.md)

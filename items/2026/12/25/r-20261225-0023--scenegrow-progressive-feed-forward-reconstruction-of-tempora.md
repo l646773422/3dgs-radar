@@ -15,12 +15,12 @@ code_url: null
 license: null
 venue: null
 arxiv_id: "2612.34448"
-arxiv_version: 1
+arxiv_version: 2
 aliases: ["arxiv:2612.34448"]
 related_ids: []
 sources: ["arxiv_rss@2026-12-25"]
 first_seen: "2026-12-25T05:49:46Z"
-last_seen: "2026-12-25T05:49:46Z"
+last_seen: "2026-12-30T05:46:04Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
@@ -48,3 +48,7 @@ arXiv:2612.34448（cs.CV；本次 replace 公告）针对长驾驶序列重建�
 - **Read Depth**: `abstract`
 - arXiv 摘要 (`2612.34448`): SceneGrow 将 clip 级前馈重建累积到公共静态背景与规范化动态实例中，refiner 用多视角图像特征、渲染残差、深度关系与光度梯度线索预测有界几何外观更新，推理时冻结网络权重做六次前馈 pass。
 - arXiv 摘要: 在驾驶序列上考察重建保真与跨 clip 连续性，并用 Argoverse 2 定性评估跨数据集迁移；本次为 replace 公告。
+
+## Updates
+
+- **2026-12-30 [arxiv_revision]**: arXiv v2 检测：2612.34448 出现 v2；未逐项深读修订内容，原条目维持 watchlist 3.1。 ([link](https://arxiv.org/abs/2612.34448v2))

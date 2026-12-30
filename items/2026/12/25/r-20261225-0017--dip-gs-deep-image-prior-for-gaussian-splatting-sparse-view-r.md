@@ -15,12 +15,12 @@ code_url: null
 license: null
 venue: null
 arxiv_id: "2508.07372"
-arxiv_version: 1
+arxiv_version: 3
 aliases: ["arxiv:2508.07372"]
 related_ids: []
-sources: ["arxiv_rss@2026-12-25"]
+sources: ["arxiv_rss@2026-12-25", "arxiv_rss@2026-12-30"]
 first_seen: "2026-12-25T05:49:46Z"
-last_seen: "2026-12-25T05:49:46Z"
+last_seen: "2026-12-30T05:46:04Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
@@ -48,3 +48,7 @@ arXiv:2508.07372（cs.CV；本次 replace 公告）针对 3DGS 在稀疏视角�
 - **Read Depth**: `abstract`
 - arXiv 摘要 (`2508.07372`): DIP-GS 用 DIP 卷积网络生成高斯属性，把高斯组织为沿锚点视图相机射线递增深度的分层堆叠，以架构归纳偏置改善稀疏视角几何与外观一致性。
 - arXiv 摘要: 多数静态基准达 SOTA PSNR，动态场景 4D 重建优于先前方法，产出标准高斯可实时渲染；摘要称接收后开源；本次为 replace 公告。
+
+## Updates
+
+- **2026-12-30 [arxiv_revision]**: arXiv v3 检测：2508.07372 出现 v3；未逐项深读修订内容，原条目维持 watchlist 3.7。 ([link](https://arxiv.org/abs/2508.07372v3))

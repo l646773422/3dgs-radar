@@ -10,17 +10,17 @@ relevance_score: 2.8
 target_projects: ["4dgs-spatial-platform"]
 tags: ["reconstruction", "4dgs-dynamic"]
 url: "https://arxiv.org/abs/2612.39578"
-code_status: "none"
+code_status: "released"
 code_url: "https://github.com/YuxueYang1204/WorldVerse"
-license: null
+license: "Apache-2.0"
 venue: null
 arxiv_id: "2612.39578"
 arxiv_version: null
-aliases: ["arxiv:2612.39578", "url:https://huggingface.co/papers/2612.39578"]
+aliases: ["arxiv:2612.39578", "url:https://huggingface.co/papers/2612.39578", "github_repo_id:1508809033"]
 related_ids: []
 sources: ["huggingface_daily@2026-12-25", "huggingface_daily@2026-12-26", "huggingface_daily@2026-12-27", "huggingface_daily@2026-12-28"]
 first_seen: "2026-12-25T05:49:46Z"
-last_seen: "2026-12-28T05:37:17Z"
+last_seen: "2026-12-30T05:46:04Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261225-0025` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2612.39578
-- **Code**: https://github.com/YuxueYang1204/WorldVerse (`none`, license: `unknown`)
+- **Code**: https://github.com/YuxueYang1204/WorldVerse (`released`, license: `Apache-2.0`)
 
 ## One-Liner
 
@@ -48,3 +48,7 @@ arXiv:2612.39578（cs.CV；huggingface_daily 发现）提出通用视频扩散�
 - **Read Depth**: `abstract`
 - arXiv 摘要 (`2612.39578`): WorldVerse 以帧级 VAE latent 与双向联合注意力解耦视角/序列，RankRoPE 用位姿秩替代帧索引，统一 3D 渲染引导注入点云或 3DGS 先验；并提供 4 步自回归变体。
 - arXiv 摘要: 在单图探索、稀疏视角 NVS 与 3DGS 增强上表现突出；项目页 world-verse.github.io，未见代码链接。
+
+## Updates
+
+- **2026-12-30 [code_released]**: code_released：YuxueYang1204/WorldVerse 作为 2612.39578 实质代码登记（43 代码文件，Apache-2.0，47 stars）；原条目维持 watchlist 2.8。 ([link](https://github.com/YuxueYang1204/WorldVerse))
