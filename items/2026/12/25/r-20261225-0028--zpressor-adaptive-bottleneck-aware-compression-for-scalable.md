@@ -10,17 +10,17 @@ relevance_score: 3.9
 target_projects: ["3d-pipeline"]
 tags: ["compression-formats", "sfm-pose-free", "reconstruction", "rendering-optimization"]
 url: "https://arxiv.org/abs/2612.38455"
-code_status: "none"
+code_status: "released"
 code_url: "https://github.com/ziplab/ZPressor"
-license: null
+license: "MIT"
 venue: null
 arxiv_id: "2612.38455"
 arxiv_version: null
-aliases: ["arxiv:2612.38455", "url:https://huggingface.co/papers/2612.38455"]
+aliases: ["arxiv:2612.38455", "url:https://huggingface.co/papers/2612.38455", "github_repo_id:992525113"]
 related_ids: []
 sources: ["huggingface_daily@2026-12-25"]
 first_seen: "2026-12-25T05:49:46Z"
-last_seen: "2026-12-25T05:49:46Z"
+last_seen: "2026-12-31T05:47:51Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261225-0028` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2612.38455
-- **Code**: https://github.com/ziplab/ZPressor (`none`, license: `unknown`)
+- **Code**: https://github.com/ziplab/ZPressor (`released`, license: `MIT`)
 
 ## One-Liner
 
@@ -48,3 +48,7 @@ arXiv:2612.38455（cs.CV；huggingface_daily 发现）观察前馈 NVS 的两大
 - **Read Depth**: `abstract`
 - arXiv 摘要 (`2612.38455`): ZPressor++ 为 pose-free、query-agnostic 视角压缩，构造多尺度球面 RBF 相似度矩阵并以指数谱熵定锚数，确定性最大覆盖选锚并链接有界重叠邻域支持视图，以 log-affinity 偏置 + AdaLN-Zero 融合。
 - arXiv 摘要: 在 DL3DV-10K、RealEstate10K 与零样本 ACID、最多 120 视角上跨六个显式 3DGS/latent NVS backbone，单一 checkpoint 避免 OOM 并自动适配锚容量，加速稠密 latent NVS 渲染并提升保真；未见代码链接。
+
+## Updates
+
+- **2026-12-31 [code_released]**: code_released：ziplab/ZPressor 作为 2612.38455 实质代码登记（MIT，470 代码文件，194 stars）；原条目由 3.9 观察上调至 4.0，权重与训练数据发布情况待核 README。 ([link](https://github.com/ziplab/ZPressor))

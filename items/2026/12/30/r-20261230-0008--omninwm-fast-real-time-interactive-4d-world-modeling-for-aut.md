@@ -18,9 +18,9 @@ arxiv_id: "2612.46525"
 arxiv_version: 1
 aliases: ["arxiv:2612.46525"]
 related_ids: []
-sources: ["arxiv_rss@2026-12-30"]
+sources: ["arxiv_rss@2026-12-30", "arxiv_rss@2026-12-31"]
 first_seen: "2026-12-30T05:46:04Z"
-last_seen: "2026-12-30T05:46:04Z"
+last_seen: "2026-12-31T05:47:51Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---

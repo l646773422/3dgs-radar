@@ -18,9 +18,9 @@ arxiv_id: "2612.22227"
 arxiv_version: 2
 aliases: ["arxiv:2612.22227"]
 related_ids: []
-sources: ["arxiv_api@2026-12-18"]
+sources: ["arxiv_api@2026-12-18", "arxiv_rss@2026-12-31"]
 first_seen: "2026-12-18T11:34:01Z"
-last_seen: "2026-12-27T05:39:52Z"
+last_seen: "2026-12-31T05:47:51Z"
 generated_by: "3d前沿管家 (antigravity)"
 human_reviewed: false
 ---

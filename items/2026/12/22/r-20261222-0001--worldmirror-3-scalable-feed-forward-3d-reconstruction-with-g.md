@@ -10,17 +10,17 @@ relevance_score: 4.6
 target_projects: ["3d-pipeline"]
 tags: ["reconstruction", "sfm-pose-free", "calibration", "rendering-optimization"]
 url: "https://arxiv.org/abs/2612.30758"
-code_status: "none"
-code_url: null
-license: null
+code_status: "released"
+code_url: "https://github.com/Wang-pengfei/WorldMirror-3"
+license: "Apache-2.0"
 venue: null
 arxiv_id: "2612.30758"
 arxiv_version: null
-aliases: ["arxiv:2612.30758", "url:https://huggingface.co/papers/2612.30758"]
+aliases: ["arxiv:2612.30758", "url:https://huggingface.co/papers/2612.30758", "github_repo_id:1500893839"]
 related_ids: []
 sources: ["huggingface_daily@2026-12-22"]
 first_seen: "2026-12-22T05:51:24Z"
-last_seen: "2026-12-22T05:51:24Z"
+last_seen: "2026-12-31T05:47:51Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261222-0001` | **Kind**: `paper` | **Status**: `must-read` (`high_impact_direct_fit`)
 - **Link**: https://arxiv.org/abs/2612.30758
-- **Code**: `none`
+- **Code**: https://github.com/Wang-pengfei/WorldMirror-3 (`released`, license: `Apache-2.0`)
 
 ## One-Liner
 
@@ -50,3 +50,7 @@ Tencent Hunyuan、港理工等提出 WorldMirror 3，针对 VGGT 等前馈重建
 - arXiv HTML: 深层利用中层预测的相机与深度把 patch token 提升到共享 3D 空间，以 Hilbert 序列化组织固定大小跨视角邻域窗口，使 patch-to-patch 复杂度随视角数线性；384×512、256 视角下训练 FLOPs 降 52%、跨帧激活显存降 41%。
 - arXiv HTML: 采用冻结密集视点教师对稀疏输入学生做非对称上下文自蒸馏以利用无标注互联网视频；整模型相对 VGGT 训练 FLOPs 降 53%、GPU 显存降 74%。
 - arXiv HTML: SpatialBench 上中尺度深度 AbsRel 降 50.4%、大尺度轨迹误差降 41.6%、位姿 AUC@30° 升 17.9%；600 帧快 4.5×，单 GPU 扩展至 2000+ 帧，并支持动态场景与零样本 360° 全景。
+
+## Updates
+
+- **2026-12-31 [code_released]**: code_released：Wang-pengfei/WorldMirror-3（Apache-2.0，194 stars）为 WorldMirror 3（2612.30758）官方代码，同时开源流式视频版 Delta3R（2612.31363）、两模型 HF 权重、FSDP/CP/SP 训练管线与 42 数据源预处理；README 性能表显著优于 VGGT-Ω（AUC@30° 0.757 vs 0.679，1K 帧 238.7 s vs 583.2 s）。 ([link](https://github.com/Wang-pengfei/WorldMirror-3))

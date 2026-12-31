@@ -10,17 +10,17 @@ relevance_score: 3.9
 target_projects: ["3d-pipeline"]
 tags: ["sfm-pose-free", "reconstruction"]
 url: "https://arxiv.org/abs/2612.38456"
-code_status: "none"
-code_url: null
-license: null
+code_status: "released"
+code_url: "https://github.com/LyLyTM/vcsplat-lab"
+license: "MIT"
 venue: null
 arxiv_id: null
 arxiv_version: null
-aliases: ["arxiv:2612.38456"]
+aliases: ["arxiv:2612.38456", "github_repo_id:1515346783"]
 related_ids: []
 sources: ["radiancefields.com@2026-12-25"]
 first_seen: "2026-12-25T05:49:46Z"
-last_seen: "2026-12-25T05:49:46Z"
+last_seen: "2026-12-31T05:47:51Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261225-0040` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2612.38456
-- **Code**: `none`
+- **Code**: https://github.com/LyLyTM/vcsplat-lab (`released`, license: `MIT`)
 
 ## One-Liner
 
@@ -48,3 +48,7 @@ arXiv:2612.38456（Radiance Fields 2026-12-24 报道；Joonsik Nam 等）：前�
 - **Read Depth**: `abstract`
 - Radiance Fields / arXiv:2612.38456: 指出 pose-free FF-3DGS 对输入上下文视图的重建常不优于未见目标视图；VCSplat 用无参数可微 solver 层以正则化最小二乘利用高斯渲染线性从多上下文视图联合解颜色，并反传通过 solver 学习几何。
 - 摘要: 三个数据集多数设置改善；颜色 solver 不重训即可提升现有 FF-3DGS 模型 NVS PSNR，solver 引导学习的几何进一步增益，上下文视图重建保真度显著改善；未见代码链接。
+
+## Updates
+
+- **2026-12-31 [code_released]**: code_released：LyLyTM/vcsplat-lab 作为 2612.38456 实质代码登记（MIT，仅 4 代码文件，0 stars）；仓库规模很小，权重与完整训练代码待核，原条目维持 watchlist 3.9。 ([link](https://github.com/LyLyTM/vcsplat-lab))

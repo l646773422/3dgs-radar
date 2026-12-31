@@ -18,9 +18,9 @@ arxiv_id: null
 arxiv_version: null
 aliases: ["github_repo_id:1511567859", "url:https://github.com/Fabric-Project/Gossamer"]
 related_ids: []
-sources: ["github_radar@2026-12-27", "github_radar@2026-12-28", "github_radar@2026-12-29", "github_radar@2026-12-30"]
+sources: ["github_radar@2026-12-27", "github_radar@2026-12-28", "github_radar@2026-12-29", "github_radar@2026-12-30", "github_radar@2026-12-31"]
 first_seen: "2026-12-27T05:39:52Z"
-last_seen: "2026-12-30T05:46:04Z"
+last_seen: "2026-12-31T05:47:51Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---

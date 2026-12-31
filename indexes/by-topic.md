@@ -1,7 +1,13 @@
 # Index by Topic
 
-## `calibration` (42)
+## `calibration` (48)
 
+- **2026-12-31** `[watchlist]` [colmap/colmap PR #5469: Preserve border pixels in bilinear image warps](../items/2026/12/31/r-20261231-0029--colmap-colmap-pr-5469-preserve-border-pixels-in-bilinear-ima.md)
+- **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #589: Load nerfstudio datasets with a PINHOLE camera model](../items/2026/12/31/r-20261231-0025--arthurbrussee-brush-pr-589-load-nerfstudio-datasets-with-a-p.md)
+- **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #595: Load COLMAP SIMPLE_FISHEYE and FISHEYE cameras](../items/2026/12/31/r-20261231-0024--arthurbrussee-brush-pr-595-load-colmap-simple-fisheye-and-fi.md)
+- **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #593: Project thin-prism fisheye distortion on the equidistant plane, like COLMAP](../items/2026/12/31/r-20261231-0022--arthurbrussee-brush-pr-593-project-thin-prism-fisheye-distor.md)
+- **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #581: Keep the fisheye focal exact when the KB4 polynomial folds inside the image](../items/2026/12/31/r-20261231-0021--arthurbrussee-brush-pr-581-keep-the-fisheye-focal-exact-when.md)
+- **2026-12-31** `[must-read]` [What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry](../items/2026/12/31/r-20261231-0002--what-honest-evaluation-changes-in-few-view-gaussian-splattin.md)
 - **2026-12-30** `[must-read]` [Structure-from-Motion by Looping a Feedforward Transformer](../items/2026/12/30/r-20261230-0016--structure-from-motion-by-looping-a-feedforward-transformer.md)
 - **2026-12-30** `[must-read]` [The Camera That Never Moved: How Wrong Focal Lengths Create False Motion in Feed-Forward 3D Models](../items/2026/12/30/r-20261230-0007--the-camera-that-never-moved-how-wrong-focal-lengths-create-f.md)
 - **2026-12-30** `[watchlist]` [Fast Active Reconstruction by Omnidirectional View](../items/2026/12/30/r-20261230-0001--fast-active-reconstruction-by-omnidirectional-view.md)
@@ -45,8 +51,14 @@
 - **2026-12-18** `[watchlist]` [AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0025--autocolmap-an-agentic-harness-for-tuning-sfm-in-3d-gaussian.md)
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 
-## `sfm-pose-free` (38)
+## `sfm-pose-free` (44)
 
+- **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #593: Project thin-prism fisheye distortion on the equidistant plane, like COLMAP](../items/2026/12/31/r-20261231-0022--arthurbrussee-brush-pr-593-project-thin-prism-fisheye-distor.md)
+- **2026-12-31** `[watchlist]` [SLALOM: Streaming Localization And Long-term Object Mapping from Video](../items/2026/12/31/r-20261231-0020--slalom-streaming-localization-and-long-term-object-mapping-f.md)
+- **2026-12-31** `[watchlist]` [CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction](../items/2026/12/31/r-20261231-0014--cosplat-complementary-surface-geometry-learning-for-generali.md)
+- **2026-12-31** `[watchlist]` [ChartSplat: Local Geometry from Correspondences for Feedforward Gaussian Splatting](../items/2026/12/31/r-20261231-0010--chartsplat-local-geometry-from-correspondences-for-feedforwa.md)
+- **2026-12-31** `[watchlist]` [Raster-Free View Synthesis with Point-Anchored Geometric Embeddings](../items/2026/12/31/r-20261231-0007--raster-free-view-synthesis-with-point-anchored-geometric-emb.md)
+- **2026-12-31** `[must-read]` [What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry](../items/2026/12/31/r-20261231-0002--what-honest-evaluation-changes-in-few-view-gaussian-splattin.md)
 - **2026-12-30** `[must-read]` [Structure-from-Motion by Looping a Feedforward Transformer](../items/2026/12/30/r-20261230-0016--structure-from-motion-by-looping-a-feedforward-transformer.md)
 - **2026-12-30** `[must-read]` [The Camera That Never Moved: How Wrong Focal Lengths Create False Motion in Feed-Forward 3D Models](../items/2026/12/30/r-20261230-0007--the-camera-that-never-moved-how-wrong-focal-lengths-create-f.md)
 - **2026-12-30** `[watchlist]` [Separating Look-Alike Places and Aligning Revisits in Feed-Forward 3D Reconstruction](../items/2026/12/30/r-20261230-0005--separating-look-alike-places-and-aligning-revisits-in-feed-f.md)
@@ -86,8 +98,17 @@
 - **2026-12-18** `[watchlist]` [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](../items/2026/12/18/r-20261218-0014--flowsplat-global-gaussian-allocation-for-sparse-view-reconst.md)
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 
-## `reconstruction` (78)
+## `reconstruction` (87)
 
+- **2026-12-31** `[watchlist]` [cskrren/Instant2DGS: Fast mesh reconstruction from calibrated images with 2D Gaussian splatting, GGGS refinement and CUDA TSDF. 0.5889 mm mean Chamfer on 15 DTU scans.](../items/2026/12/31/r-20261231-0033--cskrren-instant2dgs-fast-mesh-reconstruction-from-calibrated.md)
+- **2026-12-31** `[watchlist]` [colmap/colmap PR #5471: PatchMatch: Rotate without reallocating so that workers can share a GPU (GPU perf)](../items/2026/12/31/r-20261231-0028--colmap-colmap-pr-5471-patchmatch-rotate-without-reallocating.md)
+- **2026-12-31** `[watchlist]` [SLALOM: Streaming Localization And Long-term Object Mapping from Video](../items/2026/12/31/r-20261231-0020--slalom-streaming-localization-and-long-term-object-mapping-f.md)
+- **2026-12-31** `[watchlist]` [CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction](../items/2026/12/31/r-20261231-0014--cosplat-complementary-surface-geometry-learning-for-generali.md)
+- **2026-12-31** `[watchlist]` [GaIR-Agent: Gaussian Inverse Rendering via Closed-Loop Reasoning and Physical Refinement](../items/2026/12/31/r-20261231-0011--gair-agent-gaussian-inverse-rendering-via-closed-loop-reason.md)
+- **2026-12-31** `[watchlist]` [ChartSplat: Local Geometry from Correspondences for Feedforward Gaussian Splatting](../items/2026/12/31/r-20261231-0010--chartsplat-local-geometry-from-correspondences-for-feedforwa.md)
+- **2026-12-31** `[watchlist]` [Multi-Light Relightable Gaussian Splatting with Phong Reflectance from in-the-wild images](../items/2026/12/31/r-20261231-0009--multi-light-relightable-gaussian-splatting-with-phong-reflec.md)
+- **2026-12-31** `[watchlist]` [Raster-Free View Synthesis with Point-Anchored Geometric Embeddings](../items/2026/12/31/r-20261231-0007--raster-free-view-synthesis-with-point-anchored-geometric-emb.md)
+- **2026-12-31** `[must-read]` [Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting](../items/2026/12/31/r-20261231-0003--patronus-lighting-as-geometric-supervision-for-3d-gaussian-s.md)
 - **2026-12-30** `[must-read]` [Structure-from-Motion by Looping a Feedforward Transformer](../items/2026/12/30/r-20261230-0016--structure-from-motion-by-looping-a-feedforward-transformer.md)
 - **2026-12-30** `[watchlist]` [4DAnyone: Create Anyone in 4D from a Casual Monocular Video](../items/2026/12/30/r-20261230-0015--4danyone-create-anyone-in-4d-from-a-casual-monocular-video.md)
 - **2026-12-30** `[watchlist]` [Collaborative Multi-view Stereo and Three-dimensional Gaussian Splatting for Surface Reconstruction](../items/2026/12/30/r-20261230-0014--collaborative-multi-view-stereo-and-three-dimensional-gaussi.md)
@@ -167,8 +188,10 @@
 - **2026-12-18** `[watchlist]` [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](../items/2026/12/18/r-20261218-0014--flowsplat-global-gaussian-allocation-for-sparse-view-reconst.md)
 - **2026-12-18** `[watchlist]` [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](../items/2026/12/18/r-20261218-0005--detailtune4d-a-plug-in-for-refining-local-detail-in-dynamic.md)
 
-## `4dgs-dynamic` (33)
+## `4dgs-dynamic` (35)
 
+- **2026-12-31** `[watchlist]` [waltwildwest/wind-splat: A lossless, seekable C++ codec for animated 3D Gaussian splats. Includes WSP2–6 compression, Godot and Metal readers, and an interactive koi demo.](../items/2026/12/31/r-20261231-0031--waltwildwest-wind-splat-a-lossless-seekable-c-codec-for-anim.md)
+- **2026-12-31** `[watchlist]` [MoSt-GS: Physics-Based Monocular Reconstruction of Motion and Internal Stress with Gaussian Splatting](../items/2026/12/31/r-20261231-0005--most-gs-physics-based-monocular-reconstruction-of-motion-and.md)
 - **2026-12-30** `[watchlist]` [4DAnyone: Create Anyone in 4D from a Casual Monocular Video](../items/2026/12/30/r-20261230-0015--4danyone-create-anyone-in-4d-from-a-casual-monocular-video.md)
 - **2026-12-30** `[watchlist]` [PanopticQuery: Unified Query-Time Reasoning for 4D Scenes](../items/2026/12/30/r-20261230-0011--panopticquery-unified-query-time-reasoning-for-4d-scenes.md)
 - **2026-12-30** `[watchlist]` [OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving](../items/2026/12/30/r-20261230-0008--omninwm-fast-real-time-interactive-4d-world-modeling-for-aut.md)
@@ -203,8 +226,14 @@
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 - **2026-12-18** `[watchlist]` [Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression](../items/2026/12/18/r-20261218-0002--coordinate-reshaped-triplane-video-representation-for-dynami.md)
 
-## `rendering-optimization` (57)
+## `rendering-optimization` (63)
 
+- **2026-12-31** `[watchlist]` [Spatial Film 1.2.0 Brings Gaussian Splat Playscape to Meta Quest 3 and 3S via Mac AirStream](../items/2026/12/31/r-20261231-0035--spatial-film-1-2-0-brings-gaussian-splat-playscape-to-meta-q.md)
+- **2026-12-31** `[watchlist]` [XGRIDS LCC Web SDK v0.6.9 Adds Ghost Clipping Styles and Fixes Mali GPU Rendering](../items/2026/12/31/r-20261231-0034--xgrids-lcc-web-sdk-v0-6-9-adds-ghost-clipping-styles-and-fix.md)
+- **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #596: Keep the 3D-filter floor aligned when decimating for LOD](../items/2026/12/31/r-20261231-0023--arthurbrussee-brush-pr-596-keep-the-3d-filter-floor-aligned.md)
+- **2026-12-31** `[must-read]` [Completion-Aware Compression for Progressive 3D Gaussian Splatting](../items/2026/12/31/r-20261231-0017--completion-aware-compression-for-progressive-3d-gaussian-spl.md)
+- **2026-12-31** `[watchlist]` [From Coarse to Fine: Learnable Discrete Wavelet Transforms for Efficient 3D Gaussian Splatting](../items/2026/12/31/r-20261231-0016--from-coarse-to-fine-learnable-discrete-wavelet-transforms-fo.md)
+- **2026-12-31** `[watchlist]` [Raster-Free View Synthesis with Point-Anchored Geometric Embeddings](../items/2026/12/31/r-20261231-0007--raster-free-view-synthesis-with-point-anchored-geometric-emb.md)
 - **2026-12-30** `[watchlist]` [Imagine a World with an Evolving Panoramic Memory](../items/2026/12/30/r-20261230-0009--imagine-a-world-with-an-evolving-panoramic-memory.md)
 - **2026-12-30** `[watchlist]` [OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving](../items/2026/12/30/r-20261230-0008--omninwm-fast-real-time-interactive-4d-world-modeling-for-aut.md)
 - **2026-12-30** `[watchlist]` [LumiField: Light Videos Like CG - Video Relighting with Surface-Aligned Irradiance Fields](../items/2026/12/30/r-20261230-0006--lumifield-light-videos-like-cg-video-relighting-with-surface.md)
@@ -263,8 +292,10 @@
 - **2026-12-18** `[must-read]` [DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting](../items/2026/12/18/r-20261218-0041--damn-gs-decoupled-appearance-and-motion-for-non-rigid-gaussi.md)
 - **2026-12-18** `[must-read]` [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0017--gs-learned-directional-culling-for-3d-gaussian-splatting.md)
 
-## `web-xr-webgpu` (49)
+## `web-xr-webgpu` (51)
 
+- **2026-12-31** `[watchlist]` [XGRIDS LCC Web SDK v0.6.9 Adds Ghost Clipping Styles and Fixes Mali GPU Rendering](../items/2026/12/31/r-20261231-0034--xgrids-lcc-web-sdk-v0-6-9-adds-ghost-clipping-styles-and-fix.md)
+- **2026-12-31** `[watchlist]` [Mistale/gausswerk: A modular toolbox for viewing, cleaning up and editing Gaussian splats](../items/2026/12/31/r-20261231-0032--mistale-gausswerk-a-modular-toolbox-for-viewing-cleaning-up.md)
 - **2026-12-29** `[watchlist]` [QuickZeck 1.3.5 adds 4D Gaussian splat playback and point cloud viewing](../items/2026/12/29/r-20261229-0008--quickzeck-1-3-5-adds-4d-gaussian-splat-playback-and-point-cl.md)
 - **2026-12-29** `[watchlist]` [Sony XYN adds browser Lab apps Spatial Scan Editor and Spatial Virtual Videographer for Gaussian splats](../items/2026/12/29/r-20261229-0007--sony-xyn-adds-browser-lab-apps-spatial-scan-editor-and-spati.md)
 - **2026-12-29** `[watchlist]` [mrdoob/three.js PR #36162: Instanced/BatchedMesh: Fix texture clone.](../items/2026/12/29/r-20261229-0002--mrdoob-three-js-pr-36162-instanced-batchedmesh-fix-texture-c.md)
@@ -315,8 +346,13 @@
 - **2026-12-18** `[watchlist]` [playcanvas/engine PR #10386: fix: Copy the camera image on WebGL from the first frame, and keep it out of other draws](../items/2026/12/18/r-20261218-0071--playcanvas-engine-pr-10386-fix-copy-the-camera-image-on-webg.md)
 - **2026-12-18** `[must-read]` [playcanvas/engine v2.25.0: v2.25.0](../items/2026/12/18/r-20261218-0068--playcanvas-engine-v2-25-0-v2-25-0.md)
 
-## `compression-formats` (34)
+## `compression-formats` (39)
 
+- **2026-12-31** `[watchlist]` [waltwildwest/wind-splat: A lossless, seekable C++ codec for animated 3D Gaussian splats. Includes WSP2–6 compression, Godot and Metal readers, and an interactive koi demo.](../items/2026/12/31/r-20261231-0031--waltwildwest-wind-splat-a-lossless-seekable-c-codec-for-anim.md)
+- **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #591: Clamp negative radicand in decode_quat to prevent NaN](../items/2026/12/31/r-20261231-0026--arthurbrussee-brush-pr-591-clamp-negative-radicand-in-decode.md)
+- **2026-12-31** `[must-read]` [Completion-Aware Compression for Progressive 3D Gaussian Splatting](../items/2026/12/31/r-20261231-0017--completion-aware-compression-for-progressive-3d-gaussian-spl.md)
+- **2026-12-31** `[watchlist]` [From Coarse to Fine: Learnable Discrete Wavelet Transforms for Efficient 3D Gaussian Splatting](../items/2026/12/31/r-20261231-0016--from-coarse-to-fine-learnable-discrete-wavelet-transforms-fo.md)
+- **2026-12-31** `[watchlist]` [Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks](../items/2026/12/31/r-20261231-0015--evaluating-compression-techniques-for-3d-gaussian-splatting.md)
 - **2026-12-26** `[must-read]` [sparkjsdev/spark v2.5.0: v2.5.0](../items/2026/12/26/r-20261226-0001--sparkjsdev-spark-v2-5-0-v2-5-0.md)
 - **2026-12-25** `[watchlist]` [three.js r188 Adds Antialiased Mode for Gaussian Splats and Chunked SPZ v4 Decoding](../items/2026/12/25/r-20261225-0038--three-js-r188-adds-antialiased-mode-for-gaussian-splats-and.md)
 - **2026-12-25** `[watchlist]` [LichtFeld Studio 0.5.5: GPU SLAM from Raw Video without COLMAP, LiDAR Capture and 4DGS Training](../items/2026/12/25/r-20261225-0037--lichtfeld-studio-0-5-5-gpu-slam-from-raw-video-without-colma.md)
@@ -352,8 +388,9 @@
 - **2026-12-18** `[watchlist]` [Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission](../items/2026/12/18/r-20261218-0003--efficient-conversion-of-3d-pbr-meshes-to-a-relightable-tripl.md)
 - **2026-12-18** `[watchlist]` [Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression](../items/2026/12/18/r-20261218-0002--coordinate-reshaped-triplane-video-representation-for-dynami.md)
 
-## `pruning-distillation` (12)
+## `pruning-distillation` (13)
 
+- **2026-12-31** `[watchlist]` [From Coarse to Fine: Learnable Discrete Wavelet Transforms for Efficient 3D Gaussian Splatting](../items/2026/12/31/r-20261231-0016--from-coarse-to-fine-learnable-discrete-wavelet-transforms-fo.md)
 - **2026-12-25** `[watchlist]` [BlitzGS: City-Scale Gaussian Splatting at Lightning Speed](../items/2026/12/25/r-20261225-0020--blitzgs-city-scale-gaussian-splatting-at-lightning-speed.md)
 - **2026-12-25** `[watchlist]` [Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction](../items/2026/12/25/r-20261225-0005--adaptive-multi-primitive-splatting-for-3d-scene-reconstructi.md)
 - **2026-12-25** `[must-read]` [SpecGS: Frequency-Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction](../items/2026/12/25/r-20261225-0001--specgs-frequency-spatial-support-coupled-gaussian-splatting.md)
@@ -367,8 +404,9 @@
 - **2026-12-18** `[must-read]` [Ω-GS: Learned Directional Culling for 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0017--gs-learned-directional-culling-for-3d-gaussian-splatting.md)
 - **2026-12-18** `[watchlist]` [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](../items/2026/12/18/r-20261218-0014--flowsplat-global-gaussian-allocation-for-sparse-view-reconst.md)
 
-## `filtering-denoising` (11)
+## `filtering-denoising` (12)
 
+- **2026-12-31** `[must-read]` [Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting](../items/2026/12/31/r-20261231-0003--patronus-lighting-as-geometric-supervision-for-3d-gaussian-s.md)
 - **2026-12-30** `[watchlist]` [OmniRaindrop: A Comprehensive Benchmark for Dual-Focused Raindrop Removal under Day and Night Scenes](../items/2026/12/30/r-20261230-0010--omniraindrop-a-comprehensive-benchmark-for-dual-focused-rain.md)
 - **2026-12-25** `[watchlist]` [From Restoration to Reconstruction: Rethinking 3D Gaussian Splatting for Underwater Scenes](../items/2026/12/25/r-20261225-0018--from-restoration-to-reconstruction-rethinking-3d-gaussian-sp.md)
 - **2026-12-22** `[watchlist]` [StorySplat Releases Preview VR Apps for Quest 3 and PC VR; Companion 0.4.8 Adds Solid Surfaces Training](../items/2026/12/22/r-20261222-0015--storysplat-releases-preview-vr-apps-for-quest-3-and-pc-vr-co.md)
@@ -381,8 +419,9 @@
 - **2026-12-18** `[watchlist]` [PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields](../items/2026/12/18/r-20261218-0028--pnfsurf-gaussian-surface-reconstruction-guided-by-projective.md)
 - **2026-12-18** `[watchlist]` [RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](../items/2026/12/18/r-20261218-0019--rasplat-reliability-aware-gaussian-splatting-for-generalizab.md)
 
-## `segmentation-editing` (14)
+## `segmentation-editing` (15)
 
+- **2026-12-31** `[watchlist]` [Mistale/gausswerk: A modular toolbox for viewing, cleaning up and editing Gaussian splats](../items/2026/12/31/r-20261231-0032--mistale-gausswerk-a-modular-toolbox-for-viewing-cleaning-up.md)
 - **2026-12-30** `[watchlist]` [PanopticQuery: Unified Query-Time Reasoning for 4D Scenes](../items/2026/12/30/r-20261230-0011--panopticquery-unified-query-time-reasoning-for-4d-scenes.md)
 - **2026-12-30** `[watchlist]` [SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing](../items/2026/12/30/r-20261230-0002--surfinst-gs-surface-aligned-contrastive-instance-gaussian-sp.md)
 - **2026-12-29** `[watchlist]` [Sony XYN adds browser Lab apps Spatial Scan Editor and Spatial Virtual Videographer for Gaussian splats](../items/2026/12/29/r-20261229-0007--sony-xyn-adds-browser-lab-apps-spatial-scan-editor-and-spati.md)
@@ -398,8 +437,11 @@
 - **2026-12-18** `[must-read]` [DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting](../items/2026/12/18/r-20261218-0041--damn-gs-decoupled-appearance-and-motion-for-non-rigid-gaussi.md)
 - **2026-12-18** `[watchlist]` [PuzzleGS: Learning Editable Texture Atlases from Object-Centric 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0021--puzzlegs-learning-editable-texture-atlases-from-object-centr.md)
 
-## `relighting-appearance` (21)
+## `relighting-appearance` (24)
 
+- **2026-12-31** `[watchlist]` [GaIR-Agent: Gaussian Inverse Rendering via Closed-Loop Reasoning and Physical Refinement](../items/2026/12/31/r-20261231-0011--gair-agent-gaussian-inverse-rendering-via-closed-loop-reason.md)
+- **2026-12-31** `[watchlist]` [Multi-Light Relightable Gaussian Splatting with Phong Reflectance from in-the-wild images](../items/2026/12/31/r-20261231-0009--multi-light-relightable-gaussian-splatting-with-phong-reflec.md)
+- **2026-12-31** `[must-read]` [Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting](../items/2026/12/31/r-20261231-0003--patronus-lighting-as-geometric-supervision-for-3d-gaussian-s.md)
 - **2026-12-30** `[watchlist]` [LumiField: Light Videos Like CG - Video Relighting with Surface-Aligned Irradiance Fields](../items/2026/12/30/r-20261230-0006--lumifield-light-videos-like-cg-video-relighting-with-surface.md)
 - **2026-12-27** `[must-read]` [Fabric-Project/Gossamer: State of the Art Gaussian Splat training for Apple Silicon](../items/2026/12/27/r-20261227-0004--fabric-project-gossamer-state-of-the-art-gaussian-splat-trai.md)
 - **2026-12-25** `[watchlist]` [From Restoration to Reconstruction: Rethinking 3D Gaussian Splatting for Underwater Scenes](../items/2026/12/25/r-20261225-0018--from-restoration-to-reconstruction-rethinking-3d-gaussian-sp.md)
@@ -422,13 +464,16 @@
 - **2026-12-18** `[watchlist]` [PuzzleGS: Learning Editable Texture Atlases from Object-Centric 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0021--puzzlegs-learning-editable-texture-atlases-from-object-centr.md)
 - **2026-12-18** `[watchlist]` [Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission](../items/2026/12/18/r-20261218-0003--efficient-conversion-of-3d-pbr-meshes-to-a-relightable-tripl.md)
 
-## `physics-interaction` (2)
+## `physics-interaction` (3)
 
+- **2026-12-31** `[watchlist]` [MoSt-GS: Physics-Based Monocular Reconstruction of Motion and Internal Stress with Gaussian Splatting](../items/2026/12/31/r-20261231-0005--most-gs-physics-based-monocular-reconstruction-of-motion-and.md)
 - **2026-12-18** `[watchlist]` [bhqanhuit/unsplat: From a 3DGS capture to a scene you control: an AI agent rebuilds it in Blender with per-object physics for Isaac Sim.](../items/2026/12/18/r-20261218-0103--bhqanhuit-unsplat-from-a-3dgs-capture-to-a-scene-you-control.md)
 - **2026-12-18** `[watchlist]` [Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling](../items/2026/12/18/r-20261218-0010--multi-part-triplane-based-gaussian-splatting-for-efficient-a.md)
 
-## `benchmarks-datasets` (17)
+## `benchmarks-datasets` (19)
 
+- **2026-12-31** `[watchlist]` [Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks](../items/2026/12/31/r-20261231-0015--evaluating-compression-techniques-for-3d-gaussian-splatting.md)
+- **2026-12-31** `[must-read]` [What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry](../items/2026/12/31/r-20261231-0002--what-honest-evaluation-changes-in-few-view-gaussian-splattin.md)
 - **2026-12-30** `[watchlist]` [Collaborative Multi-view Stereo and Three-dimensional Gaussian Splatting for Surface Reconstruction](../items/2026/12/30/r-20261230-0014--collaborative-multi-view-stereo-and-three-dimensional-gaussi.md)
 - **2026-12-30** `[watchlist]` [PanopticQuery: Unified Query-Time Reasoning for 4D Scenes](../items/2026/12/30/r-20261230-0011--panopticquery-unified-query-time-reasoning-for-4d-scenes.md)
 - **2026-12-30** `[watchlist]` [OmniRaindrop: A Comprehensive Benchmark for Dual-Focused Raindrop Removal under Day and Night Scenes](../items/2026/12/30/r-20261230-0010--omniraindrop-a-comprehensive-benchmark-for-dual-focused-rain.md)
@@ -447,8 +492,21 @@
 - **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-18** `[watchlist]` [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](../items/2026/12/18/r-20261218-0005--detailtune4d-a-plug-in-for-refining-local-detail-in-dynamic.md)
 
-## `ecosystem-tooling` (82)
+## `ecosystem-tooling` (95)
 
+- **2026-12-31** `[watchlist]` [Spatial Film 1.2.0 Brings Gaussian Splat Playscape to Meta Quest 3 and 3S via Mac AirStream](../items/2026/12/31/r-20261231-0035--spatial-film-1-2-0-brings-gaussian-splat-playscape-to-meta-q.md)
+- **2026-12-31** `[watchlist]` [XGRIDS LCC Web SDK v0.6.9 Adds Ghost Clipping Styles and Fixes Mali GPU Rendering](../items/2026/12/31/r-20261231-0034--xgrids-lcc-web-sdk-v0-6-9-adds-ghost-clipping-styles-and-fix.md)
+- **2026-12-31** `[watchlist]` [cskrren/Instant2DGS: Fast mesh reconstruction from calibrated images with 2D Gaussian splatting, GGGS refinement and CUDA TSDF. 0.5889 mm mean Chamfer on 15 DTU scans.](../items/2026/12/31/r-20261231-0033--cskrren-instant2dgs-fast-mesh-reconstruction-from-calibrated.md)
+- **2026-12-31** `[watchlist]` [Mistale/gausswerk: A modular toolbox for viewing, cleaning up and editing Gaussian splats](../items/2026/12/31/r-20261231-0032--mistale-gausswerk-a-modular-toolbox-for-viewing-cleaning-up.md)
+- **2026-12-31** `[watchlist]` [waltwildwest/wind-splat: A lossless, seekable C++ codec for animated 3D Gaussian splats. Includes WSP2–6 compression, Godot and Metal readers, and an interactive koi demo.](../items/2026/12/31/r-20261231-0031--waltwildwest-wind-splat-a-lossless-seekable-c-codec-for-anim.md)
+- **2026-12-31** `[watchlist]` [colmap/colmap PR #5469: Preserve border pixels in bilinear image warps](../items/2026/12/31/r-20261231-0029--colmap-colmap-pr-5469-preserve-border-pixels-in-bilinear-ima.md)
+- **2026-12-31** `[watchlist]` [colmap/colmap PR #5471: PatchMatch: Rotate without reallocating so that workers can share a GPU (GPU perf)](../items/2026/12/31/r-20261231-0028--colmap-colmap-pr-5471-patchmatch-rotate-without-reallocating.md)
+- **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #591: Clamp negative radicand in decode_quat to prevent NaN](../items/2026/12/31/r-20261231-0026--arthurbrussee-brush-pr-591-clamp-negative-radicand-in-decode.md)
+- **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #589: Load nerfstudio datasets with a PINHOLE camera model](../items/2026/12/31/r-20261231-0025--arthurbrussee-brush-pr-589-load-nerfstudio-datasets-with-a-p.md)
+- **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #595: Load COLMAP SIMPLE_FISHEYE and FISHEYE cameras](../items/2026/12/31/r-20261231-0024--arthurbrussee-brush-pr-595-load-colmap-simple-fisheye-and-fi.md)
+- **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #596: Keep the 3D-filter floor aligned when decimating for LOD](../items/2026/12/31/r-20261231-0023--arthurbrussee-brush-pr-596-keep-the-3d-filter-floor-aligned.md)
+- **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #593: Project thin-prism fisheye distortion on the equidistant plane, like COLMAP](../items/2026/12/31/r-20261231-0022--arthurbrussee-brush-pr-593-project-thin-prism-fisheye-distor.md)
+- **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #581: Keep the fisheye focal exact when the KB4 polynomial folds inside the image](../items/2026/12/31/r-20261231-0021--arthurbrussee-brush-pr-581-keep-the-fisheye-focal-exact-when.md)
 - **2026-12-29** `[watchlist]` [QuickZeck 1.3.5 adds 4D Gaussian splat playback and point cloud viewing](../items/2026/12/29/r-20261229-0008--quickzeck-1-3-5-adds-4d-gaussian-splat-playback-and-point-cl.md)
 - **2026-12-29** `[watchlist]` [Sony XYN adds browser Lab apps Spatial Scan Editor and Spatial Virtual Videographer for Gaussian splats](../items/2026/12/29/r-20261229-0007--sony-xyn-adds-browser-lab-apps-spatial-scan-editor-and-spati.md)
 - **2026-12-29** `[watchlist]` [colmap/colmap PR #5430: MVS: Initialize GpuMat pitch before allocation (fix)](../items/2026/12/29/r-20261229-0003--colmap-colmap-pr-5430-mvs-initialize-gpumat-pitch-before-all.md)

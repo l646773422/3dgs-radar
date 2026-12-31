@@ -10,17 +10,17 @@ relevance_score: 3.9
 target_projects: ["3d-pipeline"]
 tags: ["sfm-pose-free", "calibration", "reconstruction", "benchmarks-datasets"]
 url: "https://arxiv.org/abs/2611.16840"
-code_status: "none"
-code_url: null
-license: null
+code_status: "released"
+code_url: "https://github.com/KosmoResearch/Kosmo-GFM"
+license: "Apache-2.0"
 venue: null
 arxiv_id: null
 arxiv_version: null
-aliases: ["arxiv:2611.16840"]
+aliases: ["arxiv:2611.16840", "github_repo_id:1446839269"]
 related_ids: []
 sources: ["radiancefields.com@2026-12-25"]
 first_seen: "2026-12-25T05:49:46Z"
-last_seen: "2026-12-25T05:49:46Z"
+last_seen: "2026-12-31T05:47:51Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261225-0039` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2611.16840
-- **Code**: `none`
+- **Code**: https://github.com/KosmoResearch/Kosmo-GFM (`released`, license: `Apache-2.0`)
 
 ## One-Liner
 
@@ -49,3 +49,7 @@ arXiv:2611.16840v1（cs.CV，2026-11-12 提交；Hesai Kosmo 团队；Radiance F
 - arXiv 摘要页 (`2611.16840v1`, 2026-11-12): Kosmo-GFM 集成 GFM、PoseEngine 与 KosmoWorld 监督；GFM 预测相机参数、深度、跨视角对应与动态 3D 点，PoseEngine 结合几何优化恢复场景级位姿/几何供 3D/4DGS 下游。
 - arXiv 摘要: SpatialBench Sparse/Medium 上最低 AbsRel 与最高相对位姿 AUC@5°；PoseEngine 在 34 场景上 1/3/5° 场景平均 pose AUC 最高，累计 14.07h（约 GLUEMAP 69.67h 的 20%），Flash 混精 2.62h。
 - Radiance Fields（Dec 24, 2026）: KosmoWorld 真实数据使 Sparse/Medium 深度误差降 26.2%/19.7%、相对位姿 AUC@5° 54.2→57.3 / 53.7→58.2；推理代码公开、权重非商用、KosmoWorld 未发布；项目页 kosmoresearch.github.io/Kosmo-GFM。
+
+## Updates
+
+- **2026-12-31 [code_released]**: code_released：KosmoResearch/Kosmo-GFM 作为 2611.16840 实质代码登记（Apache-2.0，96 代码文件，47 stars）；原条目由 3.9 观察上调至 4.0；此前报道称模型权重为非商用许可、KosmoWorld 未发布，本次未深读 README。 ([link](https://github.com/KosmoResearch/Kosmo-GFM))

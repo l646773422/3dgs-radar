@@ -2,6 +2,9 @@
 
 | Date | Title | Projects | Code | Depth | Score |
 |---|---|---|---|---|---|
+| 2026-12-31 | [What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry](../items/2026/12/31/r-20261231-0002--what-honest-evaluation-changes-in-few-view-gaussian-splattin.md) | `3d-pipeline` | `none` | `deep` | 4.3 |
+| 2026-12-31 | [Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting](../items/2026/12/31/r-20261231-0003--patronus-lighting-as-geometric-supervision-for-3d-gaussian-s.md) | `3d-pipeline` | `released` | `deep` | 4.2 |
+| 2026-12-31 | [Completion-Aware Compression for Progressive 3D Gaussian Splatting](../items/2026/12/31/r-20261231-0017--completion-aware-compression-for-progressive-3d-gaussian-spl.md) | `4dgs-spatial-platform, 3d-pipeline` | `none` | `deep` | 4.0 |
 | 2026-12-30 | [Structure-from-Motion by Looping a Feedforward Transformer](../items/2026/12/30/r-20261230-0016--structure-from-motion-by-looping-a-feedforward-transformer.md) | `3d-pipeline` | `released` | `deep` | 4.5 |
 | 2026-12-30 | [The Camera That Never Moved: How Wrong Focal Lengths Create False Motion in Feed-Forward 3D Models](../items/2026/12/30/r-20261230-0007--the-camera-that-never-moved-how-wrong-focal-lengths-create-f.md) | `3d-pipeline` | `none` | `deep` | 4.1 |
 | 2026-12-29 | [harryzhangzhx/FlashSfM: Structure from motion in CUDA: photos to camera poses in a fraction of a second, and to trained 3D Gaussians in about one second](../items/2026/12/29/r-20261229-0006--harryzhangzhx-flashsfm-structure-from-motion-in-cuda-photos.md) | `3d-pipeline` | `released` | `deep` | 4.2 |
@@ -17,7 +20,7 @@
 | 2026-12-24 | [DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction](../items/2026/12/24/r-20261224-0006--dmap-efficient-dense-matching-and-bundle-adjustment-for-accu.md) | `3d-pipeline` | `released` | `deep` | 4.6 |
 | 2026-12-24 | [On-Demand Feed-Forward 4D Gaussian Splatting](../items/2026/12/24/r-20261224-0023--on-demand-feed-forward-4d-gaussian-splatting.md) | `4dgs-spatial-platform, 3d-pipeline` | `none` | `abstract` | 4.1 |
 | 2026-12-23 | [Progressive 4D Gaussian Splatting for Dynamic Scene Rendering](../items/2026/12/23/r-20261223-0022--progressive-4d-gaussian-splatting-for-dynamic-scene-renderin.md) | `4dgs-spatial-platform, 3d-pipeline` | `none` | `abstract` | 4.1 |
-| 2026-12-22 | [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](../items/2026/12/22/r-20261222-0001--worldmirror-3-scalable-feed-forward-3d-reconstruction-with-g.md) | `3d-pipeline` | `placeholder` | `deep` | 4.6 |
+| 2026-12-22 | [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](../items/2026/12/22/r-20261222-0001--worldmirror-3-scalable-feed-forward-3d-reconstruction-with-g.md) | `3d-pipeline` | `released` | `deep` | 4.6 |
 | 2026-12-21 | [InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training](../items/2026/12/21/r-20261221-0009--instantgs-redesigning-3d-gaussian-splatting-for-subsecond-tr.md) | `3d-pipeline, 4dgs-spatial-platform` | `placeholder` | `deep` | 4.7 |
 | 2026-12-21 | [LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning](../items/2026/12/21/r-20261221-0015--locosplat-real-time-feed-forward-3d-gaussian-splatting-with.md) | `3d-pipeline, 4dgs-spatial-platform` | `none` | `deep` | 4.6 |
 | 2026-12-21 | [VGGT-$\mu$: Lightweight Relative Pose Regression at Scale](../items/2026/12/21/r-20261221-0018--vggt-mu-lightweight-relative-pose-regression-at-scale.md) | `3d-pipeline` | `released` | `deep` | 4.5 |
