@@ -2,6 +2,8 @@
 
 | Date | Title | Projects | Code | Depth | Score |
 |---|---|---|---|---|---|
+| 2027-01-01 | [ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction](../items/2027/01/01/r-20270101-0002--consca-context-aware-scale-estimation-for-long-horizon-monoc.md) | `3d-pipeline` | `none` | `deep` | 4.2 |
+| 2027-01-01 | [Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping](../items/2027/01/01/r-20270101-0001--online-instant2dgs-persistent-oriented-and-transactional-2d.md) | `3d-pipeline` | `none` | `deep` | 4.1 |
 | 2026-12-31 | [What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry](../items/2026/12/31/r-20261231-0002--what-honest-evaluation-changes-in-few-view-gaussian-splattin.md) | `3d-pipeline` | `none` | `deep` | 4.3 |
 | 2026-12-31 | [Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting](../items/2026/12/31/r-20261231-0003--patronus-lighting-as-geometric-supervision-for-3d-gaussian-s.md) | `3d-pipeline` | `released` | `deep` | 4.2 |
 | 2026-12-31 | [Completion-Aware Compression for Progressive 3D Gaussian Splatting](../items/2026/12/31/r-20261231-0017--completion-aware-compression-for-progressive-3d-gaussian-spl.md) | `4dgs-spatial-platform, 3d-pipeline` | `none` | `deep` | 4.0 |

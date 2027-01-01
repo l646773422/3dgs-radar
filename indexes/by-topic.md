@@ -1,7 +1,11 @@
 # Index by Topic
 
-## `calibration` (48)
+## `calibration` (52)
 
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #597: Handle perspective lens distortion that folds inside the image](../items/2027/01/01/r-20270101-0011--arthurbrussee-brush-pr-597-handle-perspective-lens-distortio.md)
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #602: Test camera projections against COLMAP](../items/2027/01/01/r-20270101-0010--arthurbrussee-brush-pr-602-test-camera-projections-against-c.md)
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #599: Read nerfstudio lens intrinsics the way they are written](../items/2027/01/01/r-20270101-0009--arthurbrussee-brush-pr-599-read-nerfstudio-lens-intrinsics-t.md)
+- **2027-01-01** `[must-read]` [ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction](../items/2027/01/01/r-20270101-0002--consca-context-aware-scale-estimation-for-long-horizon-monoc.md)
 - **2026-12-31** `[watchlist]` [colmap/colmap PR #5469: Preserve border pixels in bilinear image warps](../items/2026/12/31/r-20261231-0029--colmap-colmap-pr-5469-preserve-border-pixels-in-bilinear-ima.md)
 - **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #589: Load nerfstudio datasets with a PINHOLE camera model](../items/2026/12/31/r-20261231-0025--arthurbrussee-brush-pr-589-load-nerfstudio-datasets-with-a-p.md)
 - **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #595: Load COLMAP SIMPLE_FISHEYE and FISHEYE cameras](../items/2026/12/31/r-20261231-0024--arthurbrussee-brush-pr-595-load-colmap-simple-fisheye-and-fi.md)
@@ -51,8 +55,10 @@
 - **2026-12-18** `[watchlist]` [AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0025--autocolmap-an-agentic-harness-for-tuning-sfm-in-3d-gaussian.md)
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 
-## `sfm-pose-free` (44)
+## `sfm-pose-free` (46)
 
+- **2027-01-01** `[watchlist]` [Where to Focus Matters: Cubic Unfolding Interaction for Efficient Semi-Dense Feature Matching](../items/2027/01/01/r-20270101-0003--where-to-focus-matters-cubic-unfolding-interaction-for-effic.md)
+- **2027-01-01** `[must-read]` [ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction](../items/2027/01/01/r-20270101-0002--consca-context-aware-scale-estimation-for-long-horizon-monoc.md)
 - **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #593: Project thin-prism fisheye distortion on the equidistant plane, like COLMAP](../items/2026/12/31/r-20261231-0022--arthurbrussee-brush-pr-593-project-thin-prism-fisheye-distor.md)
 - **2026-12-31** `[watchlist]` [SLALOM: Streaming Localization And Long-term Object Mapping from Video](../items/2026/12/31/r-20261231-0020--slalom-streaming-localization-and-long-term-object-mapping-f.md)
 - **2026-12-31** `[watchlist]` [CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction](../items/2026/12/31/r-20261231-0014--cosplat-complementary-surface-geometry-learning-for-generali.md)
@@ -98,8 +104,14 @@
 - **2026-12-18** `[watchlist]` [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](../items/2026/12/18/r-20261218-0014--flowsplat-global-gaussian-allocation-for-sparse-view-reconst.md)
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 
-## `reconstruction` (87)
+## `reconstruction` (93)
 
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #600: Place random splats in front of their camera](../items/2027/01/01/r-20270101-0013--arthurbrussee-brush-pr-600-place-random-splats-in-front-of-t.md)
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #601: Share one shuffled view order across dataloader tasks](../items/2027/01/01/r-20270101-0012--arthurbrussee-brush-pr-601-share-one-shuffled-view-order-acr.md)
+- **2027-01-01** `[watchlist]` [TRACE: High-Fidelity 3D Scene Editing via Tangible Reconstruction and Geometry-Aligned Contextual Video Masking](../items/2027/01/01/r-20270101-0005--trace-high-fidelity-3d-scene-editing-via-tangible-reconstruc.md)
+- **2027-01-01** `[watchlist]` [Where to Focus Matters: Cubic Unfolding Interaction for Efficient Semi-Dense Feature Matching](../items/2027/01/01/r-20270101-0003--where-to-focus-matters-cubic-unfolding-interaction-for-effic.md)
+- **2027-01-01** `[must-read]` [ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction](../items/2027/01/01/r-20270101-0002--consca-context-aware-scale-estimation-for-long-horizon-monoc.md)
+- **2027-01-01** `[must-read]` [Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping](../items/2027/01/01/r-20270101-0001--online-instant2dgs-persistent-oriented-and-transactional-2d.md)
 - **2026-12-31** `[watchlist]` [cskrren/Instant2DGS: Fast mesh reconstruction from calibrated images with 2D Gaussian splatting, GGGS refinement and CUDA TSDF. 0.5889 mm mean Chamfer on 15 DTU scans.](../items/2026/12/31/r-20261231-0033--cskrren-instant2dgs-fast-mesh-reconstruction-from-calibrated.md)
 - **2026-12-31** `[watchlist]` [colmap/colmap PR #5471: PatchMatch: Rotate without reallocating so that workers can share a GPU (GPU perf)](../items/2026/12/31/r-20261231-0028--colmap-colmap-pr-5471-patchmatch-rotate-without-reallocating.md)
 - **2026-12-31** `[watchlist]` [SLALOM: Streaming Localization And Long-term Object Mapping from Video](../items/2026/12/31/r-20261231-0020--slalom-streaming-localization-and-long-term-object-mapping-f.md)
@@ -226,8 +238,11 @@
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 - **2026-12-18** `[watchlist]` [Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression](../items/2026/12/18/r-20261218-0002--coordinate-reshaped-triplane-video-representation-for-dynami.md)
 
-## `rendering-optimization` (63)
+## `rendering-optimization` (66)
 
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #604: Add an opt-in CUDA backend](../items/2027/01/01/r-20270101-0008--arthurbrussee-brush-pr-604-add-an-opt-in-cuda-backend.md)
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #605: Launch kernels unchecked](../items/2027/01/01/r-20270101-0007--arthurbrussee-brush-pr-605-launch-kernels-unchecked.md)
+- **2027-01-01** `[must-read]` [Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping](../items/2027/01/01/r-20270101-0001--online-instant2dgs-persistent-oriented-and-transactional-2d.md)
 - **2026-12-31** `[watchlist]` [Spatial Film 1.2.0 Brings Gaussian Splat Playscape to Meta Quest 3 and 3S via Mac AirStream](../items/2026/12/31/r-20261231-0035--spatial-film-1-2-0-brings-gaussian-splat-playscape-to-meta-q.md)
 - **2026-12-31** `[watchlist]` [XGRIDS LCC Web SDK v0.6.9 Adds Ghost Clipping Styles and Fixes Mali GPU Rendering](../items/2026/12/31/r-20261231-0034--xgrids-lcc-web-sdk-v0-6-9-adds-ghost-clipping-styles-and-fix.md)
 - **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #596: Keep the 3D-filter floor aligned when decimating for LOD](../items/2026/12/31/r-20261231-0023--arthurbrussee-brush-pr-596-keep-the-3d-filter-floor-aligned.md)
@@ -419,8 +434,9 @@
 - **2026-12-18** `[watchlist]` [PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields](../items/2026/12/18/r-20261218-0028--pnfsurf-gaussian-surface-reconstruction-guided-by-projective.md)
 - **2026-12-18** `[watchlist]` [RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](../items/2026/12/18/r-20261218-0019--rasplat-reliability-aware-gaussian-splatting-for-generalizab.md)
 
-## `segmentation-editing` (15)
+## `segmentation-editing` (16)
 
+- **2027-01-01** `[watchlist]` [TRACE: High-Fidelity 3D Scene Editing via Tangible Reconstruction and Geometry-Aligned Contextual Video Masking](../items/2027/01/01/r-20270101-0005--trace-high-fidelity-3d-scene-editing-via-tangible-reconstruc.md)
 - **2026-12-31** `[watchlist]` [Mistale/gausswerk: A modular toolbox for viewing, cleaning up and editing Gaussian splats](../items/2026/12/31/r-20261231-0032--mistale-gausswerk-a-modular-toolbox-for-viewing-cleaning-up.md)
 - **2026-12-30** `[watchlist]` [PanopticQuery: Unified Query-Time Reasoning for 4D Scenes](../items/2026/12/30/r-20261230-0011--panopticquery-unified-query-time-reasoning-for-4d-scenes.md)
 - **2026-12-30** `[watchlist]` [SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing](../items/2026/12/30/r-20261230-0002--surfinst-gs-surface-aligned-contrastive-instance-gaussian-sp.md)
@@ -492,8 +508,15 @@
 - **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-18** `[watchlist]` [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](../items/2026/12/18/r-20261218-0005--detailtune4d-a-plug-in-for-refining-local-detail-in-dynamic.md)
 
-## `ecosystem-tooling` (95)
+## `ecosystem-tooling` (102)
 
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #600: Place random splats in front of their camera](../items/2027/01/01/r-20270101-0013--arthurbrussee-brush-pr-600-place-random-splats-in-front-of-t.md)
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #601: Share one shuffled view order across dataloader tasks](../items/2027/01/01/r-20270101-0012--arthurbrussee-brush-pr-601-share-one-shuffled-view-order-acr.md)
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #597: Handle perspective lens distortion that folds inside the image](../items/2027/01/01/r-20270101-0011--arthurbrussee-brush-pr-597-handle-perspective-lens-distortio.md)
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #602: Test camera projections against COLMAP](../items/2027/01/01/r-20270101-0010--arthurbrussee-brush-pr-602-test-camera-projections-against-c.md)
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #599: Read nerfstudio lens intrinsics the way they are written](../items/2027/01/01/r-20270101-0009--arthurbrussee-brush-pr-599-read-nerfstudio-lens-intrinsics-t.md)
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #604: Add an opt-in CUDA backend](../items/2027/01/01/r-20270101-0008--arthurbrussee-brush-pr-604-add-an-opt-in-cuda-backend.md)
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #605: Launch kernels unchecked](../items/2027/01/01/r-20270101-0007--arthurbrussee-brush-pr-605-launch-kernels-unchecked.md)
 - **2026-12-31** `[watchlist]` [Spatial Film 1.2.0 Brings Gaussian Splat Playscape to Meta Quest 3 and 3S via Mac AirStream](../items/2026/12/31/r-20261231-0035--spatial-film-1-2-0-brings-gaussian-splat-playscape-to-meta-q.md)
 - **2026-12-31** `[watchlist]` [XGRIDS LCC Web SDK v0.6.9 Adds Ghost Clipping Styles and Fixes Mali GPU Rendering](../items/2026/12/31/r-20261231-0034--xgrids-lcc-web-sdk-v0-6-9-adds-ghost-clipping-styles-and-fix.md)
 - **2026-12-31** `[watchlist]` [cskrren/Instant2DGS: Fast mesh reconstruction from calibrated images with 2D Gaussian splatting, GGGS refinement and CUDA TSDF. 0.5889 mm mean Chamfer on 15 DTU scans.](../items/2026/12/31/r-20261231-0033--cskrren-instant2dgs-fast-mesh-reconstruction-from-calibrated.md)

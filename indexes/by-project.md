@@ -2,6 +2,16 @@
 
 ## 3d-pipeline (`3d-pipeline`)
 
+- **2027-01-01** `[must-read]` [ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction](../items/2027/01/01/r-20270101-0002--consca-context-aware-scale-estimation-for-long-horizon-monoc.md)
+- **2027-01-01** `[must-read]` [Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping](../items/2027/01/01/r-20270101-0001--online-instant2dgs-persistent-oriented-and-transactional-2d.md)
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #597: Handle perspective lens distortion that folds inside the image](../items/2027/01/01/r-20270101-0011--arthurbrussee-brush-pr-597-handle-perspective-lens-distortio.md)
+- **2027-01-01** `[watchlist]` [Where to Focus Matters: Cubic Unfolding Interaction for Efficient Semi-Dense Feature Matching](../items/2027/01/01/r-20270101-0003--where-to-focus-matters-cubic-unfolding-interaction-for-effic.md)
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #601: Share one shuffled view order across dataloader tasks](../items/2027/01/01/r-20270101-0012--arthurbrussee-brush-pr-601-share-one-shuffled-view-order-acr.md)
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #600: Place random splats in front of their camera](../items/2027/01/01/r-20270101-0013--arthurbrussee-brush-pr-600-place-random-splats-in-front-of-t.md)
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #599: Read nerfstudio lens intrinsics the way they are written](../items/2027/01/01/r-20270101-0009--arthurbrussee-brush-pr-599-read-nerfstudio-lens-intrinsics-t.md)
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #604: Add an opt-in CUDA backend](../items/2027/01/01/r-20270101-0008--arthurbrussee-brush-pr-604-add-an-opt-in-cuda-backend.md)
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #605: Launch kernels unchecked](../items/2027/01/01/r-20270101-0007--arthurbrussee-brush-pr-605-launch-kernels-unchecked.md)
+- **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #602: Test camera projections against COLMAP](../items/2027/01/01/r-20270101-0010--arthurbrussee-brush-pr-602-test-camera-projections-against-c.md)
 - **2026-12-31** `[must-read]` [What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry](../items/2026/12/31/r-20261231-0002--what-honest-evaluation-changes-in-few-view-gaussian-splattin.md)
 - **2026-12-31** `[must-read]` [Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting](../items/2026/12/31/r-20261231-0003--patronus-lighting-as-geometric-supervision-for-3d-gaussian-s.md)
 - **2026-12-31** `[must-read]` [Completion-Aware Compression for Progressive 3D Gaussian Splatting](../items/2026/12/31/r-20261231-0017--completion-aware-compression-for-progressive-3d-gaussian-spl.md)
@@ -131,6 +141,7 @@
 
 ## 4DGS-Spatial-Platform (`4dgs-spatial-platform`)
 
+- **2027-01-01** `[watchlist]` [TRACE: High-Fidelity 3D Scene Editing via Tangible Reconstruction and Geometry-Aligned Contextual Video Masking](../items/2027/01/01/r-20270101-0005--trace-high-fidelity-3d-scene-editing-via-tangible-reconstruc.md)
 - **2026-12-31** `[must-read]` [Completion-Aware Compression for Progressive 3D Gaussian Splatting](../items/2026/12/31/r-20261231-0017--completion-aware-compression-for-progressive-3d-gaussian-spl.md)
 - **2026-12-31** `[watchlist]` [waltwildwest/wind-splat: A lossless, seekable C++ codec for animated 3D Gaussian splats. Includes WSP2–6 compression, Godot and Metal readers, and an interactive koi demo.](../items/2026/12/31/r-20261231-0031--waltwildwest-wind-splat-a-lossless-seekable-c-codec-for-anim.md)
 - **2026-12-31** `[watchlist]` [Mistale/gausswerk: A modular toolbox for viewing, cleaning up and editing Gaussian splats](../items/2026/12/31/r-20261231-0032--mistale-gausswerk-a-modular-toolbox-for-viewing-cleaning-up.md)
