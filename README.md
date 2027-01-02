@@ -6,7 +6,7 @@ Daily automated research, open-source ecosystem, and engineering radar for **3D 
 
 <!-- RADAR:LATEST:START -->
 ## Latest Reports
-- Daily Digest: [2027-01-01](digests/2027-01-01.md)
+- Daily Digest: [2027-01-02](digests/2027-01-02.md)
 - Weekly Rollup: [2026-W52](weekly/2026-W52.md)
 - Indexes: [Must-Read](indexes/must-read.md) · [By Project](indexes/by-project.md) · [By Topic](indexes/by-topic.md)
 <!-- RADAR:LATEST:END -->

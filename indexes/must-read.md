@@ -2,6 +2,8 @@
 
 | Date | Title | Projects | Code | Depth | Score |
 |---|---|---|---|---|---|
+| 2027-01-02 | [colmap/colmap PR #5492: cuNLS: Support all robust loss functions and local/global mapper BA](../items/2027/01/02/r-20270102-0004--colmap-colmap-pr-5492-cunls-support-all-robust-loss-function.md) | `3d-pipeline` | `released` | `deep` | 4.2 |
+| 2027-01-02 | [ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting](../items/2027/01/02/r-20270102-0001--acgaussian-atlas-compressed-object-semantics-for-3d-gaussian.md) | `3d-pipeline, 4dgs-spatial-platform` | `released` | `deep` | 4.1 |
 | 2027-01-01 | [ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction](../items/2027/01/01/r-20270101-0002--consca-context-aware-scale-estimation-for-long-horizon-monoc.md) | `3d-pipeline` | `none` | `deep` | 4.2 |
 | 2027-01-01 | [Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping](../items/2027/01/01/r-20270101-0001--online-instant2dgs-persistent-oriented-and-transactional-2d.md) | `3d-pipeline` | `none` | `deep` | 4.1 |
 | 2026-12-31 | [What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry](../items/2026/12/31/r-20261231-0002--what-honest-evaluation-changes-in-few-view-gaussian-splattin.md) | `3d-pipeline` | `none` | `deep` | 4.3 |

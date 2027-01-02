@@ -18,9 +18,9 @@ arxiv_id: null
 arxiv_version: null
 aliases: ["github_repo_id:1516025627", "url:https://github.com/waltwildwest/wind-splat"]
 related_ids: []
-sources: ["github_radar@2026-12-31", "github_radar@2027-01-01"]
+sources: ["github_radar@2026-12-31", "github_radar@2027-01-01", "github_radar@2027-01-02"]
 first_seen: "2026-12-31T05:47:51Z"
-last_seen: "2027-01-01T05:45:28Z"
+last_seen: "2027-01-02T05:50:16Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---

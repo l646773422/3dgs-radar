@@ -2,6 +2,14 @@
 
 ## 3d-pipeline (`3d-pipeline`)
 
+- **2027-01-02** `[must-read]` [colmap/colmap PR #5492: cuNLS: Support all robust loss functions and local/global mapper BA](../items/2027/01/02/r-20270102-0004--colmap-colmap-pr-5492-cunls-support-all-robust-loss-function.md)
+- **2027-01-02** `[must-read]` [ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting](../items/2027/01/02/r-20270102-0001--acgaussian-atlas-compressed-object-semantics-for-3d-gaussian.md)
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5482: FeatureExtraction: Parallelize image decoding and resizing across worker threads](../items/2027/01/02/r-20270102-0002--colmap-colmap-pr-5482-featureextraction-parallelize-image-de.md)
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5488: cuNLS: Support two-block 12/16-param models, EUCM, and camera parameter bounds](../items/2027/01/02/r-20270102-0006--colmap-colmap-pr-5488-cunls-support-two-block-12-16-param-mo.md)
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5487: cuNLS: Add dynamic 6/9 Schur tangent dispatch and OPENCV / OPENCV_FISHEYE models](../items/2027/01/02/r-20270102-0007--colmap-colmap-pr-5487-cunls-add-dynamic-6-9-schur-tangent-di.md)
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5490: sensor/cuNLS: Share host/device scalar camera projection kernels](../items/2027/01/02/r-20270102-0005--colmap-colmap-pr-5490-sensor-cunls-share-host-device-scalar.md)
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5486: cuNLS: Support <=6-param camera models, constant rigs, and BA interface tests](../items/2027/01/02/r-20270102-0008--colmap-colmap-pr-5486-cunls-support-6-param-camera-models-co.md)
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5495: cuNLS/Ceres: Share prior, bounds, seam-wrap, and Geman-McClure helpers](../items/2027/01/02/r-20270102-0003--colmap-colmap-pr-5495-cunls-ceres-share-prior-bounds-seam-wr.md)
 - **2027-01-01** `[must-read]` [ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction](../items/2027/01/01/r-20270101-0002--consca-context-aware-scale-estimation-for-long-horizon-monoc.md)
 - **2027-01-01** `[must-read]` [Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping](../items/2027/01/01/r-20270101-0001--online-instant2dgs-persistent-oriented-and-transactional-2d.md)
 - **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #597: Handle perspective lens distortion that folds inside the image](../items/2027/01/01/r-20270101-0011--arthurbrussee-brush-pr-597-handle-perspective-lens-distortio.md)
@@ -141,6 +149,7 @@
 
 ## 4DGS-Spatial-Platform (`4dgs-spatial-platform`)
 
+- **2027-01-02** `[must-read]` [ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting](../items/2027/01/02/r-20270102-0001--acgaussian-atlas-compressed-object-semantics-for-3d-gaussian.md)
 - **2027-01-01** `[watchlist]` [TRACE: High-Fidelity 3D Scene Editing via Tangible Reconstruction and Geometry-Aligned Contextual Video Masking](../items/2027/01/01/r-20270101-0005--trace-high-fidelity-3d-scene-editing-via-tangible-reconstruc.md)
 - **2026-12-31** `[must-read]` [Completion-Aware Compression for Progressive 3D Gaussian Splatting](../items/2026/12/31/r-20261231-0017--completion-aware-compression-for-progressive-3d-gaussian-spl.md)
 - **2026-12-31** `[watchlist]` [waltwildwest/wind-splat: A lossless, seekable C++ codec for animated 3D Gaussian splats. Includes WSP2–6 compression, Godot and Metal readers, and an interactive koi demo.](../items/2026/12/31/r-20261231-0031--waltwildwest-wind-splat-a-lossless-seekable-c-codec-for-anim.md)

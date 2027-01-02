@@ -11,16 +11,16 @@ target_projects: ["3d-pipeline"]
 tags: ["reconstruction", "rendering-optimization"]
 url: "https://arxiv.org/abs/2612.42213"
 code_status: "none"
-code_url: null
-license: null
+code_url: "https://github.com/Z-L-D/comfyui-zld"
+license: "Apache-2.0"
 venue: null
 arxiv_id: "2612.42213"
 arxiv_version: null
-aliases: ["arxiv:2612.42213", "url:https://huggingface.co/papers/2612.42213"]
+aliases: ["arxiv:2612.42213", "url:https://huggingface.co/papers/2612.42213", "github_repo_id:1164744280"]
 related_ids: []
 sources: ["huggingface_daily@2026-12-29"]
 first_seen: "2026-12-29T05:45:04Z"
-last_seen: "2026-12-29T05:45:04Z"
+last_seen: "2027-01-02T05:50:16Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261229-0001` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2612.42213
-- **Code**: `none`
+- **Code**: https://github.com/Z-L-D/comfyui-zld (`none`, license: `Apache-2.0`)
 
 ## One-Liner
 
@@ -50,3 +50,7 @@ TerraWeld（四川大学、腾讯等）面向 3D 世界生成，将稀疏生成�
 - arXiv HTML 2612.42213：TerraInit 基于 SplatAnything 前馈高斯架构与 2DGS 思路，以深度与内参计算每像素表面足迹锚定高斯尺度/朝向；训练用冻结 WorldMirror 2.0 预测深度而非真值深度。
 - arXiv HTML 2612.42213：TerraFix 为单步参考条件扩散 Transformer，3D Spot-Welding 在每个采样位置渲染多方向视图并多次更新高斯，用修复渲染作唯一图像监督；摘要称 50 场景上视觉质量/美学分数更高、跟踪与光流循环误差更低。
 - arXiv abs 页面：项目页 https://ealicesora.github.io/TerraWeld/，正文未见代码仓库链接，候选检测 detected_github_urls 为空。
+
+## Updates
+
+- **2027-01-02 [code_released]**: code_released 事件命中 Z-L-D/comfyui-zld（Apache-2.0，36 stars，152 代码文件），但水合 README/元数据确认其为通用 ComfyUI 节点集合（视频/图像生成引导、采样器等），未提及 TerraWeld 或 arXiv 2612.42213，非官方代码；本条维持 code_status=none、watchlist 3.3，TerraWeld 仍待官方代码发布。 ([link](https://github.com/Z-L-D/comfyui-zld))

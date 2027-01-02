@@ -10,17 +10,17 @@ relevance_score: 4.5
 target_projects: ["4dgs-spatial-platform", "3d-pipeline"]
 tags: ["4dgs-dynamic", "compression-formats", "reconstruction", "sfm-pose-free"]
 url: "https://arxiv.org/abs/2612.40687"
-code_status: "none"
-code_url: null
+code_status: "placeholder"
+code_url: "https://github.com/Vincentqyw/cv-arxiv-daily"
 license: null
 venue: null
 arxiv_id: "2612.40687"
-arxiv_version: 1
+arxiv_version: 2
 aliases: ["arxiv:2612.40687"]
 related_ids: []
 sources: ["arxiv_rss@2026-12-25"]
 first_seen: "2026-12-25T05:49:46Z"
-last_seen: "2026-12-25T05:49:46Z"
+last_seen: "2027-01-02T05:50:16Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261225-0004` | **Kind**: `paper` | **Status**: `must-read` (`high_impact_direct_fit`)
 - **Link**: https://arxiv.org/abs/2612.40687
-- **Code**: `none`
+- **Code**: https://github.com/Vincentqyw/cv-arxiv-daily (`placeholder`, license: `unknown`)
 
 ## One-Liner
 
@@ -50,3 +50,7 @@ arXiv:2612.40687v1（cs.CV，2026-12-25；延世大学与 ETRI）提出 pose-fre
 - arXiv HTML 全文 (`2612.40687v1`): 针对未标定同步多视角视频的 pose-free 前馈 4DGS；自回归分 chunk 处理，以参考 chunk 与前一 chunk 的 KV cache 维护跨 chunk 一致性，并复用首 chunk 相机参数统一坐标系。
 - 全文 §3.3: 几何与外观分支解耦（DA3 深度反投影定位 + 外观分支预测 SH/尺度/旋转/不透明度，每 2×2 像素 patch 一个高斯），双向线/角速度与非对称时间半径衰减建模运动与可见性。
 - 全文 §3.5 与引言: 借鉴视频压缩预测-校正，按重建误差在 chunk 内/跨 chunk 复用高斯、仅误差处分配新高斯；N3DV/ExoRecon 较 NoPo4D 高斯少 95.2%/93%、PSNR 高 0.53/1.82 dB，N3DV chunk 边界抖动下降（SSIM/LPIPS 略降）。
+
+## Updates
+
+- **2027-01-02 [arxiv_revision]**: 里程碑：Compact and Unified Feed-Forward 4D Gaussian Splatting（2612.40687）更新至 arXiv v2；本次仅得片段，未深读修订内容，维持 must-read 4.5。 ([link](https://arxiv.org/abs/2612.40687v2))

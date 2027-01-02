@@ -10,17 +10,17 @@ relevance_score: 2.6
 target_projects: ["3d-pipeline"]
 tags: ["segmentation-editing", "reconstruction"]
 url: "https://arxiv.org/abs/2612.40864"
-code_status: "none"
-code_url: null
+code_status: "placeholder"
+code_url: "https://github.com/Vincentqyw/cv-arxiv-daily"
 license: null
 venue: null
 arxiv_id: "2612.40864"
-arxiv_version: 1
+arxiv_version: 2
 aliases: ["arxiv:2612.40864"]
 related_ids: []
 sources: ["arxiv_rss@2026-12-25"]
 first_seen: "2026-12-25T05:49:46Z"
-last_seen: "2026-12-25T05:49:46Z"
+last_seen: "2027-01-02T05:50:16Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261225-0006` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2612.40864
-- **Code**: `none`
+- **Code**: https://github.com/Vincentqyw/cv-arxiv-daily (`placeholder`, license: `unknown`)
 
 ## One-Liner
 
@@ -48,3 +48,7 @@ arXiv:2612.40864v1（cs.CV，2026-12-25）面向 UAV 影像近实时语义 TDOM�
 - **Read Depth**: `abstract`
 - arXiv 摘要 (`2612.40864`): 集成在线 SfM、增量 3DGS 与 2D 开放词汇分割；以可靠性加权映射传播语义标签、多视角融合增量更新高斯语义状态，并用启发式剔除过大尺度/视角支持不足的高斯。
 - arXiv 摘要: 在室内场景有竞争力，在大规模 UAV 场景的语义精度与逐图延迟上持续优于已有方法；项目页 semantic-atdom.pages.dev/，未见代码链接。
+
+## Updates
+
+- **2027-01-02 [arxiv_revision]**: 里程碑：Semantic-ATDOM（2612.40864）更新至 arXiv v2；未深读修订内容，UAV 遥感场景仍属降优先级，维持 watchlist 2.6。 ([link](https://arxiv.org/abs/2612.40864v2))

@@ -1,7 +1,13 @@
 # Index by Topic
 
-## `calibration` (52)
+## `calibration` (58)
 
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5486: cuNLS: Support <=6-param camera models, constant rigs, and BA interface tests](../items/2027/01/02/r-20270102-0008--colmap-colmap-pr-5486-cunls-support-6-param-camera-models-co.md)
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5487: cuNLS: Add dynamic 6/9 Schur tangent dispatch and OPENCV / OPENCV_FISHEYE models](../items/2027/01/02/r-20270102-0007--colmap-colmap-pr-5487-cunls-add-dynamic-6-9-schur-tangent-di.md)
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5488: cuNLS: Support two-block 12/16-param models, EUCM, and camera parameter bounds](../items/2027/01/02/r-20270102-0006--colmap-colmap-pr-5488-cunls-support-two-block-12-16-param-mo.md)
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5490: sensor/cuNLS: Share host/device scalar camera projection kernels](../items/2027/01/02/r-20270102-0005--colmap-colmap-pr-5490-sensor-cunls-share-host-device-scalar.md)
+- **2027-01-02** `[must-read]` [colmap/colmap PR #5492: cuNLS: Support all robust loss functions and local/global mapper BA](../items/2027/01/02/r-20270102-0004--colmap-colmap-pr-5492-cunls-support-all-robust-loss-function.md)
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5495: cuNLS/Ceres: Share prior, bounds, seam-wrap, and Geman-McClure helpers](../items/2027/01/02/r-20270102-0003--colmap-colmap-pr-5495-cunls-ceres-share-prior-bounds-seam-wr.md)
 - **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #597: Handle perspective lens distortion that folds inside the image](../items/2027/01/01/r-20270101-0011--arthurbrussee-brush-pr-597-handle-perspective-lens-distortio.md)
 - **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #602: Test camera projections against COLMAP](../items/2027/01/01/r-20270101-0010--arthurbrussee-brush-pr-602-test-camera-projections-against-c.md)
 - **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #599: Read nerfstudio lens intrinsics the way they are written](../items/2027/01/01/r-20270101-0009--arthurbrussee-brush-pr-599-read-nerfstudio-lens-intrinsics-t.md)
@@ -55,8 +61,9 @@
 - **2026-12-18** `[watchlist]` [AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting](../items/2026/12/18/r-20261218-0025--autocolmap-an-agentic-harness-for-tuning-sfm-in-3d-gaussian.md)
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 
-## `sfm-pose-free` (46)
+## `sfm-pose-free` (47)
 
+- **2027-01-02** `[must-read]` [colmap/colmap PR #5492: cuNLS: Support all robust loss functions and local/global mapper BA](../items/2027/01/02/r-20270102-0004--colmap-colmap-pr-5492-cunls-support-all-robust-loss-function.md)
 - **2027-01-01** `[watchlist]` [Where to Focus Matters: Cubic Unfolding Interaction for Efficient Semi-Dense Feature Matching](../items/2027/01/01/r-20270101-0003--where-to-focus-matters-cubic-unfolding-interaction-for-effic.md)
 - **2027-01-01** `[must-read]` [ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction](../items/2027/01/01/r-20270101-0002--consca-context-aware-scale-estimation-for-long-horizon-monoc.md)
 - **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #593: Project thin-prism fisheye distortion on the equidistant plane, like COLMAP](../items/2026/12/31/r-20261231-0022--arthurbrussee-brush-pr-593-project-thin-prism-fisheye-distor.md)
@@ -104,8 +111,10 @@
 - **2026-12-18** `[watchlist]` [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](../items/2026/12/18/r-20261218-0014--flowsplat-global-gaussian-allocation-for-sparse-view-reconst.md)
 - **2026-12-18** `[watchlist]` [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](../items/2026/12/18/r-20261218-0004--rigitree-pose-free-4d-reconstruction-of-dynamic-urban-scenes.md)
 
-## `reconstruction` (93)
+## `reconstruction` (95)
 
+- **2027-01-02** `[must-read]` [colmap/colmap PR #5492: cuNLS: Support all robust loss functions and local/global mapper BA](../items/2027/01/02/r-20270102-0004--colmap-colmap-pr-5492-cunls-support-all-robust-loss-function.md)
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5482: FeatureExtraction: Parallelize image decoding and resizing across worker threads](../items/2027/01/02/r-20270102-0002--colmap-colmap-pr-5482-featureextraction-parallelize-image-de.md)
 - **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #600: Place random splats in front of their camera](../items/2027/01/01/r-20270101-0013--arthurbrussee-brush-pr-600-place-random-splats-in-front-of-t.md)
 - **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #601: Share one shuffled view order across dataloader tasks](../items/2027/01/01/r-20270101-0012--arthurbrussee-brush-pr-601-share-one-shuffled-view-order-acr.md)
 - **2027-01-01** `[watchlist]` [TRACE: High-Fidelity 3D Scene Editing via Tangible Reconstruction and Geometry-Aligned Contextual Video Masking](../items/2027/01/01/r-20270101-0005--trace-high-fidelity-3d-scene-editing-via-tangible-reconstruc.md)
@@ -361,8 +370,9 @@
 - **2026-12-18** `[watchlist]` [playcanvas/engine PR #10386: fix: Copy the camera image on WebGL from the first frame, and keep it out of other draws](../items/2026/12/18/r-20261218-0071--playcanvas-engine-pr-10386-fix-copy-the-camera-image-on-webg.md)
 - **2026-12-18** `[must-read]` [playcanvas/engine v2.25.0: v2.25.0](../items/2026/12/18/r-20261218-0068--playcanvas-engine-v2-25-0-v2-25-0.md)
 
-## `compression-formats` (39)
+## `compression-formats` (40)
 
+- **2027-01-02** `[must-read]` [ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting](../items/2027/01/02/r-20270102-0001--acgaussian-atlas-compressed-object-semantics-for-3d-gaussian.md)
 - **2026-12-31** `[watchlist]` [waltwildwest/wind-splat: A lossless, seekable C++ codec for animated 3D Gaussian splats. Includes WSP2–6 compression, Godot and Metal readers, and an interactive koi demo.](../items/2026/12/31/r-20261231-0031--waltwildwest-wind-splat-a-lossless-seekable-c-codec-for-anim.md)
 - **2026-12-31** `[watchlist]` [ArthurBrussee/brush PR #591: Clamp negative radicand in decode_quat to prevent NaN](../items/2026/12/31/r-20261231-0026--arthurbrussee-brush-pr-591-clamp-negative-radicand-in-decode.md)
 - **2026-12-31** `[must-read]` [Completion-Aware Compression for Progressive 3D Gaussian Splatting](../items/2026/12/31/r-20261231-0017--completion-aware-compression-for-progressive-3d-gaussian-spl.md)
@@ -434,8 +444,9 @@
 - **2026-12-18** `[watchlist]` [PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields](../items/2026/12/18/r-20261218-0028--pnfsurf-gaussian-surface-reconstruction-guided-by-projective.md)
 - **2026-12-18** `[watchlist]` [RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis](../items/2026/12/18/r-20261218-0019--rasplat-reliability-aware-gaussian-splatting-for-generalizab.md)
 
-## `segmentation-editing` (16)
+## `segmentation-editing` (17)
 
+- **2027-01-02** `[must-read]` [ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting](../items/2027/01/02/r-20270102-0001--acgaussian-atlas-compressed-object-semantics-for-3d-gaussian.md)
 - **2027-01-01** `[watchlist]` [TRACE: High-Fidelity 3D Scene Editing via Tangible Reconstruction and Geometry-Aligned Contextual Video Masking](../items/2027/01/01/r-20270101-0005--trace-high-fidelity-3d-scene-editing-via-tangible-reconstruc.md)
 - **2026-12-31** `[watchlist]` [Mistale/gausswerk: A modular toolbox for viewing, cleaning up and editing Gaussian splats](../items/2026/12/31/r-20261231-0032--mistale-gausswerk-a-modular-toolbox-for-viewing-cleaning-up.md)
 - **2026-12-30** `[watchlist]` [PanopticQuery: Unified Query-Time Reasoning for 4D Scenes](../items/2026/12/30/r-20261230-0011--panopticquery-unified-query-time-reasoning-for-4d-scenes.md)
@@ -508,8 +519,14 @@
 - **2026-12-20** `[watchlist]` [colmap/colmap datasets-smerf-v1: SMERF SfM benchmark v1](../items/2026/12/20/r-20261220-0002--colmap-colmap-datasets-smerf-v1-smerf-sfm-benchmark-v1.md)
 - **2026-12-18** `[watchlist]` [DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models](../items/2026/12/18/r-20261218-0005--detailtune4d-a-plug-in-for-refining-local-detail-in-dynamic.md)
 
-## `ecosystem-tooling` (102)
+## `ecosystem-tooling` (108)
 
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5486: cuNLS: Support <=6-param camera models, constant rigs, and BA interface tests](../items/2027/01/02/r-20270102-0008--colmap-colmap-pr-5486-cunls-support-6-param-camera-models-co.md)
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5487: cuNLS: Add dynamic 6/9 Schur tangent dispatch and OPENCV / OPENCV_FISHEYE models](../items/2027/01/02/r-20270102-0007--colmap-colmap-pr-5487-cunls-add-dynamic-6-9-schur-tangent-di.md)
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5488: cuNLS: Support two-block 12/16-param models, EUCM, and camera parameter bounds](../items/2027/01/02/r-20270102-0006--colmap-colmap-pr-5488-cunls-support-two-block-12-16-param-mo.md)
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5490: sensor/cuNLS: Share host/device scalar camera projection kernels](../items/2027/01/02/r-20270102-0005--colmap-colmap-pr-5490-sensor-cunls-share-host-device-scalar.md)
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5495: cuNLS/Ceres: Share prior, bounds, seam-wrap, and Geman-McClure helpers](../items/2027/01/02/r-20270102-0003--colmap-colmap-pr-5495-cunls-ceres-share-prior-bounds-seam-wr.md)
+- **2027-01-02** `[watchlist]` [colmap/colmap PR #5482: FeatureExtraction: Parallelize image decoding and resizing across worker threads](../items/2027/01/02/r-20270102-0002--colmap-colmap-pr-5482-featureextraction-parallelize-image-de.md)
 - **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #600: Place random splats in front of their camera](../items/2027/01/01/r-20270101-0013--arthurbrussee-brush-pr-600-place-random-splats-in-front-of-t.md)
 - **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #601: Share one shuffled view order across dataloader tasks](../items/2027/01/01/r-20270101-0012--arthurbrussee-brush-pr-601-share-one-shuffled-view-order-acr.md)
 - **2027-01-01** `[watchlist]` [ArthurBrussee/brush PR #597: Handle perspective lens distortion that folds inside the image](../items/2027/01/01/r-20270101-0011--arthurbrussee-brush-pr-597-handle-perspective-lens-distortio.md)

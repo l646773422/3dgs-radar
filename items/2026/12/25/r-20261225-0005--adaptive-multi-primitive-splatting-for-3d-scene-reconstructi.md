@@ -10,17 +10,17 @@ relevance_score: 3.8
 target_projects: ["3d-pipeline"]
 tags: ["reconstruction", "rendering-optimization", "pruning-distillation"]
 url: "https://arxiv.org/abs/2612.40857"
-code_status: "none"
-code_url: null
+code_status: "placeholder"
+code_url: "https://github.com/Vincentqyw/cv-arxiv-daily"
 license: null
 venue: null
 arxiv_id: "2612.40857"
-arxiv_version: 1
+arxiv_version: 2
 aliases: ["arxiv:2612.40857"]
 related_ids: []
 sources: ["arxiv_rss@2026-12-25"]
 first_seen: "2026-12-25T05:49:46Z"
-last_seen: "2026-12-25T05:49:46Z"
+last_seen: "2027-01-02T05:50:16Z"
 generated_by: "3d前沿管家 (codebuddy)"
 human_reviewed: false
 ---
@@ -29,7 +29,7 @@ human_reviewed: false
 
 - **ID**: `r-20261225-0005` | **Kind**: `paper` | **Status**: `watchlist` (`promising_reference`)
 - **Link**: https://arxiv.org/abs/2612.40857
-- **Code**: `none`
+- **Code**: https://github.com/Vincentqyw/cv-arxiv-daily (`placeholder`, license: `unknown`)
 
 ## One-Liner
 
@@ -48,3 +48,7 @@ arXiv:2612.40857v1（cs.CV/cs.GR，2026-12-25）指出现有 3DGS 在所有位�
 - **Read Depth**: `abstract`
 - arXiv 摘要 (`2612.40857`): AMPS 按局部几何/外观（specular、depth、visibility、edge）在训练中自适应重分配 Gaussian/Beta/Triangle 图元，统一光栅化器单遍渲染，配异构 densification 与自适应预算。
 - arXiv 摘要: 在多样室内外场景匹配或超过 SOTA 且图元更少，作者将收益归因于容量效率；项目页 humansensinglab.github.io/amps/，未见代码链接。
+
+## Updates
+
+- **2027-01-02 [arxiv_revision]**: 里程碑：Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction（2612.40857）更新至 arXiv v2；未深读修订内容，维持 watchlist 3.8。 ([link](https://arxiv.org/abs/2612.40857v2))
